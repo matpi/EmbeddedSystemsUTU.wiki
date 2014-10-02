@@ -20,6 +20,8 @@ ARDUINO UNO R3
 
 9 Merkkivalo ledit (TX ja RX) ja D13 lähtöön kytketty ledi (L)
 
-[Arduino: valmistajan www sivut](http://www.ruuvipenkki.fi/foorumi/viewtopic.php?f=15&t=905)
+[Arduino: valmistajan www-sivut](http://www.ruuvipenkki.fi/foorumi/viewtopic.php?f=15&t=905)
+
+[Arduino Uno -artikkeli Ruuvipenkki foorumilla](http://www.ruuvipenkki.fi/foorumi/viewtopic.php?f=15&t=905)
 
 
