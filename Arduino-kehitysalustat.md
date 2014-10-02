@@ -1,6 +1,6 @@
 ARDUINO UNO R3
 
-![Uno R3]([url=https://flic.kr/p/pd2dwo][img]https://farm4.staticflickr.com/3929/15232240858_41bce7ec94_s.jpg[/img][/url][url=https://flic.kr/p/pd2dwo]UnoKuva1[/url] by [url=https://www.flickr.com/people/127546189@N07/]matti.pirttimaa[/url], on Flickr)
+![Uno](https://c2.staticflickr.com/4/3929/15232240858_41bce7ec94_m.jpg)
 
 1 Mikroprosessori ATmega328
 
