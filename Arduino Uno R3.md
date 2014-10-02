@@ -49,7 +49,7 @@ EEPROM	                        1 KB (ATmega328)
 
 Kellotaajuus	                16 MHz
 
-Koko:                           53,34 mm x 68,58 mm
+Mitat:                           53,34 mm x 68,58 mm
 
 [Arduino: valmistajan www-sivut](http://www.ruuvipenkki.fi/foorumi/viewtopic.php?f=15&t=905)
 
