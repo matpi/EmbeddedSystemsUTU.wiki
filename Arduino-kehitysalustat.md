@@ -1,6 +1,6 @@
 ARDUINO UNO R3
 
-![Uno R3](https://www.flickr.com/photos/127546189@N07/15232240858/)
+![Uno R3333333](<iframe src="https://www.flickr.com/photos/127546189@N07/15232240858/player/" width="75" height="75" frameborder="0" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>)
 
 1 Mikroprosessori ATmega328
 
