@@ -13,11 +13,11 @@ Arduino Uno on mikrokontrollerikehitysalusta, joka perustuu ATmega328 mikroprose
 
 4 Regulaattori, jolla käyttöjännite 7 – 12 V reguloidaan mikroprosessorille ja muille komponenteille sopivaksi
 
-5 Virransyöttö liittimet
+5 Virransyöttöliittimet
 
-6 Analogiatulo liittimet
+6 Analogiatulo -liittimet
 
-7 Digitaalitulo ja –lähtö liittimet
+7 Digitaalitulo ja -lähtö liittimet
 
 8 Virran merkkivalo ledi
 
