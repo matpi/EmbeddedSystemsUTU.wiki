@@ -15,7 +15,7 @@ Arduino Uno on mikrokontrollerikehitysalusta, joka perustuu ATmega328 mikroprose
 
 5 Virransyöttöliittimet
 
-6 Analogiatulo -liittimet
+6 Analogiatulo liittimet
 
 7 Digitaalitulo ja -lähtö liittimet
 
