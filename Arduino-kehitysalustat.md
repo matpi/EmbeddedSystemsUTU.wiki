@@ -1,6 +1,6 @@
 ARDUINO UNO R3
 
-![Uno R3](https://flic.kr/p/pd2dwo)
+
 
 1 Mikroprosessori ATmega328
 
