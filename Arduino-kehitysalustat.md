@@ -1,7 +1,5 @@
 ARDUINO UNO R3
 
-https://farm3.staticflickr.com/2944/15415493961_88c070db14_m.jpg
-
 1 Mikroprosessori ATmega328
 2 USB-liitin, jolla Arduino kytketään mikrotietokoneeseen
 3 Virtaliitin, jolla syötetään tarvittaessa käyttöjännite
