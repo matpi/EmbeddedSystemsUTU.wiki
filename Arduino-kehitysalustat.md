@@ -1,4 +1,4 @@
-ARDUINO UNO R3
+## ARDUINO UNO R3
 
 Arduino Uno on mikrokontrollerikehitysalusta, joka perustuu ATmega328 mikroprosessoriin. Arduino Uno:ssa on 14 digitaalista input/output pinniä, joista 6 kpl on PWM eli pulssileveysmodulaatio-ohjauksen mahdollistavia outputteja. Laitteessa on 6 analogista input pinniä, 16 MHz:n keraaminen resonaattori, USB liitin, ulkoisen virtalähteen liitin, ICSP liitin ja reset kytkin. 
 
@@ -23,19 +23,30 @@ Arduino Uno on mikrokontrollerikehitysalusta, joka perustuu ATmega328 mikroprose
 
 9 Merkkivalo ledit (TX ja RX) ja D13 lähtöön kytketty ledi (L)
 
-Yhteenveto: 
+## YHTEENVETO:
 
 Mikrokontrolleri	        ATmega328
+
 Toimintajännite	                5V
+
 Input jännite (suositeltava)	7-12V
+
 Input jännite (mahdollinen)	6-20V
+
 Digitaaliset I/O pinnit	        14 kpl (6 kpl PWM output)
+
 Analogiset input pinnit	        6 kpl
+
 DC virta per I/O pinni	        40 mA
+
 DC Current per 3.3V pinni	50 mA
+
 Flash muisti	                32 KB (ATmega328) josta 0.5 KB bootloaderia varten
+
 SRAM	                        2 KB (ATmega328)
+
 EEPROM	                        1 KB (ATmega328)
+
 Kellotaajuus	                16 MHz
 
 [Arduino: valmistajan www-sivut](http://www.ruuvipenkki.fi/foorumi/viewtopic.php?f=15&t=905)
