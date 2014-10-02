@@ -1,4 +1,4 @@
-### Arduino Uno R3
+### Arduino Unon keskeiset toiminnot ja osien sijoittelu levyllä
 
 Arduino Uno on mikrokontrollerikehitysalusta, joka perustuu ATmega328 mikroprosessoriin. Arduino Uno:ssa on 14 digitaalista input/output pinniä, joista 6 kpl on PWM eli pulssileveysmodulaatio-ohjauksen mahdollistavia outputteja. Laitteessa on 6 analogista input pinniä, 16 MHz:n keraaminen resonaattori, USB liitin, ulkoisen virtalähteen liitin, ICSP liitin ja reset kytkin. 
 
