@@ -25,29 +25,29 @@ Arduino Uno on mikrokontrollerikehitysalusta, joka perustuu ATmega328 mikroprose
 
 ### Yhteenveto ominaisuuksista:
 
-Mikrokontrolleri	        ATmega328
+Mikrokontrolleri:	        ATmega328
 
-Toimintajännite	                5V
+Toimintajännite:                5V
 
-Input jännite (suositeltava)	7-12V
+Input jännite (suositus):	7-12V
 
-Input jännite (mahdollinen)	6-20V
+Input jännite (mahdollinen):	6-20V
 
-Digitaaliset I/O pinnit	        14 kpl (6 kpl PWM output)
+Digitaaliset I/O pinnit:        14 kpl (6 kpl PWM output)
 
-Analogiset input pinnit	        6 kpl
+Analogiset input pinnit:        6 kpl
 
-DC virta (I/O pinni)	        40 mA
+DC virta (I/O pinni):	        40 mA
 
-DC virta (3.3V pinni)  	        50 mA
+DC virta (3.3V pinni): 	        50 mA
 
-Flash muisti	                32 KB (ATmega328) josta 0.5 KB bootloaderia varten
+Flash muisti:	                32 KB (ATmega328) josta 0.5 KB bootloaderia varten
 
-SRAM	                        2 KB (ATmega328)
+SRAM:	                        2 KB (ATmega328)
 
-EEPROM	                        1 KB (ATmega328)
+EEPROM:	                        1 KB (ATmega328)
 
-Kellotaajuus	                16 MHz
+Kellotaajuus:	                16 MHz
 
 Mitat:                           53,34 mm x 68,58 mm
 
