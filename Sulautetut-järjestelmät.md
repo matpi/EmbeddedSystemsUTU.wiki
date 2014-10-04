@@ -3,5 +3,4 @@ Sulautettuja järjestelmiä on kaikkialla. Esimerkiksi pesukone, mikroaaltouuni,
 E-tekstiilit (älykkäät tekstiilit tai älytekstiilit) ovat tekstiilimateriaaleja, joihin on liitetty tai integroitu digitaalisia komponentteja, ohjelmoitava mikrokontrolleri tai pieni tietokone. E-tekstiileidenn erilaisia variaatioita käytetään mm. puettavan teknologian erilaisissa sovelluksissa. Puettava teknologia voi muodostaa sulautettuja järjestelmiä. E-tekstiileitä voidaan käyttää myös sisustustarkoituksessa ja integroida niitä osaksi asumista. E-tekstiileihin on integroitu elekktroniikkaa, kuten mikrokontrolleriteknologiaa, sensoreita, ja erilaisia aktuaattoreita eli elektronisia toimilaitteita.
 
 ![e-tekxtile](http://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/LEDs_built_into_dress.jpg/250px-LEDs_built_into_dress.jpg)
-
-[Wikipedia, E-textiles:](http://en.wikipedia.org/wiki/E-textiles)
+[Kuva: Wikipedia, E-textiles.](http://en.wikipedia.org/wiki/E-textiles)
