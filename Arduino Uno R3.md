@@ -51,7 +51,7 @@ Kellotaajuus:	                16 MHz
 
 Mitat:                           53,34 mm x 68,58 mm
 
-[Arduino: valmistajan www-sivut](http://www.ruuvipenkki.fi/foorumi/viewtopic.php?f=15&t=905)
+[Arduino: valmistajan www-sivut: http://arduino.cc/en/Main/ArduinoBoardUno](http://arduino.cc/en/Main/ArduinoBoardUno)
 
 [Arduino Uno -artikkeli Ruuvipenkki foorumilla](http://www.ruuvipenkki.fi/foorumi/viewtopic.php?f=15&t=905)
 
