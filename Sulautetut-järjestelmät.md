@@ -4,4 +4,4 @@ E-tekstiilit (älykkäät tekstiilit tai älytekstiilit) ovat tekstiilimateriaal
 
 ![e-textile](http://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/LEDs_built_into_dress.jpg/250px-LEDs_built_into_dress.jpg)
 
-[Kuva: Wikipedia, E-textiles.](http://en.wikipedia.org/wiki/E-textiles)
+[*Teksti ja kuva: Wikipedia, E-textiles.](http://en.wikipedia.org/wiki/E-textiles)
