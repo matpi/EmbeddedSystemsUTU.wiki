@@ -48,25 +48,22 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 
 ### Digitaaliset inputit
 
-Digitaalista Inputtia käytetään sillin kun meitä kiinnostaa tietää vain tuleeko pinniin jännitettä vai ei. Esimerkiksi onko liikesensori lauennut jonkun liikkuessa sen edessä. Lisäksi digitaalisella inputilla voidaan lukea tarkasti pulssin pituus tai taajuus. 
+Digitaalista inputtia käytetään silloin kun halutaan tietää vain tuleeko pinniin jännitettä vai ei. Esimerkiksi onko liikesensori lauennut jonkun liikkuessa sen edessä. Lisäksi digitaalisella inputilla voidaan lukea tarkasti pulssin pituus tai taajuus. 
 
 Voimme kokeilla digitaalista inputtia potentiometrin avulla. Muokkaa edellistä koodia seuraavasti.
 
-1.Lisää ohjelman alkuun: int digitalInput = 4; ja int digiarvo = 0;
+1. Lisää ohjelman alkuun: **int digitalInput = 4; ja int digiarvo = 0;**
 
-1.Lisää setup-osioon pinMode(digitalInput,INPUT);
+2. Lisää setup-osioon **pinMode(digitalInput,INPUT);**
 
+3. Lisää Loop-osioon analogisen pinnin lukemisen jälkeen **digiarvo = digitalRead(digitalInput);**
 
-2.Lisää Loop-osioon analogisen pinnin lukemisen jälkeen digiarvo = digitalRead(digitalInput);
+4. Lisää vastaavat tulostuskomennot digiarvolle kuin arvolla on jo koodissa.
 
+5. Pidennä taukoa loop-osion lopussa.
 
-3.Lisää vastaavat tulostuskomennot digiarvolle kuin arvolla on jo koodissa.
+Nyt voit sarjaportista katsoa missä vaiheessa jännitteen muuttumista digitaalinen input kytkeytyy päälle. Analogiset arvot vaihtelevat välillä 0 - 1023, koska nämä luvut voi esittää muunninpiirin kymmenellä bitillä. Miten muunnamme nämä arvot jännitteeksi? Tiedämme että jännite vaihtelee välillä 0v-5v. Seuraava koodi skaalaa analogisen arvon tälle välille:
 
-
-5.Pidennä taukoa loop-osion lopussa.
-
-Nyt voit sarjaportista katsoa missä vaiheessa jännitteen muuttumista digitaalinen input kytkeytyy päälle. Analogiset arvot vaihtelevat välillä 0 - 1023 koska nämä luvut voi esittää muunninpiirin kymmenellä bitillä. Miten muunnamme nämä arvot jännitteeksi? Tiedämme että jännite vaihtelee välillä 0v-5v. Seuraava koodi skaalaa analogisen arvon tälle välille:
-
-float voltit = arvo * (5.0 / 1024.0); 
+**float voltit = arvo * (5.0 / 1024.0);** 
 
 Tarvitaan float tyyppinen muuttuja, joka pystyy tallentamaan desimaalilukuja. Lisää tämä rivi ja tulostuskomento voltit-muuttujalle. Huomaa että muuttujia pystyy luomaan missä tahansa kohdin koodia, mutta nämän ovat vain sen ohjelman osan käytettävissä missä ne luodaan.
