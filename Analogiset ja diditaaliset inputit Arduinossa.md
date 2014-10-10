@@ -58,7 +58,7 @@ Voimme kokeilla digitaalista inputtia potentiometrin avulla. Muokkaa edellistä 
 
 2. Lisää setup-osioon **pinMode(digitalinput,INPUT);**
 
-3. Lisää Loop-osioon koodin arvo = analogRead(analoginput); jälkeen **digiarvo = digitalRead(digitalinput);**
+3. Lisää loop-osioon koodin arvo = analogRead(analoginput); jälkeen **digiarvo = digitalRead(digitalinput);**
 
 4. Lisää vastaavat tulostuskomennot digiarvolle kuin arvolla on jo koodissa.
 
