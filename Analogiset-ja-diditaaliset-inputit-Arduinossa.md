@@ -7,9 +7,9 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 ![Uno_pot_diagram](http://farm6.staticflickr.com/5608/15311308447_bc5c5a8b4a_b.jpg)
 
 
-    // ___ALUKSI KOODIIN KIRJOITETAAN NS. ALUSTUS, JOSSA TEHDÄÄN INPUT/OUTPUT MÄÄRITYKSET___
+    // ALUKSI KOODIIN KIRJOITETAAN NS. ALUSTUS, JOSSA TEHDÄÄN INPUT/OUTPUT MÄÄRITYKSET
 
-    ___JA NIMETÄÄN MUUTTUJAT___
+    JA NIMETÄÄN MUUTTUJAT
 
     int analogInput = A0; // Potentiometrin keskimmäinen jalka kytketään pinniin A0
 
