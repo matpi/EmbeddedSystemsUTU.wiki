@@ -10,7 +10,7 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 
 // Aluksi koodiin kirjoitetaan alustus, jossa määritellään mm. input/output pinnit ja nimetään muuttujat
 
-    int analogInput = A0; // Potentiometrin keskimmäinen jalka kytketään pinniin a0
+    int analoginput = A0; // Potentiometrin keskimmäinen jalka kytketään pinniin a0
 
     int arvo = 0; // jännitteen arvo tallentaan arvo -nimiseen muuttujaan 
     
@@ -34,7 +34,7 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 
     // Sitten luetaan jännite analogisesta inputista:
 
-    arvo = analogRead(analogInput);
+    arvo = analogRead(analoginput);
 
     // Tulostetaan saalis sarjaporttiin:
 
@@ -58,7 +58,7 @@ Voimme kokeilla digitaalista inputtia potentiometrin avulla. Muokkaa edellistä 
 
 2. Lisää setup-osioon **pinMode(digitalinput,INPUT);**
 
-3. Lisää Loop-osioon analogisen pinnin lukemisen jälkeen **digiarvo = digitalRead(digitalinput);**
+3. Lisää Loop-osioon koodin arvo = analogRead(analoginput); jälkeen **digiarvo = digitalRead(digitalinput);**
 
 4. Lisää vastaavat tulostuskomennot digiarvolle kuin arvolla on jo koodissa.
 
