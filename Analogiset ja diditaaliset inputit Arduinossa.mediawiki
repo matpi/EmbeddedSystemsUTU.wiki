@@ -44,5 +44,4 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 
     delay(100);
 
-    }
-    
+    }  
