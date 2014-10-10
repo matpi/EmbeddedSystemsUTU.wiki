@@ -7,7 +7,7 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 ![Uno_pot_diagram](http://farm6.staticflickr.com/5608/15311308447_bc5c5a8b4a_b.jpg)
 
 
-    // ALUKSI KOODIIN KIRJOITETAAN NS. ALUSTUS, JOSSA TEHDÄÄN INPUT/OUTPUT MÄÄRITYKSET
+    ### // ALUKSI KOODIIN KIRJOITETAAN NS. ALUSTUS, JOSSA TEHDÄÄN INPUT/OUTPUT MÄÄRITYKSET
 
     JA NIMETÄÄN MUUTTUJAT
 
@@ -15,7 +15,7 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 
     int arvo = 0; // jännitteen arvo tallentaan arvo -nimiseen muuttujaan
 
-    // TÄMÄN JÄLKEEN SEURAA SETUP-OSIO, JOKA TEHDÄÄN AINA KOODIIN KERRAN
+    ### // TÄMÄN JÄLKEEN SEURAA SETUP-OSIO, JOKA TEHDÄÄN AINA KOODIIN KERRAN
 
     void setup()
 
@@ -27,9 +27,9 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 
     }
 
-    // LOPUKSI TULEE LOOP-OSIO -SIINÄ MÄÄRITELLÄÄN JOKIN TOIMINTO, JONKA OHJELMA
+    ### // LOPUKSI TULEE LOOP-OSIO -SIINÄ MÄÄRITELLÄÄN JOKIN TOIMINTO, JONKA OHJELMA
 
-    SUORITTAA YHÄ UUDELLEEN JA UUDELLEEN
+    ### SUORITTAA YHÄ UUDELLEEN JA UUDELLEEN
 
     void loop()
 
