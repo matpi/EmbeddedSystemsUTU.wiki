@@ -5,3 +5,35 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 ![Potentiometri](http://farm3.staticflickr.com/2947/15311199937_b5979711fb_b.jpg)
 
 ![Uno_pot_diagram](http://farm6.staticflickr.com/5608/15311308447_bc5c5a8b4a_b.jpg)
+
+
+
+    int analogInput = A0; // Potentiometrin keskimmäinen jalka kytketään tähän pinniin
+
+    int arvo = 0; // jännitteen arvo tallentaan tähän muuttujaan
+
+    void setup() {
+
+    // Seuraava komento avaa sarjaliikenteen tietokoneelle nopeudella 9600 bps:
+
+    Serial.begin(9600);
+
+    }
+
+    void loop() {
+
+    // Sitten luetaan jännite analogisesta inputista:
+
+    arvo = analogRead(analogInput);
+
+    // Tulostetaan saalis sarjaporttiin:
+
+    Serial.print("Jännite = " );
+
+    Serial.println(arvo); // "Serial.println" komento vaihtaa riviä tulostuksen jälkeen
+
+    // pieni tauko:
+
+    delay(100);
+
+    }
