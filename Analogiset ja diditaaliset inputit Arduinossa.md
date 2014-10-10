@@ -12,7 +12,7 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 
     int arvo = 0; // jännitteen arvo tallentaan tähän muuttujaan
     
-    // TÄMÄN JÄLKEEN SEURAA SETUP-OSIO, JOKA TEHDÄÄN AINA KOODIIN KERRAN
+// TÄMÄN JÄLKEEN SEURAA SETUP-OSIO, JOKA TEHDÄÄN AINA KOODIIN KERRAN
 
     void setup()
    
@@ -23,8 +23,8 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
     Serial.begin(9600);
 
     }
-    
-    // LOPUKSI TULEE LOOP-OSIO, JONKA OHJELMA SUORITTAA YHÄ UUDELLEEN JA UUDELLEEN
+
+ // LOPUKSI TULEE LOOP-OSIO, JONKA OHJELMA SUORITTAA YHÄ UUDELLEEN JA UUDELLEEN
 
     void loop()
    
