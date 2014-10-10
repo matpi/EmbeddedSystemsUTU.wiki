@@ -2,4 +2,4 @@ Mikrokontrollerin input pinni ottaa vastaan piirille tulevaa informaatiota. Inpu
 
 Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa alla oleva koodi. Avaa sitten arduinon sarjaliikenneterminaali, johon arduino tulostaa inputilla lukemansa jännitteen arvon. Arvojen pitäisi vaihdella, kun vääntelet potentiometria.
 
-![Potentiometri](https://farm3.staticflickr.com/2947/15311199937_b5979711fb_m.jpg)
+![Potentiometri](http://farm3.staticflickr.com/2947/15311199937_b5979711fb_b.jpg)
