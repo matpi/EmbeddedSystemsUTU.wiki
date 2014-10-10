@@ -60,7 +60,7 @@ Voimme kokeilla digitaalista inputtia potentiometrin avulla. Muokkaa edellistä 
 
 3. Lisää loop-osioon koodin arvo = analogRead(analoginput); jälkeen
 
-**digiarvo = digitalRead(digitalinput);**
+   **digiarvo = digitalRead(digitalinput);**
 
 4. Lisää vastaavat tulostuskomennot digiarvolle kuin arvolla on jo koodissa.
 
