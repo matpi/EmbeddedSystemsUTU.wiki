@@ -54,11 +54,11 @@ Digitaalista inputtia käytetään silloin kun halutaan tietää vain tuleeko pi
 
 Voimme kokeilla digitaalista inputtia potentiometrin avulla. Muokkaa edellistä koodia seuraavasti.
 
-1. Lisää ohjelman alkuun: **int digitalInput = 4; ja int digiarvo = 0;**
+1. Lisää ohjelman alkuun: **int digitalinput = 4; ja int digiarvo = 0;**
 
-2. Lisää setup-osioon **pinMode(digitalInput,INPUT);**
+2. Lisää setup-osioon **pinMode(digitalinput,INPUT);**
 
-3. Lisää Loop-osioon analogisen pinnin lukemisen jälkeen **digiarvo = digitalRead(digitalInput);**
+3. Lisää Loop-osioon analogisen pinnin lukemisen jälkeen **digiarvo = digitalRead(digitalinput);**
 
 4. Lisää vastaavat tulostuskomennot digiarvolle kuin arvolla on jo koodissa.
 
