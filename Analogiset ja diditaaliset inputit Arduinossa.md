@@ -6,13 +6,13 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 
 ![Uno_pot_diagram](http://farm6.staticflickr.com/5608/15311308447_bc5c5a8b4a_b.jpg)
 
-// ALUKSI KOODIIN KIRJOITETAAN ALUSTUS, JOSSA MÄÄRITELLÄÄN MM. INPUT/OUTPUT PINNIT JA NIMETÄÄN MUUTTUJAT
+// Aluksi koodiin kirjoitetaan alustus, jossa määritellään mm. input/output pinnit ja nimetään muuttujat
 
-    int analogInput = A0; // Potentiometrin keskimmäinen jalka kytketään tähän pinniin
+    int analogInput = A0; // Potentiometrin keskimmäinen jalka kytketään pinniin a0
 
-    int arvo = 0; // jännitteen arvo tallentaan tähän muuttujaan
+    int arvo = 0; // jännitteen arvo tallentaan arvo -nimiseen muuttujaan 
     
-// TÄMÄN JÄLKEEN SEURAA SETUP-OSIO, JOKA TEHDÄÄN AINA KOODIIN KERRAN
+// Tämän jälkeen seuraa setup-osio, joka tehdään aina koodiin yhden kerran
 
     void setup()
    
@@ -24,7 +24,7 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 
     }
 
- // LOPUKSI TULEE LOOP-OSIO, JONKA OHJELMA SUORITTAA YHÄ UUDELLEEN JA UUDELLEEN
+ // Lopuksi kirjoitetaan loop-osio, jonka mukaiset toiminnot ohjelma suorittaa yhä uudelleen ja uudelleen
 
     void loop()
    
