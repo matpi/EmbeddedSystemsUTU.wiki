@@ -16,7 +16,7 @@ Servo kytketään siten että:
 
 Servolle kannataa kytkeä oma virtalähde, koska se vie paljon virtaa. Se tarvitsee virtaa enemmän kuin arduino pystyy antamaan. Silloin arduinon ja servon virtalähteen maat on kytkettävä yhteen.
 
-![Servoconn](http://farm3.staticflickr.com/2948/15320922448_3ac226c98f_b.jpg)
+![Servoconnection](http://farm3.staticflickr.com/2949/15320711629_2823cf35b8_b.jpg)
 
 Seuraava koodi heiluttelee yhtä servoa asennosta toiseen:
 
