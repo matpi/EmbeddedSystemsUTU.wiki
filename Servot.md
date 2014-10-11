@@ -8,11 +8,11 @@ Servo on eräälainen vaihteistolla varustettu sähkömoottori, joka tietää om
 
 Servo kytketään siten että:
 
- ruskeaan tai mustaan reunassa olevaan johtimeen maa/GND
+1. ruskeaan tai mustaan reunassa olevaan johtimeen maa/GND
 
- Punaiseen keskellä olevaan johtimeen 5v-virta.
+2. punaiseen keskellä olevaan johtimeen 5v-virta.
 
- Reunassa olevaan valkoiseen tai keltaiseen johtimeen arduinon pinni jolla servoa ohjataan.
+3. reunassa olevaan valkoiseen tai keltaiseen johtimeen arduinon pinni jolla servoa ohjataan.
 
 Servolle kannataa kytkeä oma virtalähde, koska se vie paljon virtaa. Se tarvitsee virtaa enemmän kuin arduino pystyy antamaan. Silloin arduinon ja servon virtalähteen maat on kytkettävä yhteen.
 
