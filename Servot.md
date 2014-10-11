@@ -16,3 +16,39 @@ Servo kytketään siten että:
 
 Servolle kannataa kytkeä oma virtalähde, koska se vie paljon virtaa. Se tarvitsee virtaa enemmän kuin arduino pystyy antamaan. Silloin arduinon ja servon virtalähteen maat on kytkettävä yhteen.
 
+Seuraava koodi heiluttelee yhtä servoa asennosta toiseen:
+
+    #include <Servo.h>
+
+    Servo ekaServo; // luodaan servo-objekti nimeltä ekaservo
+
+    void setup()
+
+    {
+
+    ekaServo.attach(9); //käynnistää ekaservo nimisen servo-objektin pinnissä 9
+
+    ekaServo.write(90); // asettaa servon keskelle, 90 asteen kulmaan
+
+    delay(1000); // servolle pitää antaa aikaa liikkua
+
+    }
+
+    void loop()
+
+    {
+
+    ekaServo.write(0); // käskee servon toiseen äärilaitaan, 0-asteen kulmaan
+
+    delay(1000);
+
+    ekaServo.write(180); // käskee servon vastakkaiseen äärilaitaan, 180 asteen kulmaan
+
+    delay(1000);
+
+    ekaServo.write(90); // takaisin keskelle ja odotellaan 5 sekuntia
+
+    delay(5000);
+
+    }
+
