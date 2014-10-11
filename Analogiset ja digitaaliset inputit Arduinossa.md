@@ -54,7 +54,7 @@ Jos käytät Arduino Nano boardia, kytke potentiometri vastaavalla tavalla. Alku
 
 ### Digitaaliset inputit
 
-Digitaalista inputtia käytetään silloin kun halutaan tietää vain tuleeko pinniin jännitettä vai ei. Esimerkiksi onko liikesensori lauennut jonkun liikkuessa sen edessä. Lisäksi digitaalisella inputilla voidaan lukea tarkasti pulssin pituus tai taajuus. 
+Digitaalista inputtia käytetään silloin kun halutaan tietää vain tuleeko pinniin jännitettä vai ei. Esimerkkinä tästä voisi olla liikesensori. Kun liikesensori tunnistaa jonkun liikkuvan, se antaa signaalin siihen yhdistettyyn digitaaliseen input pinniin. Lisäksi digitaalisella inputilla voidaan lukea tarkasti pulssin pituus tai taajuus. 
 
 Voimme kokeilla digitaalista inputtia potentiometrin avulla. Muokkaa edellistä koodia seuraavasti.
 
