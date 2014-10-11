@@ -8,6 +8,10 @@ Kokeile ensin analogista inputtia: Kytke potentiometri kuvan mukaisesti ja lataa
 
 ![Uno_pot_diagram](http://farm6.staticflickr.com/5608/15311308447_bc5c5a8b4a_b.jpg)
 
+Jos käytät Arduino Nano boardia, kytke potentiometri vastaavalla tavalla. Alkuperäisen Arduino Nanon pinnijärjestys saattaa poiketa muilla tuotemerkeillä valmistettujen vastaavien boardien pinnien järjestyksestä.
+
+![Nano_Potentiometri](http://farm4.staticflickr.com/3943/15506246652_9456da2604_b.jpg)
+
 // Aluksi koodiin kirjoitetaan alustus, jossa määritellään mm. input/output pinnit ja nimetään muuttujat
 
     int analoginput = A0; // Potentiometrin keskimmäinen jalka kytketään pinniin a0
