@@ -8,15 +8,15 @@ Tee seuraava kytkentä. Tarvitset Arduino Uno tai Arduino Nano boardin, 1 kpl RG
 
 ![RGB_kytk](http://farm3.staticflickr.com/2945/15332100260_5797bdc60f_b.jpg)
 
-Kopioiseuraava koodi Arduino-ohjelmaan:
+Kopioi seuraava koodi Arduino-ohjelmaan:
 
- int led=13;
+int led=13;
 
- int led2=12;
+int led2=12;
 
- int led3=11;
+int led3=11;
 
- int p1=8;
+int p1=8;
 
 int p2=7;
 
