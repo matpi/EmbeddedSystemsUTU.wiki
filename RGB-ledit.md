@@ -10,113 +10,113 @@ Tee seuraava kytkentä. Tarvitset Arduino Uno tai Arduino Nano boardin, 1 kpl RG
 
 Kopioi seuraava koodi Arduino-ohjelmaan:
 
-[quote]
-[color=#CC6600]int[/color] led=13;
+<pre>
+<span style="color: #CC6600;">int</span> led=13;
 
-[color=#CC6600]int[/color] led2=12;
+<span style="color: #CC6600;">int</span> led2=12;
 
-[color=#CC6600]int[/color] led3=11;
+<span style="color: #CC6600;">int</span> led3=11;
 
-[color=#CC6600]int[/color] p1=8;
+<span style="color: #CC6600;">int</span> p1=8;
 
-[color=#CC6600]int[/color] p2=7;
+<span style="color: #CC6600;">int</span> p2=7;
 
-[color=#CC6600]int[/color] p3=4;
+<span style="color: #CC6600;">int</span> p3=4;
 
-[color=#CC6600]void[/color] [color=#CC6600][b]setup[/b][/color]()
-
-{
-
-[color=#CC6600]pinMode[/color](led,[color=#006699]OUTPUT[/color]);
-
-[color=#CC6600]pinMode[/color](led2,[color=#006699]OUTPUT[/color]);
-
-[color=#CC6600]pinMode[/color](led3,[color=#006699]OUTPUT[/color]);
-
-[color=#CC6600]pinMode[/color](p1,[color=#006699]INPUT[/color]);
-
-[color=#CC6600]pinMode[/color](p2,[color=#006699]INPUT[/color]);
-
-[color=#CC6600]pinMode[/color](p3,[color=#006699]INPUT[/color]);
-
-}
-
-[color=#CC6600]void[/color] [color=#CC6600][b]loop[/b][/color]()
+<span style="color: #CC6600;">void</span> <span style="color: #CC6600;"><b>setup</b></span>()
 
 {
 
-[color=#CC6600]if[/color] ([color=#CC6600]digitalRead[/color](p1) == [color=#006699]HIGH[/color])
+<span style="color: #CC6600;">pinMode</span>(led,<span style="color: #006699;">OUTPUT</span>);
+
+<span style="color: #CC6600;">pinMode</span>(led2,<span style="color: #006699;">OUTPUT</span>);
+
+<span style="color: #CC6600;">pinMode</span>(led3,<span style="color: #006699;">OUTPUT</span>);
+
+<span style="color: #CC6600;">pinMode</span>(p1,<span style="color: #006699;">INPUT</span>);
+
+<span style="color: #CC6600;">pinMode</span>(p2,<span style="color: #006699;">INPUT</span>);
+
+<span style="color: #CC6600;">pinMode</span>(p3,<span style="color: #006699;">INPUT</span>);
+
+}
+
+<span style="color: #CC6600;">void</span> <span style="color: #CC6600;"><b>loop</b></span>()
 
 {
 
-[color=#CC6600]digitalWrite[/color](led,[color=#006699]LOW[/color]);
-
-[color=#CC6600]delay[/color](1000);
-
-}
-
-[color=#CC6600]else[/color]
+<span style="color: #CC6600;">if</span> (<span style="color: #CC6600;">digitalRead</span>(p1) == <span style="color: #006699;">HIGH</span>)
 
 {
 
-[color=#CC6600]delay[/color](5);
+<span style="color: #CC6600;">digitalWrite</span>(led,<span style="color: #006699;">LOW</span>);
 
-[color=#CC6600]digitalWrite[/color](led,[color=#006699]HIGH[/color]);
-
-[color=#CC6600]digitalWrite[/color](led2,[color=#006699]HIGH[/color]);
-
-[color=#CC6600]digitalWrite[/color](led3,[color=#006699]HIGH[/color]);
+<span style="color: #CC6600;">delay</span>(1000);
 
 }
 
-[color=#CC6600]if[/color] ([color=#CC6600]digitalRead[/color](p2) == [color=#006699]HIGH[/color])
-
-{ 
-
-[color=#CC6600]digitalWrite[/color](led2,[color=#006699]LOW[/color]);
-
-[color=#CC6600]delay[/color](1000);
-
-}
-
-[color=#CC6600]else[/color]
+<span style="color: #CC6600;">else</span>
 
 {
 
-[color=#CC6600]delay[/color](5);
+<span style="color: #CC6600;">delay</span>(5);
 
-[color=#CC6600]digitalWrite[/color](led,[color=#006699]HIGH[/color]);
+<span style="color: #CC6600;">digitalWrite</span>(led,<span style="color: #006699;">HIGH</span>);
 
-[color=#CC6600]digitalWrite[/color](led2,[color=#006699]HIGH[/color]);
+<span style="color: #CC6600;">digitalWrite</span>(led2,<span style="color: #006699;">HIGH</span>);
 
-[color=#CC6600]digitalWrite[/color](led3,[color=#006699]HIGH[/color]);
+<span style="color: #CC6600;">digitalWrite</span>(led3,<span style="color: #006699;">HIGH</span>);
 
 }
 
-[color=#CC6600]if[/color] ([color=#CC6600]digitalRead[/color](p3) == [color=#006699]HIGH[/color])
+<span style="color: #CC6600;">if</span> (<span style="color: #CC6600;">digitalRead</span>(p2) == <span style="color: #006699;">HIGH</span>)
+
+{&nbsp;
+
+<span style="color: #CC6600;">digitalWrite</span>(led2,<span style="color: #006699;">LOW</span>);
+
+<span style="color: #CC6600;">delay</span>(1000);
+
+}
+
+<span style="color: #CC6600;">else</span>
 
 {
 
-[color=#CC6600]digitalWrite[/color](led3,[color=#006699]LOW[/color]);
+<span style="color: #CC6600;">delay</span>(5);
 
-[color=#CC6600]delay[/color](1000);
+<span style="color: #CC6600;">digitalWrite</span>(led,<span style="color: #006699;">HIGH</span>);
+
+<span style="color: #CC6600;">digitalWrite</span>(led2,<span style="color: #006699;">HIGH</span>);
+
+<span style="color: #CC6600;">digitalWrite</span>(led3,<span style="color: #006699;">HIGH</span>);
 
 }
 
-[color=#CC6600]else[/color]
+<span style="color: #CC6600;">if</span> (<span style="color: #CC6600;">digitalRead</span>(p3) == <span style="color: #006699;">HIGH</span>)
 
 {
 
-[color=#CC6600]delay[/color](5);
+<span style="color: #CC6600;">digitalWrite</span>(led3,<span style="color: #006699;">LOW</span>);
 
-[color=#CC6600]digitalWrite[/color](led,[color=#006699]HIGH[/color]);
+<span style="color: #CC6600;">delay</span>(1000);
 
-[color=#CC6600]digitalWrite[/color](led2,[color=#006699]HIGH[/color]);
+}
 
-[color=#CC6600]digitalWrite[/color](led3,[color=#006699]HIGH[/color]);
+<span style="color: #CC6600;">else</span>
+
+{
+
+<span style="color: #CC6600;">delay</span>(5);
+
+<span style="color: #CC6600;">digitalWrite</span>(led,<span style="color: #006699;">HIGH</span>);
+
+<span style="color: #CC6600;">digitalWrite</span>(led2,<span style="color: #006699;">HIGH</span>);
+
+<span style="color: #CC6600;">digitalWrite</span>(led3,<span style="color: #006699;">HIGH</span>);
 
 }
 
 }
 
-[/quote]
+</pre>
