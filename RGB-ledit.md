@@ -10,110 +10,113 @@ Tee seuraava kytkentä. Tarvitset Arduino Uno tai Arduino Nano boardin, 1 kpl RG
 
 Kopioi seuraava koodi Arduino-ohjelmaan:
 
-int led=13;
+[quote]
+[color=#CC6600]int[/color] led=13;
 
-int led2=12;
+[color=#CC6600]int[/color] led2=12;
 
-int led3=11;
+[color=#CC6600]int[/color] led3=11;
 
-int p1=8;
+[color=#CC6600]int[/color] p1=8;
 
-int p2=7;
+[color=#CC6600]int[/color] p2=7;
 
-int p3=4;
+[color=#CC6600]int[/color] p3=4;
 
-void setup()
-
-{
-
-pinMode(led,OUTPUT);
-
-pinMode(led2,OUTPUT);
-
-pinMode(led3,OUTPUT);
-
-pinMode(p1,INPUT);
-
-pinMode(p2,INPUT);
-
-pinMode(p3,INPUT);
-
-}
-
-void loop()
+[color=#CC6600]void[/color] [color=#CC6600][b]setup[/b][/color]()
 
 {
 
-if (digitalRead(p1) == HIGH)
+[color=#CC6600]pinMode[/color](led,[color=#006699]OUTPUT[/color]);
+
+[color=#CC6600]pinMode[/color](led2,[color=#006699]OUTPUT[/color]);
+
+[color=#CC6600]pinMode[/color](led3,[color=#006699]OUTPUT[/color]);
+
+[color=#CC6600]pinMode[/color](p1,[color=#006699]INPUT[/color]);
+
+[color=#CC6600]pinMode[/color](p2,[color=#006699]INPUT[/color]);
+
+[color=#CC6600]pinMode[/color](p3,[color=#006699]INPUT[/color]);
+
+}
+
+[color=#CC6600]void[/color] [color=#CC6600][b]loop[/b][/color]()
 
 {
 
-digitalWrite(led,LOW);
-
-delay(1000);
-
-}
-
-else
+[color=#CC6600]if[/color] ([color=#CC6600]digitalRead[/color](p1) == [color=#006699]HIGH[/color])
 
 {
 
-delay(5);
+[color=#CC6600]digitalWrite[/color](led,[color=#006699]LOW[/color]);
 
-digitalWrite(led,HIGH);
-
-digitalWrite(led2,HIGH);
-
-digitalWrite(led3,HIGH);
+[color=#CC6600]delay[/color](1000);
 
 }
 
-if (digitalRead(p2) == HIGH)
-
-{ 
-
-digitalWrite(led2,LOW);
-
-delay(1000);
-
-}
-
-else
+[color=#CC6600]else[/color]
 
 {
 
-delay(5);
+[color=#CC6600]delay[/color](5);
 
-digitalWrite(led,HIGH);
+[color=#CC6600]digitalWrite[/color](led,[color=#006699]HIGH[/color]);
 
-digitalWrite(led2,HIGH);
+[color=#CC6600]digitalWrite[/color](led2,[color=#006699]HIGH[/color]);
 
-digitalWrite(led3,HIGH);
+[color=#CC6600]digitalWrite[/color](led3,[color=#006699]HIGH[/color]);
 
 }
 
-if (digitalRead(p3) == HIGH)
+[color=#CC6600]if[/color] ([color=#CC6600]digitalRead[/color](p2) == [color=#006699]HIGH[/color])
+
+{ 
+
+[color=#CC6600]digitalWrite[/color](led2,[color=#006699]LOW[/color]);
+
+[color=#CC6600]delay[/color](1000);
+
+}
+
+[color=#CC6600]else[/color]
 
 {
 
-digitalWrite(led3,LOW);
+[color=#CC6600]delay[/color](5);
 
-delay(1000);
+[color=#CC6600]digitalWrite[/color](led,[color=#006699]HIGH[/color]);
+
+[color=#CC6600]digitalWrite[/color](led2,[color=#006699]HIGH[/color]);
+
+[color=#CC6600]digitalWrite[/color](led3,[color=#006699]HIGH[/color]);
 
 }
 
-else
+[color=#CC6600]if[/color] ([color=#CC6600]digitalRead[/color](p3) == [color=#006699]HIGH[/color])
 
 {
 
-delay(5);
+[color=#CC6600]digitalWrite[/color](led3,[color=#006699]LOW[/color]);
 
-digitalWrite(led,HIGH);
+[color=#CC6600]delay[/color](1000);
 
-digitalWrite(led2,HIGH);
+}
 
-digitalWrite(led3,HIGH);
+[color=#CC6600]else[/color]
+
+{
+
+[color=#CC6600]delay[/color](5);
+
+[color=#CC6600]digitalWrite[/color](led,[color=#006699]HIGH[/color]);
+
+[color=#CC6600]digitalWrite[/color](led2,[color=#006699]HIGH[/color]);
+
+[color=#CC6600]digitalWrite[/color](led3,[color=#006699]HIGH[/color]);
 
 }
 
 }
+
+[/quote]
