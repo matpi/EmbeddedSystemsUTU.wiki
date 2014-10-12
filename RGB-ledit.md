@@ -7,3 +7,60 @@ Arduino-ohjattuna yhteisanodi-RGB led toimii siten, että ledin anodi kytketää
 Tee seuraava kytkentä. Tarvitset Arduino Uno tai Arduino Nano boardin, 1 kpl RGB-ledin (yhteisanodikytkentä), 3 kpl painokytkimiä (S1 - S3), 3 kpl 1 kilo-ohmin vastuksia (R1 - R3) sekä 3 kpl 220 ohmin vastuksia.
 
 ![RGB_kytk](http://farm3.staticflickr.com/2945/15332100260_5797bdc60f_b.jpg)
+
+Kirjoita seuraava koodi:
+
+int led=13;
+int led2=12;
+int led3=11;
+int p1=8;
+int p2=7;
+int p3=4;
+void setup()
+{
+pinMode(led,OUTPUT);
+pinMode(led2,OUTPUT);
+pinMode(led3,OUTPUT);
+pinMode(p1,INPUT);
+pinMode(p2,INPUT);
+pinMode(p3,INPUT);
+}
+void loop()
+{
+if (digitalRead(p1) == HIGH)
+{
+digitalWrite(led,LOW);
+delay(1000);
+}
+else
+{
+delay(5);
+digitalWrite(led,HIGH);
+digitalWrite(led2,HIGH);
+digitalWrite(led3,HIGH);
+}
+if (digitalRead(p2) == HIGH)
+{ 
+digitalWrite(led2,LOW);
+delay(1000);
+}
+else
+{
+delay(5);
+digitalWrite(led,HIGH);
+digitalWrite(led2,HIGH);
+digitalWrite(led3,HIGH);
+}
+if (digitalRead(p3) == HIGH)
+{
+digitalWrite(led3,LOW);
+delay(1000);
+}
+else
+{
+delay(5);
+digitalWrite(led,HIGH);
+digitalWrite(led2,HIGH);
+digitalWrite(led3,HIGH);
+}
+}
