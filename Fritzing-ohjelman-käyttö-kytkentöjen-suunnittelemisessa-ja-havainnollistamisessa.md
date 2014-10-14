@@ -1,3 +1,5 @@
-Fritzing
+Fritzing on avoimeen lähdekoodiin perustuva hardware-innovaatio, joka tuo elektroniikan kenen tahansa ulottuville. Fritzing on kokonaisuus, johon kuuluu ohjelmistotyökalu ja web-portaali ja käyttäjäyhteisö. Nämä yhdessä mahdollistavat kaikille käyttäjille prototyyppien suunnittelun ja dokumentaation sekä niiden jakamisen muille. Fritzing on myös pedagoginen innovaatio ja ammattitasoinen piirilevyn suunnittelu- ja valmistustyökalu. 
+
+http://fritzing.org/home/
 
 ![Fritzing](http://farm4.staticflickr.com/3945/15537883692_f3ef8f2fe5_b.jpg)
