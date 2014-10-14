@@ -123,4 +123,3 @@ Kopioi seuraava koodi Arduino-ohjelmaan:
 
 }
 
-</pre>
