@@ -1,2 +1,3 @@
+Fritzing
 
-![Fritz](http://fritzing.org/media/uploads/fritzing__png_versions/small_Fritzing_.png)
+![Fritzing](http://farm4.staticflickr.com/3945/15537883692_f3ef8f2fe5_b.jpg)
