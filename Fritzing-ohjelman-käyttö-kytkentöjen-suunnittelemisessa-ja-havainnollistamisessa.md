@@ -10,3 +10,6 @@ http://fritzing.org/parts/
 
 ![Fritzing_Komponent_image](http://fritzing.org/media/uploads/headers/partscollage_fx.png)
 
+Fritzing tarjoaa erinomaiset tutoriaalit ohjelmiston käytön ja opiskelun tueksi:
+
+http://fritzing.org/learning/get-started/
