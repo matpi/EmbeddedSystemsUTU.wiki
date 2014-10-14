@@ -14,7 +14,7 @@ Seuraavassa kytkennässä on Arduino Uno tai Nano boardin, RGB-ledin ja 220 ohmi
 
 Kopioi seuraava koodi Arduino-ohjelmaan:
 
-<pre>
+
 <span style="color: #CC6600;">int</span> led=13;
 
 <span style="color: #CC6600;">int</span> led2=12;
