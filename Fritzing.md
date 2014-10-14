@@ -1,4 +1,4 @@
-Fritzing työvälineiden käyttö, oppiminen ja kytkentöjen suunnittelu
+### Fritzing työvälineiden käyttö, oppiminen ja kytkentöjen suunnittelu
 
 Fritzing on avoimeen lähdekoodiin perustuva hardware-innovaatio, joka tuo elektroniikan kenen tahansa ulottuville. Fritzing on kokonaisuus, johon kuuluu ohjelmistotyökalu ja web-portaali sekä käyttäjäyhteisö. Nämä yhdessä mahdollistavat kaikille käyttäjille prototyyppien suunnittelun ja dokumentaation sekä niiden jakamisen muille. Fritzing on myös pedagoginen innovaatio ja ammattitasoinen piirilevyn suunnittelu- ja valmistustyökalu. 
 
