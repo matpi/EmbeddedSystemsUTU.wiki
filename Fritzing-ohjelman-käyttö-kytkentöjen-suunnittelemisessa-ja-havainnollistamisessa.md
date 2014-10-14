@@ -4,6 +4,9 @@ http://fritzing.org/home/
 
 ![Fritzing](http://farm4.staticflickr.com/3945/15537883692_f3ef8f2fe5_b.jpg)
 
-Fritzing ohjelma sisältää komponenntikirjastoja sekä mahdollisuuden itse luoda uusia komponentteja.
+Fritzing ohjelma sisältää komponenttikirjastoja sekä mahdollisuuden itse luoda uusia komponentteja.
+
+http://fritzing.org/parts/
 
 ![Fritzing_Komponent_image](http://fritzing.org/media/uploads/headers/partscollage_fx.png)
+
