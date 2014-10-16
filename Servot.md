@@ -1,24 +1,26 @@
 ### Tavanomaiset servot
 
-Servo on eräälainen vaihteistolla varustettu sähkömoottori, joka tietää oman asentonsa. Servoa voidaan siis ohjata tarkasti johonkin tiettyyn asentoon jossa se pyrkii pysymään. Servojen käyttöä varten on arduino-ohjelmassa valmis servo-kirjasto. Servo tietää mihin asentoon sen pitää mennä, kun sen ohjauspinniin syötetään pulssi. Kun pulssi on 75 mikrosekuntia, servo kääntyy toiseen äärilaitaan. Toiseen äärilaitaan servo kääntyy tyypillisesti 225 mikrosekunnin pulssilla. Arduinon kirjasto hoitaa nämä pulssitukset automaattisesti ohjelman taustalla. Sillä voidaan ohjata 12 servoa yhtäaikaisesti.
+Servo on eräälainen vaihteistolla varustettu sähkömoottori, joka tietää oman asentonsa. Servoa voidaan siis ohjata tarkasti johonkin tiettyyn asentoon jossa se pyrkii pysymään. Servojen käyttöä varten on arduino-ohjelmassa valmis servo-kirjasto. Servo tietää mihin asentoon sen pitää mennä, kun sen ohjauspinniin syötetään pulssi. Kun pulssi on 75 mikrosekuntia, servo kääntyy toiseen äärilaitaan. Toiseen äärilaitaan servo kääntyy tyypillisesti 225 mikrosekunnin pulssilla. Arduinon kirjasto hoitaa nämä pulssitukset automaattisesti ohjelman taustalla. Sillä voidaan ohjata 12 servoa yhtäaikaisesti. Arduino Mega kehitysalustaa ja PWM pulssitusta käytettäessä voidaan ohjata jopa 48 servoa yhtä aikaa.
 
 ![Micro_servo](https://learn.adafruit.com/system/assets/assets/000/009/657/medium800/beaglebone_micro_servo.jpg?1396894817)
 
+Tavanomaisen servon liike vaihtelee yleensä 0 ja 180 asteen välillä. Ohjelmakoodissa arvo 0 saa servon liikkumaan toiseen ääriasentoon, arvo 90 keskelle ja arvo 180 toiseen ääriasentoon. Erityisesti mikroservoissa liike saattaa kuitenkin olla pienempi. Käyttäessäsi mikroservoa aseta tämän vuoksi aluksi servon toisen ääripään maksimiarvo pienemmäksi kuin 180 (esim. 165). Tällöin myös servon keskiasennon arvo on pienempi kuin 90.
+
 ### Servon kytkeminen Arduinoon
 
-Servo kytketään siten että:
+Servo kytketään siten että :
 
 1. ruskeaan tai mustaan reunassa olevaan johtimeen kytketään maa/GND
 
-2. punaiseen keskellä olevaan johtimeen kytketään 5v-virta
+2. punaiseen johtimeen kytketään 5v-virta
 
-3. reunassa olevaan valkoiseen tai keltaiseen johtimeen kytketään arduinon pinni jolla servoa ohjataan
+3. reunassa tai keskellä olevaan valkoiseen, keltaiseen tai oranssiin johtimeen kytketään arduinon output pinni, jolla servoa ohjataan
 
-Servolle kannataa kytkeä oma virtalähde, koska se vie paljon virtaa. Se tarvitsee virtaa enemmän kuin arduino pystyy antamaan. Silloin arduinon ja servon virtalähteen maat on kytkettävä yhteen.
+Pienet servot voi testikäytössä liittää suoraan Arduinon +5 Volttiin. Isommalle servolle tai useammalle pikkuservolle kannataa kytkeä oma virtalähde, koska ne vievät virtaa enemmän kuin Arduino pystyy antamaan. Silloin Arduinon ja servon virtalähteen maat on kytkettävä yhteen.
 
 ![Servoconnection](http://farm3.staticflickr.com/2949/15320711629_2823cf35b8_b.jpg)
 
-Seuraava koodi heiluttelee yhtä servoa asennosta toiseen:
+Seuraava koodi heiluttelee yhtä servoa asennosta toiseen. Arvot on tässä koodissa asetettu pienille servoille sopiviksi:
 
     #include <Servo.h>
 
@@ -30,7 +32,7 @@ Seuraava koodi heiluttelee yhtä servoa asennosta toiseen:
 
     ekaServo.attach(9); //käynnistää ekaservo nimisen servo-objektin pinnissä 9
 
-    ekaServo.write(90); // asettaa servon keskelle, 90 asteen kulmaan
+    ekaServo.write(77); // asettaa servon keskelle, 90 asteen kulmaan
 
     delay(1000); // servolle pitää antaa aikaa liikkua
 
@@ -44,11 +46,11 @@ Seuraava koodi heiluttelee yhtä servoa asennosta toiseen:
 
     delay(1000);
 
-    ekaServo.write(180); // käskee servon vastakkaiseen äärilaitaan, 180 asteen kulmaan
+    ekaServo.write(161); // käskee servon vastakkaiseen äärilaitaan, 180 asteen kulmaan
 
     delay(1000);
 
-    ekaServo.write(90); // takaisin keskelle ja odotellaan 5 sekuntia
+    ekaServo.write(77); // takaisin keskelle ja odotellaan 5 sekuntia
 
     delay(5000);
 
