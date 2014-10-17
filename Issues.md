@@ -5,7 +5,7 @@ Voit esitellä oman projektisi, aloittaa keskustelun, jakaa tietoa tai kysyä ne
 mknkjkjkj 
 nkjkj
 
-http://farm4.staticflickr.com/3946/15532643356_b90069527a_b.jpg
+![Teksti](http://farm4.staticflickr.com/3946/15532643356_b90069527a_b.jpg)
 
 
 
