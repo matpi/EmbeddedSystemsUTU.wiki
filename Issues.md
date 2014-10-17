@@ -6,6 +6,10 @@ Valitse Issues klikkaamalla ympyrän sisällä olevaa huutomerkkiä ja kirjoita 
 
 ![Teksti](http://farm4.staticflickr.com/3946/15532643356_b90069527a_b.jpg)
 
+nmnjj
+
+![New Iss](http://farm4.staticflickr.com/3940/15556408325_0ab6df183f_b.jpg)
+
 
 
 
