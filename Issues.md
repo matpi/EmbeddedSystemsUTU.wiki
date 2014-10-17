@@ -2,8 +2,7 @@ Voit esitellä oman projektisi, aloittaa keskustelun, jakaa tietoa tai kysyä ne
 
 ![Issues_kirjautuminen](http://farm4.staticflickr.com/3927/15370643550_892248efec_b.jpg)
 
-mknkjkjkj 
-nkjkj
+Valitse Issues klikkaamalla ympyrän sisällä olevaa huutomerkkiä ja kirjoita viestisi.
 
 ![Teksti](http://farm4.staticflickr.com/3946/15532643356_b90069527a_b.jpg)
 
