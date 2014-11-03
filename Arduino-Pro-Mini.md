@@ -1,2 +1,2 @@
 Alkuperäinen Arduino Pro Mini on ATMega168 mikropiiriin perustuva kehitysalusta, jossa on 14 digitaalista input/output pinniä (6 kpl PWM) sekä 8 analogista input pinniä. Alustalla ei ole omaa ohjelmointiin tarvittavaa USB piiriä tai liitäntää, vaan se tarvitsee erillisen Sparkfun USB-ohjainlevyn. Pro mini Arduinoa valmistetaan 3,3V/8MHz ja 5V/16 MHz versioina. 
-![Pro Mini](http://arduino.cc/en/uploads/Main/ArduinoProMini_Front_3v3.jpg)
+   ![Pro Mini](http://arduino.cc/en/uploads/Main/ArduinoProMini_Front_3v3.jpg)
