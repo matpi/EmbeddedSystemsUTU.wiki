@@ -2,4 +2,6 @@ Alkuperäinen Arduino Pro Mini on ATMega168 mikropiiriin perustuva kehitysalusta
 
 Vastaavaa Pro Mini alustaa tehdään myös erilaisina rinnakkaistuotteina muiden elektroniikkavalmistajien toimesta. Näissä eri versioissa on vaihtelua levyn rakenteen ja ominaisuuksien suhteen. Mikropiirinä käytetäänkin esimerkiksi ATMega328 tyyppistä piiriä tai luultavammin sen kopiota. Meillä käytössä olevissa levyissä on Atmel Mega 328P AU1434 piiri. USB -ohjainlevyn sovitinpiirinä on SILABS  CP2102 DCF052 1429+ ...tätä varten tietokoneeseen on ladattava sopiva ajuri, joka löytyy esimerkiksi SILICON LABS www-sivustolta: http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx
 
+![ProMini_usb](http://farm9.staticflickr.com/8399/15518992290_b028861417_b.jpg)
+
  
