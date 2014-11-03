@@ -4,4 +4,8 @@ Vastaavaa Pro Mini alustaa tehdään myös erilaisina rinnakkaistuotteina muiden
 
 ![ProMini_usb](http://farm9.staticflickr.com/8399/15518992290_b028861417_b.jpg)
 
+nmnkmjn
+
+![BBR2](http://farm8.staticflickr.com/7556/15518477618_a92e714a07_b.jpg)
+
  
