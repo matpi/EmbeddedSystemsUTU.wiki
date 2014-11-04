@@ -6,13 +6,13 @@ Alla olevassa koodissa on erotettu ultraäänisensorin lukeminen ja matkan laske
 
 
 
-    int echoPin = 7;
+    int echoPin = 7; // Määritellään, mihin Arduino pinniin echoPin yhdistetään
 
-    int trigPin = 8;
+    int trigPin = 8; // Määritellään, mihin Arduino pinniin trigPin yhdistetään
 
-    long kesto = 0;
+    long kesto = 0; // Määritellään long-tyyppinen muuttuja nimeltä kesto
 
-    long matka = 0;
+    long matka = 0; // Määritellään long-tyyppinen muuttuja nimeltä matka
 
     void setup()
 
@@ -20,9 +20,9 @@ Alla olevassa koodissa on erotettu ultraäänisensorin lukeminen ja matkan laske
 
     Serial.begin (9600);
 
-    pinMode(trigPin, OUTPUT);
+    pinMode(trigPin, OUTPUT); // Määritellään trigPin outputiksi
 
-    pinMode(echoPin, INPUT);
+    pinMode(echoPin, INPUT); // Määritellään echoPin inputiksi
 
     }
 
@@ -30,7 +30,7 @@ Alla olevassa koodissa on erotettu ultraäänisensorin lukeminen ja matkan laske
 
     {
 
-    ultra();
+    ultra(); // Määritellään ultra -niminen fuktio
 
     Serial.println(matka);
 
@@ -38,7 +38,7 @@ Alla olevassa koodissa on erotettu ultraäänisensorin lukeminen ja matkan laske
 
     }
 
-    void ultra()
+    void ultra()  // Kutsutaan ultra 
 
     {
 
