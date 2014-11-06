@@ -70,7 +70,7 @@ Ympäri pyörivän servon kytkeminen arduinoon tapahtuu samalla tavalla kuin tav
 
 ### Tehtävä: 
 
-Kokeile seuraavaa koodia:
+Kokeile oheista koodia: tämän ohjelman avulla servon pitäisi pysyä kahdeksan sekuntia paikallaan ja pyörähtää sitten yhden sekunnin ajan toiseen suuntaan. Sitten servon tulisi taas pysyä kahdeksan sekuntia paikallaan ja sen jälkeen pyörähtää yhden sekunnin ajan vastakkaiseen suuntaan. Jos servo on jatkuvassa pienessä liikkeessä myös oletetun tauon aikana, käännä varovasti pienen ruuvitaltan kärjellä servon sisällä olevaa trimmeriä jompaan kumpaan suuntaan. Säädä trimmeri sellaiseen asentoon, että servo pysyy paikallaan ohjelman mukaisesti.
 
 <pre>
 #include&nbsp;&lt;<span style="color: #CC6600;">Servo</span>.h&gt;
