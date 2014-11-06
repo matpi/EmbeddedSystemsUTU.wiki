@@ -70,41 +70,43 @@ Ympäri pyörivän servon kytkeminen arduinoon tapahtuu samalla tavalla kuin tav
 
 ### Tehtävä: 
 
-[quote]
-#include <[color=#CC6600]Servo[/color].h>
+Kokeile seuraavaa koodia:
 
-[color=#CC6600]Servo[/color] ekaServo; [color=#7E7E7E]// luodaan servo-objekti nimeltä ekaservo[/color]
+<pre>
+#include&nbsp;&lt;<span style="color: #CC6600;">Servo</span>.h&gt;
 
-[color=#CC6600]void[/color] [color=#CC6600][b]setup[/b][/color]()
+<span style="color: #CC6600;">Servo</span> ekaServo; <span style="color: #7E7E7E;">// luodaan servo-objekti nimelt&#228; ekaservo</span>
 
-{
-
-ekaServo.[color=#CC6600]attach[/color](9); [color=#7E7E7E]//käynnistää ekaservo nimisen servo-objektin pinnissä 9[/color]
-
-}
-
-[color=#CC6600]void[/color] [color=#CC6600][b]loop[/b][/color]()
+<span style="color: #CC6600;">void</span> <span style="color: #CC6600;"><b>setup</b></span>()
 
 {
 
-ekaServo.[color=#CC6600]write[/color](90); [color=#7E7E7E]// käskee servon pysyä paikallaan[/color]
-
-[color=#CC6600]delay[/color](8000);
-
-ekaServo.[color=#CC6600]write[/color](80); [color=#7E7E7E]// käskee servon pyöriä toiseen suuntaan[/color]
-
-[color=#CC6600]delay[/color](1000);
-
-ekaServo.[color=#CC6600]write[/color](90); [color=#7E7E7E]// käskee servon pysyä paikallaan [/color]
-
-[color=#CC6600]delay[/color](8000);
-
-ekaServo.[color=#CC6600]write[/color](100); [color=#7E7E7E]// käskee servon pyöriä vastakkaiseen suuntaan [/color]
-
-[color=#CC6600]delay[/color](1000);
+ekaServo.<span style="color: #CC6600;">attach</span>(9); <span style="color: #7E7E7E;">//k&#228;ynnist&#228;&#228; ekaservo nimisen servo-objektin pinniss&#228; 9</span>
 
 }
 
-[/quote]
+<span style="color: #CC6600;">void</span> <span style="color: #CC6600;"><b>loop</b></span>()
+
+{
+
+ekaServo.<span style="color: #CC6600;">write</span>(90); <span style="color: #7E7E7E;">// k&#228;skee servon pysy&#228; paikallaan</span>
+
+<span style="color: #CC6600;">delay</span>(8000);
+
+ekaServo.<span style="color: #CC6600;">write</span>(80); <span style="color: #7E7E7E;">// k&#228;skee servon py&#246;ri&#228; toiseen suuntaan</span>
+
+<span style="color: #CC6600;">delay</span>(1000);
+
+ekaServo.<span style="color: #CC6600;">write</span>(90); <span style="color: #7E7E7E;">// k&#228;skee servon pysy&#228; paikallaan </span>
+
+<span style="color: #CC6600;">delay</span>(8000);
+
+ekaServo.<span style="color: #CC6600;">write</span>(100); <span style="color: #7E7E7E;">// k&#228;skee servon py&#246;ri&#228; vastakkaiseen suuntaan </span>
+
+<span style="color: #CC6600;">delay</span>(1000);
+
+}
+
+</pre>
 
 Yritä luoda kytkentä, jossa ultraäänianturi toimii etäisyysmittarina, ja saa ympäri pyörivän servon pyörimissuunnan muuttumaan tietyllä etäisyydellä. Kokeile tätä ensin yhdellä servolla ja sitten kahdella servolla. Kun saat tehtävän ratkaistua, mieti kuinka tehtävää voisi soveltaa itse liikkuvaan robottiautoon, joka osaa väistää esteitä.
