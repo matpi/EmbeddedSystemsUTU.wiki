@@ -22,7 +22,7 @@ Pienet servot voi testikäytössä liittää suoraan Arduinon +5 Volttiin.
 
 Isommalle servolle tai useammalle pikkuservolle kannataa kytkeä oma virtalähde, koska ne vievät virtaa enemmän kuin Arduino pystyy antamaan. Silloin Arduinon ja servon virtalähteen maat on kytkettävä yhteen.
 
-![Servoconnection](http://farm3.staticflickr.com/2949/15320711629_2823cf35b8_b.jpg)
+![Servo_battery](http://farm4.staticflickr.com/3955/15107041024_ae527d392d_b.jpg)
 
 Seuraava koodi heiluttelee yhtä servoa asennosta toiseen. Arvot on tässä koodissa asetettu pienille servoille sopiviksi:
 
