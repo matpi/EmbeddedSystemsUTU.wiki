@@ -72,42 +72,39 @@ Ympäri pyörivän servon kytkeminen arduinoon tapahtuu samalla tavalla kuin tav
 
 Kokeile oheista koodia: tämän koodin avulla servon pitäisi pysyä kahdeksan sekuntia paikallaan ja pyörähtää sitten yhden sekunnin ajan toiseen suuntaan. Sen jälkeen servon tulisi taas pysyä kahdeksan sekuntia paikallaan ja sitten pyöriä yhden sekunnin ajan vastakkaiseen suuntaan. Jos servo on jatkuvassa pienessä liikkeessä myös oletetun tauon aikana, käännä varovasti pienen ruuvitaltan kärjellä servon sisällä olevaa trimmeriä jompaan kumpaan suuntaan. Säädä trimmeri sellaiseen asentoon, että servo pysyy paikallaan ohjelman mukaisesti.
 
-<pre>
-#include&nbsp;&lt;<span style="color: #CC6600;">Servo</span>.h&gt;
+#include <Servo.h>
 
-<span style="color: #CC6600;">Servo</span> ekaServo; <span style="color: #7E7E7E;">// luodaan servo-objekti nimelt&#228; ekaServo</span>
+Servo ekaServo; // luodaan servo-objekti nimeltä ekaservo
 
-<span style="color: #CC6600;">void</span> <span style="color: #CC6600;"><b>setup</b></span>()
-
-{
-
-ekaServo.<span style="color: #CC6600;">attach</span>(9); <span style="color: #7E7E7E;">//k&#228;ynnist&#228;&#228; ekaServo nimisen servo-objektin pinniss&#228; 9</span>
-
-}
-
-<span style="color: #CC6600;">void</span> <span style="color: #CC6600;"><b>loop</b></span>()
+void setup()
 
 {
 
-ekaServo.<span style="color: #CC6600;">write</span>(90); <span style="color: #7E7E7E;">// k&#228;skee servon pysy&#228; paikallaan</span>
-
-<span style="color: #CC6600;">delay</span>(8000);
-
-ekaServo.<span style="color: #CC6600;">write</span>(80); <span style="color: #7E7E7E;">// k&#228;skee servon py&#246;ri&#228; toiseen suuntaan</span>
-
-<span style="color: #CC6600;">delay</span>(1000);
-
-ekaServo.<span style="color: #CC6600;">write</span>(90); <span style="color: #7E7E7E;">// k&#228;skee servon pysy&#228; paikallaan </span>
-
-<span style="color: #CC6600;">delay</span>(8000);
-
-ekaServo.<span style="color: #CC6600;">write</span>(100); <span style="color: #7E7E7E;">// k&#228;skee servon py&#246;ri&#228; vastakkaiseen suuntaan </span>
-
-<span style="color: #CC6600;">delay</span>(1000);
+ekaServo.attach(9); //käynnistää ekaservo nimisen servo-objektin pinnissä 9
 
 }
 
-</pre>
+void loop()
+
+{
+
+ekaServo.write(90); // käskee servon pysyä paikallaan
+
+delay(8000);
+
+ekaServo.write(80); // käskee servon pyöriä toiseen suuntaan
+
+delay(1000);
+
+ekaServo.write(90); // käskee servon pysyä paikallaan 
+
+delay(8000);
+
+ekaServo.write(100); // käskee servon pyöriä vastakkaiseen suuntaan 
+
+delay(1000);
+
+}
 
 ### Tehtävä 2:
 
