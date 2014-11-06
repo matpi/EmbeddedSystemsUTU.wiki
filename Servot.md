@@ -64,10 +64,46 @@ Seuraava koodi heiluttelee yhtä servoa asennosta toiseen. Arvot on tässä kood
 
 On olemassa myös 360 astetta kääntyviä eli ympäri pyöriviä (continuous rotation) servoja. Tällaisia servoja käytetään esim. robottiauton moottoreina tai muissa jatkuvaa pyörimisliikettä hyödyntävissä sovelluksissa. Esim. Parallax valmistaa tällaisia servoja http://www.parallax.com/sites/default/files/downloads/900-00008-Continuous-Rotation-Servo-Documentation-v2.2.pdf. Myös tavallisesta servosta voi tehdä ympäri pyörivän. Netin keskustelufoorumeilta löytyy ohjeita tähän: esimerkkinä http://www.ruuvipenkki.fi/foorumi/viewtopic.php?f=15&t=66
 
-Ympäri pyörivän servon kytkeminen arduinoon tapahtuu samalla tavalla kuin tavanomaisen servon kytkentä. Pyörimissuunnan vaihto tapahtuu koodin avulla. Nyt on vain etsittävä koodin parametrejä vaihtamalla ja/tai potentiometristä säätämällä servon nollakohta, jossa servo pysyy paikallaan. Nollakohdan ylittävä tai alittava arvo saa servon pyörimään jompaan kumpaan suuntaan. Servomoottorin huonona puolena on, että se tarvitsee jatkuvan ohjausvirran.
+Ympäri pyörivän servon kytkeminen arduinoon tapahtuu samalla tavalla kuin tavanomaisen servon kytkentä. Pyörimissuunnan vaihto tapahtuu koodin avulla. Nyt on vain etsittävä koodin parametrejä vaihtamalla ja/tai potentiometristä säätämällä servon nollakohta, jossa servo pysyy paikallaan. Käskyllä ekaServo.write(90) eli käskyn parametrilla 90 servon pitäisi pysyä paikallaan. Nollakohdan ylittävä tai alittava arvo saa servon pyörimään jompaan kumpaan suuntaan. Servomoottorin huonona puolena on, että se tarvitsee jatkuvan ohjausvirran.
 
 ![Servo-battery](http://farm4.staticflickr.com/3955/15107041024_ae527d392d_b.jpg)
 
 ### Tehtävä: 
+
+Kokeile seuraavaa koodia:
+
+#include <Servo.h>
+
+Servo ekaServo; // luodaan servo-objekti nimeltä ekaservo
+
+void setup()
+
+{
+
+ekaServo.attach(9); //käynnistää ekaservo nimisen servo-objektin pinnissä 9
+
+}
+
+void loop()
+
+{
+
+ekaServo.write(90); // käskee servon pysyä paikallaan
+
+delay(8000);
+
+ekaServo.write(80); // käskee servon pyöriä toiseen suuntaan
+
+delay(1000);
+
+ekaServo.write(90); // käskee servon pysyä paikallaan 
+
+delay(8000);
+
+ekaServo.write(100); // käskee servon pyöriä vastakkaiseen suuntaan 
+
+delay(1000);
+
+}
 
 Yritä luoda kytkentä, jossa ultraäänianturi toimii etäisyysmittarina, ja saa ympäri pyörivän servon pyörimissuunnan muuttumaan tietyllä etäisyydellä. Kokeile tätä ensin yhdellä servolla ja sitten kahdella servolla. Kun saat tehtävän ratkaistua, mieti kuinka tehtävää voisi soveltaa itse liikkuvaan robottiautoon, joka osaa väistää esteitä.
