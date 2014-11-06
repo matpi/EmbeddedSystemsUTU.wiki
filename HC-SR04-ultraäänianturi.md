@@ -6,9 +6,9 @@ Alla olevassa koodissa on erotettu ultraäänisensorin lukeminen ja matkan laske
 
 
 
-    int echoPin = 7; // Määritellään, mihin Arduino pinniin echoPin yhdistetään
+    int echoPin = 11; // Määritellään, mihin Arduino pinniin echoPin yhdistetään
 
-    int trigPin = 8; // Määritellään, mihin Arduino pinniin trigPin yhdistetään
+    int trigPin = 12; // Määritellään, mihin Arduino pinniin trigPin yhdistetään
 
     long kesto = 0; // Määritellään long-tyyppinen muuttuja nimeltä kesto
 
