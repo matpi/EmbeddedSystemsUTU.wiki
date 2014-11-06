@@ -28,13 +28,13 @@ Seuraava koodi heiluttelee yhtä servoa asennosta toiseen. Arvot on tässä kood
 
     #include <Servo.h>
 
-    Servo ekaServo; // luodaan servo-objekti nimeltä ekaservo
+    Servo ekaServo; // luodaan servo-objekti nimeltä ekaServo
 
     void setup()
 
     {
 
-    ekaServo.attach(9); //käynnistää ekaservo nimisen servo-objektin pinnissä 9
+    ekaServo.attach(9); //käynnistää ekaServo nimisen servo-objektin pinnissä 9
 
     ekaServo.write(77); // asettaa servon keskelle, 90 asteen kulmaan
 
@@ -75,13 +75,13 @@ Kokeile oheista koodia: tämän koodin avulla servon pitäisi pysyä kahdeksan s
 <pre>
 #include&nbsp;&lt;<span style="color: #CC6600;">Servo</span>.h&gt;
 
-<span style="color: #CC6600;">Servo</span> ekaServo; <span style="color: #7E7E7E;">// luodaan servo-objekti nimelt&#228; ekaservo</span>
+<span style="color: #CC6600;">Servo</span> ekaServo; <span style="color: #7E7E7E;">// luodaan servo-objekti nimelt&#228; ekaServo</span>
 
 <span style="color: #CC6600;">void</span> <span style="color: #CC6600;"><b>setup</b></span>()
 
 {
 
-ekaServo.<span style="color: #CC6600;">attach</span>(9); <span style="color: #7E7E7E;">//k&#228;ynnist&#228;&#228; ekaservo nimisen servo-objektin pinniss&#228; 9</span>
+ekaServo.<span style="color: #CC6600;">attach</span>(9); <span style="color: #7E7E7E;">//k&#228;ynnist&#228;&#228; ekaServo nimisen servo-objektin pinniss&#228; 9</span>
 
 }
 
