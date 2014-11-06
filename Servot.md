@@ -68,9 +68,9 @@ Ympäri pyörivän servon kytkeminen arduinoon tapahtuu samalla tavalla kuin tav
 
 ![Servo-battery](http://farm4.staticflickr.com/3955/15107041024_ae527d392d_b.jpg)
 
-### Tehtävä: 
+### Tehtävä 1: 
 
-Kokeile oheista koodia: tämän ohjelman avulla servon pitäisi pysyä kahdeksan sekuntia paikallaan ja pyörähtää sitten yhden sekunnin ajan toiseen suuntaan. Sitten servon tulisi taas pysyä kahdeksan sekuntia paikallaan ja sen jälkeen pyörähtää yhden sekunnin ajan vastakkaiseen suuntaan. Jos servo on jatkuvassa pienessä liikkeessä myös oletetun tauon aikana, käännä varovasti pienen ruuvitaltan kärjellä servon sisällä olevaa trimmeriä jompaan kumpaan suuntaan. Säädä trimmeri sellaiseen asentoon, että servo pysyy paikallaan ohjelman mukaisesti.
+Kokeile oheista koodia: tämän koodin avulla servon pitäisi pysyä kahdeksan sekuntia paikallaan ja pyörähtää sitten yhden sekunnin ajan toiseen suuntaan. Sen jälkeen servon tulisi taas pysyä kahdeksan sekuntia paikallaan ja sitten pyöriä yhden sekunnin ajan vastakkaiseen suuntaan. Jos servo on jatkuvassa pienessä liikkeessä myös oletetun tauon aikana, käännä varovasti pienen ruuvitaltan kärjellä servon sisällä olevaa trimmeriä jompaan kumpaan suuntaan. Säädä trimmeri sellaiseen asentoon, että servo pysyy paikallaan ohjelman mukaisesti.
 
 <pre>
 #include&nbsp;&lt;<span style="color: #CC6600;">Servo</span>.h&gt;
@@ -108,5 +108,7 @@ ekaServo.<span style="color: #CC6600;">write</span>(100); <span style="color: #7
 }
 
 </pre>
+
+### Tehtävä 2:
 
 Yritä luoda kytkentä, jossa ultraäänianturi toimii etäisyysmittarina, ja saa ympäri pyörivän servon pyörimissuunnan muuttumaan tietyllä etäisyydellä. Kokeile tätä ensin yhdellä servolla ja sitten kahdella servolla. Kun saat tehtävän ratkaistua, mieti kuinka tehtävää voisi soveltaa itse liikkuvaan robottiautoon, joka osaa väistää esteitä.
