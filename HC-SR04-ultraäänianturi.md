@@ -50,7 +50,7 @@ Alla olevassa koodissa on erotettu ultraäänisensorin lukeminen ja matkan laske
 
     kesto = pulseIn(echoPin, HIGH);
 
-    matka = kesto/58.2; // Muuttujan matka arvo muutetaan senttimetreiksi tämän kaavan avulla
+    matka = kesto/58.2; // Muuttujan matka arvo muutetaan senttimetreiksi tällä kaavalla
 
     return;
 
