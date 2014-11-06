@@ -16,7 +16,11 @@ Servo kytketään siten että :
 
 3. reunassa tai keskellä olevaan valkoiseen, keltaiseen tai oranssiin johtimeen kytketään arduinon output pinni, jolla servoa ohjataan
 
-Pienet servot voi testikäytössä liittää suoraan Arduinon +5 Volttiin. Isommalle servolle tai useammalle pikkuservolle kannataa kytkeä oma virtalähde, koska ne vievät virtaa enemmän kuin Arduino pystyy antamaan. Silloin Arduinon ja servon virtalähteen maat on kytkettävä yhteen.
+Pienet servot voi testikäytössä liittää suoraan Arduinon +5 Volttiin.
+
+![Servo-conn](http://farm8.staticflickr.com/7572/15728480062_045e8d31a1_b.jpg)
+
+Isommalle servolle tai useammalle pikkuservolle kannataa kytkeä oma virtalähde, koska ne vievät virtaa enemmän kuin Arduino pystyy antamaan. Silloin Arduinon ja servon virtalähteen maat on kytkettävä yhteen.
 
 ![Servoconnection](http://farm3.staticflickr.com/2949/15320711629_2823cf35b8_b.jpg)
 
