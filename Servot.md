@@ -74,37 +74,37 @@ Kokeile oheista koodia: tämän koodin avulla servon pitäisi pysyä kahdeksan s
 
 #include <Servo.h>
 
-Servo ekaServo; // luodaan servo-objekti nimeltä ekaservo
+  Servo ekaServo; // luodaan servo-objekti nimeltä ekaservo
 
-void setup()
+  void setup()
 
-{
+  {
 
-ekaServo.attach(9); //käynnistää ekaservo nimisen servo-objektin pinnissä 9
+  ekaServo.attach(9); //käynnistää ekaservo nimisen servo-objektin pinnissä 9
 
-}
+  }
 
-void loop()
+  void loop()
 
-{
+  {
 
-ekaServo.write(90); // käskee servon pysyä paikallaan
+  ekaServo.write(90); // käskee servon pysyä paikallaan
 
-delay(8000);
+  delay(8000);
 
-ekaServo.write(80); // käskee servon pyöriä toiseen suuntaan
+  ekaServo.write(80); // käskee servon pyöriä toiseen suuntaan
 
-delay(1000);
+  delay(1000);
 
-ekaServo.write(90); // käskee servon pysyä paikallaan 
+  ekaServo.write(90); // käskee servon pysyä paikallaan 
 
-delay(8000);
+  delay(8000);
 
-ekaServo.write(100); // käskee servon pyöriä vastakkaiseen suuntaan 
+  ekaServo.write(100); // käskee servon pyöriä vastakkaiseen suuntaan 
 
-delay(1000);
+  delay(1000);
 
-}
+  }
 
 ### Tehtävä 2:
 
