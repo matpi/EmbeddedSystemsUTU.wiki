@@ -70,40 +70,41 @@ Ympäri pyörivän servon kytkeminen arduinoon tapahtuu samalla tavalla kuin tav
 
 ### Tehtävä: 
 
-Kokeile seuraavaa koodia:
+[quote]
+#include <[color=#CC6600]Servo[/color].h>
 
-#include <Servo.h>
+[color=#CC6600]Servo[/color] ekaServo; [color=#7E7E7E]// luodaan servo-objekti nimeltä ekaservo[/color]
 
-Servo ekaServo; // luodaan servo-objekti nimeltä ekaservo
-
-void setup()
-
-{
-
-ekaServo.attach(9); //käynnistää ekaservo nimisen servo-objektin pinnissä 9
-
-}
-
-void loop()
+[color=#CC6600]void[/color] [color=#CC6600][b]setup[/b][/color]()
 
 {
 
-ekaServo.write(90); // käskee servon pysyä paikallaan
-
-delay(8000);
-
-ekaServo.write(80); // käskee servon pyöriä toiseen suuntaan
-
-delay(1000);
-
-ekaServo.write(90); // käskee servon pysyä paikallaan 
-
-delay(8000);
-
-ekaServo.write(100); // käskee servon pyöriä vastakkaiseen suuntaan 
-
-delay(1000);
+ekaServo.[color=#CC6600]attach[/color](9); [color=#7E7E7E]//käynnistää ekaservo nimisen servo-objektin pinnissä 9[/color]
 
 }
+
+[color=#CC6600]void[/color] [color=#CC6600][b]loop[/b][/color]()
+
+{
+
+ekaServo.[color=#CC6600]write[/color](90); [color=#7E7E7E]// käskee servon pysyä paikallaan[/color]
+
+[color=#CC6600]delay[/color](8000);
+
+ekaServo.[color=#CC6600]write[/color](80); [color=#7E7E7E]// käskee servon pyöriä toiseen suuntaan[/color]
+
+[color=#CC6600]delay[/color](1000);
+
+ekaServo.[color=#CC6600]write[/color](90); [color=#7E7E7E]// käskee servon pysyä paikallaan [/color]
+
+[color=#CC6600]delay[/color](8000);
+
+ekaServo.[color=#CC6600]write[/color](100); [color=#7E7E7E]// käskee servon pyöriä vastakkaiseen suuntaan [/color]
+
+[color=#CC6600]delay[/color](1000);
+
+}
+
+[/quote]
 
 Yritä luoda kytkentä, jossa ultraäänianturi toimii etäisyysmittarina, ja saa ympäri pyörivän servon pyörimissuunnan muuttumaan tietyllä etäisyydellä. Kokeile tätä ensin yhdellä servolla ja sitten kahdella servolla. Kun saat tehtävän ratkaistua, mieti kuinka tehtävää voisi soveltaa itse liikkuvaan robottiautoon, joka osaa väistää esteitä.
