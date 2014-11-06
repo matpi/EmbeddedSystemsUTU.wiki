@@ -18,7 +18,7 @@ Alla olevassa koodissa on erotettu ultraäänisensorin lukeminen ja matkan laske
 
     {
 
-    Serial.begin (9600);
+    Serial.begin (9600); // Komento avaa sarjaliikenteen tietokoneelle nopeudella 9600 bps
 
     pinMode(trigPin, OUTPUT); // Määritellään trigPin outputiksi
 
@@ -32,7 +32,7 @@ Alla olevassa koodissa on erotettu ultraäänisensorin lukeminen ja matkan laske
 
     ultra(); // Määritellään ultra -niminen fuktio
 
-    Serial.println(matka);
+    Serial.println(matka); "Serial.println" komento vaihtaa riviä tulostuksen jälkeen
 
     delay(50);
 
@@ -50,7 +50,7 @@ Alla olevassa koodissa on erotettu ultraäänisensorin lukeminen ja matkan laske
 
     kesto = pulseIn(echoPin, HIGH);
 
-    matka = kesto/58.2;
+    matka = kesto/58.2; // Muuttujan matka arvo muutetaan senttimetreiksi tämän kaavan avulla
 
     return;
 
