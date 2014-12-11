@@ -2,7 +2,7 @@
 
 Kurssin aikana opitaan ohjelmointia Arduino kehitysympäristöissä. Opiskelijat suunnittelevat ja toeteuttavat kurssin kuluessa oman Arduino projektin. Tutustuminen Arduinon ohjelmoinnin perusteisiin ja erilaisten sensorien ja aktuaattoreiden käyttöön tapahtuu oppilaitoksen materiaalien parissa. Omiin projekteihin opiskelijat hankkivat materiaalit itse.
 
-![Robot](http://farm8.staticflickr.com/7560/15811031249_7f50f73670_b.jpg)
+![Robot](http://farm9.staticflickr.com/8653/15996409142_3a70cda836_b.jpg)
 
 ![](http://3.bp.blogspot.com/-iKT39d0Arvo/Uwd5g-rORZI/AAAAAAAAALY/ZZxwpYMMTRM/s1600/kellopro.jpg)
 
