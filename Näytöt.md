@@ -4,6 +4,10 @@ LCD näyttöön voidaan kytkeä I/O-expander moduuli, jolloin sen käyttö on yk
 
 ![i2C_expander](http://farm8.staticflickr.com/7512/16080252319_efdddd1d25_b.jpg)
 
+Eri valmistajilla on erilaisia ja eri kokoisia näyttöjä. Alla olevassa kuvassa on 16 merkin 2 rivinen näyttö, jossa on sininen taustavalo.
+
+![lcd-screen-blue](http://farm9.staticflickr.com/8635/16240485456_8e26094e71_b.jpg)
+
  I2C-väylissä pitää olla AINA ylösvetovastukset, eli ne kytketään esim 4,7k vastuksilla käyttöjänniteeseen. Alla on kytkentä arduinoon.
 
 
