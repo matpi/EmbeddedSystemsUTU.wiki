@@ -20,7 +20,7 @@ Näytön kytkeminen Arduinoon:
 
 ![LCDi2c](http://farm3.staticflickr.com/2874/10265116535_b59d85a5bd_o.png)
 
-Kun kytkennät on tehty, on aika kokeilla näytön käyttöä. LCD näytön protokolla olisi työläs koodata itse, mutta arduinolle on olemassa valmiita **kirjastoja** (_library_), jotka tekevät vaikeasta helppoa. Arduino ohjelman mukana tulee monia kirjastoja, mutta I2C moduulin kautta LCD-näytön ohjaaminen vaatii ulkopuolisen kirjaston asentamista.
+Kun kytkennät on tehty, on aika kokeilla näytön käyttöä. LCD näytön protokolla olisi työläs koodata itse, mutta arduinolle on olemassa valmiita **kirjastoja** (_library_), jotka tekevät vaikeasta helppoa. Arduino ohjelman mukana tulee monia kirjastoja, mutta I2C moduulin kautta LCD-näytön ohjaaminen vaatii ulkopuolisen kirjaston asentamista. Eri elektroniikkavalmistajilla I/O-expander moduuli on saatettu kytkeä eri tavoin LCD moduuliin. Sen vuoksi on tärkeää, että laitteelle löytyy sopiva kirjasto. Valmistajan nimellä voi Googlettaa laitteeseen sopivaa kirjastoa. Koulun näyttöihin kirjasto löytyy täältä: http://arduino-info.wikispaces.com/LCD-Blue-I2C
 
 Kirjasto asennetaan seuraavasti: 
 
@@ -28,4 +28,6 @@ Kirjasto asennetaan seuraavasti:
 
 2.Kun nyt käynnistät arduino-ohjelman uudestaan, kirjasto on asennettuna. 
 
-3.Kokeile kirjastoa. Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa "Hello World" esimerkki arduinoon. Kokeile muuttaa teksti mieleiseksi. Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään.
+3.Kokeile näytön toimintaaseuraavan esimerkkikoodin avulla:
+
+Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa "Hello World" esimerkki arduinoon. Kokeile muuttaa teksti mieleiseksi. Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään.
