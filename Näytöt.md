@@ -1,6 +1,10 @@
 ### LCD-näyttö I2C rajapinnalla
 
-LCD näyttöön voidaan kytkeä I/O-expander moduuli, jolloin sen käyttö on yksinkertaisempaa ja vie vähemmän pinnejä mikrokontrollerista. Lisäksi moduuliin on  integroitu taustavalon virransyöttö ja kontrastinsäätö. Moduuli tottelee I2C-protokollaa. I2C-väylässä on kaksi johdinta( kello ja datalinja) ja laitteet viestivät vetämällä vuorotellen jännitteen alas datalinjassa kellopulssin tahdissa. I2C-väylään voidaan liittää useita laitteita koska jokaista laitetta kutsutaan omalla osoitteella. I2C-väylissä pitää olla AINA ylösvetovastukset, eli ne kytketään esim 4,7k vastuksilla käyttöjänniteeseen. Alla on kytkentä arduinoon.
+LCD näyttöön voidaan kytkeä I/O-expander moduuli, jolloin sen käyttö on yksinkertaisempaa ja vie vähemmän pinnejä mikrokontrollerista. Lisäksi moduuliin on  integroitu taustavalon virransyöttö ja kontrastinsäätö. Moduuli tottelee I2C-protokollaa. I2C-väylässä on kaksi johdinta( kello ja datalinja) ja laitteet viestivät vetämällä vuorotellen jännitteen alas datalinjassa kellopulssin tahdissa. I2C-väylään voidaan liittää useita laitteita koska jokaista laitetta kutsutaan omalla osoitteella.
+
+![i2C_expander](http://farm8.staticflickr.com/7512/16080252319_efdddd1d25_b.jpg)
+
+ I2C-väylissä pitää olla AINA ylösvetovastukset, eli ne kytketään esim 4,7k vastuksilla käyttöjänniteeseen. Alla on kytkentä arduinoon.
 
 
 1.Kytke GND ja 5v jännite.
