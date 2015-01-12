@@ -30,4 +30,48 @@ Kirjasto asennetaan seuraavasti:
 
 3.Kokeile näytön toimintaaseuraavan esimerkkikoodin avulla:
 
+    #include <Wire.h> // Tämä tuo I2C-kirjaston käyttöön.
+
+    #include <LiquidCrystal_I2C.h> // Ja tämä LCD-kirjaston.
+    
+    #define BACKLIGHT_PIN 13 // tässä määritellään taustavalopinni
+   
+    LiquidCrystal_I2C lcd(0x27, 2, 1, 0, 4, 5, 6, 7, 3, POSITIVE);  // Asettaa LCD näytön osoitteen 
+    
+    void setup()
+    
+    {  
+   
+    pinMode ( BACKLIGHT_PIN, OUTPUT ); // asettaa taustavalopinnin OUTPUTiksi
+
+    digitalWrite ( BACKLIGHT_PIN, HIGH ); // sytyttää taustavalon
+  
+    lcd.begin(16,2);               // alustaa lcd-näytön
+
+    }
+   
+    void loop()
+    
+    {
+
+    lcd.print("Hello, world!");
+
+    delay(2000);
+
+    lcd.clear();    // tyhjentää näytön
+       
+    lcd.print(" Hello, Rauma!");
+    
+    delay(1000);
+    
+    lcd.setCursor(0,1);         // vaihtaa riviä
+
+    lcd.print(" Hello, Pori!");      
+
+    delay(1000);
+    
+    lcd.clear();
+    }
+
+
 Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa "Hello World" esimerkki arduinoon. Kokeile muuttaa teksti mieleiseksi. Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään.
