@@ -8,7 +8,7 @@ Eri valmistajilla on erilaisia ja eri kokoisia näyttöjä. Yllä olevassa kuvas
 
 ![lcd-screen-blue](http://farm9.staticflickr.com/8635/16240485456_8e26094e71_b.jpg)
 
-I2C-väylissä pitää olla AINA ylösvetovastukset, eli ne kytketään esim 4,7k vastuksilla käyttöjänniteeseen. Alla on kytkentä arduinoon. Alasvetovastukset on joillain valmistajilla integroitu suoraan näytön tai I/O-expanderin piirilevyyn, jolloin niitä ei tarvitse lisätä kytkentään.
+I2C-väylissä pitää olla AINA ylösvetovastukset, eli ne kytketään esim 4,7k vastuksilla käyttöjänniteeseen.  Alasvetovastukset on joillain elektroniikkavalmistajilla integroitu suoraan näytön tai I/O-expanderin piirilevyyn, jolloin niitä ei tarvitse lisätä kytkentään.
 
 Näytön kytkeminen Arduinoon:
 
