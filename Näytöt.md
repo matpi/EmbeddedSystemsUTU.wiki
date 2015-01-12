@@ -14,7 +14,7 @@ Näytön kytkeminen Arduinoon:
 
 1.Kytke GND ja 5v jännite.
 
-2.Kytke moduulien datapinnit(sda) ja kellopinnit(SCL) yhteen.
+2.Kytke moduulien datapinnit (SDA) ja kellopinnit (SCL) yhteen kuvan mukaisesti.
 
 3.Kytke kummastakin linjasta 4,7k vastukset 5v jännitteeseen. (Koululta löytyvissä näytöissä ei tarvita)
 
