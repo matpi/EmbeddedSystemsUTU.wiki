@@ -106,61 +106,61 @@ Kirjasto asennetaan seuraavasti:
 
     {
 
-  display.begin();  // aloittaa kirjaston käytön.
+    display.begin();  // aloittaa kirjaston käytön.
 
-  display.setContrast(50); // tällä arvolla voi säätää kontrastia.
+    display.setContrast(50); // tällä arvolla voi säätää kontrastia.
 
-  display.display(); // päivittää näytön.
+    display.display(); // päivittää näytön.
 
-  delay(2000);
+    delay(2000);
 
-  display.clearDisplay();  // tyhjentää näytön.
+    display.clearDisplay();  // tyhjentää näytön.
 
-  display.setTextSize(1); // fontin koko.
+    display.setTextSize(1); // fontin koko.
 
-  display.setTextColor(BLACK); //tekstin väri.
+    display.setTextColor(BLACK); //tekstin väri.
 
-  display.setCursor(0,0);  // mistä kirjoitus alkaa
+    display.setCursor(0,0);  // mistä kirjoitus alkaa
 
-  display.println("Hello, world!"); // tähän tulee jokin muuttuja tai teksti mikä tulostetaan.
+    display.println("Hello, world!"); // tähän tulee jokin muuttuja tai teksti mikä tulostetaan.
 
-  display.display();  //päivittää näytön.
+    display.display();  //päivittää näytön.
    
-  delay(2000);
+    delay(2000);
 
-  display.clearDisplay();
-
-
-  }
+    display.clearDisplay();
 
 
-  void loop() 
+    }
 
- {
 
-//Tässä kirjoitetaan vuorotellen kaksi ystävyyden tekstiä...
+    void loop() 
 
-display.clearDisplay();
+   {
 
-display.setCursor(0,0);
+   //Tässä kirjoitetaan vuorotellen kaksi ystävyyden tekstiä...
 
-display.println("Hello, Rauma!");
+   display.clearDisplay();
 
-display.display();
+   display.setCursor(0,0);
 
-delay(1000);
+   display.println("Hello, Rauma!");
 
-display.clearDisplay();
+   display.display();
 
-display.setCursor(0,0);
+   delay(1000);
 
-display.println("Hello, Pori!");
+   display.clearDisplay();
 
-display.display();
+   display.setCursor(0,0);
 
-delay(1000);
+   display.println("Hello, Pori!");
 
-}
+   display.display();
+
+   delay(1000);
+
+   }
 
 
 
