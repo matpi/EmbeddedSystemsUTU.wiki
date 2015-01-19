@@ -74,6 +74,7 @@ Kirjasto asennetaan seuraavasti:
     delay(1000);
     
     lcd.clear();
+
     }
 
 
@@ -143,31 +144,31 @@ Kirjasto asennetaan seuraavasti:
 
     void loop() 
 
-   {
+    {
 
-   ***//Tässä kirjoitetaan vuorotellen kaksi ystävyyden tekstiä...
+    //Tässä kirjoitetaan vuorotellen kaksi ystävyyden tekstiä...
 
-   display.clearDisplay();
+    display.clearDisplay();
 
-   display.setCursor(0,0);
+    display.setCursor(0,0);
 
-   display.println("Hello, Rauma!");
+    display.println("Hello, Rauma!");
 
-   display.display();
+    display.display();
 
-   delay(1000);
+    delay(1000);
 
-   display.clearDisplay();
+    display.clearDisplay();
 
-   display.setCursor(0,0);
+    display.setCursor(0,0);
 
-   display.println("Hello, Pori!");
+    display.println("Hello, Pori!");
 
-   display.display();
+    display.display();
 
-   delay(1000);
+    delay(1000);
 
-   }
+    }
 
 
    
