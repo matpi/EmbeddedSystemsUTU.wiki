@@ -8,6 +8,8 @@ Numeronäppäimistö
 
 ![Keypad](http://playground.arduino.cc/uploads/Main/keypad_pin_diagram.png)
 
+Kuva: http://playground.arduino.cc/Main/KeypadTutorial
+
 Moottoriohjaus shield
 
 RFID tunnistus
