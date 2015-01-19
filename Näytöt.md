@@ -87,13 +87,13 @@ Kun kytkennät on tehty, on aika kokeilla näytön käyttöä. Tämänkin LCD n�
 
 Kirjasto asennetaan seuraavasti: 
 
-1.Pura kansiot jotka sisältävät kirjastot arduinon ohjelmakansiossa olevaan "libraries"- kansioon. 
+1. Pura kansiot jotka sisältävät kirjastot arduinon ohjelmakansiossa olevaan "libraries"- kansioon. 
 
 2. Leikaa ja siirrä "robot control" kirjasto pois "libraries"-kansiosta koska se sisältää uusien kirjastojen kanssa ristiriitaisia tiedostoja.
 
-2.Kun nyt käynnistät arduino-ohjelman uudestaan, kirjastot ovat asennettuna. 
+3. Kun nyt käynnistät arduino-ohjelman uudestaan, kirjastot ovat asennettuna. 
 
-3.Kokeile kirjastoa. Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa esimerkki arduinoon.  Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään. Siinä tulostetaan pelkkää tekstiä:
+4. Kokeile kirjastoa. Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa esimerkki arduinoon.  Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään. Siinä tulostetaan pelkkää tekstiä:
 
 > **#include <<1>Adafruit_GFX.h<1>>** //näillä komennoilla lisätään kirjastot.
 
