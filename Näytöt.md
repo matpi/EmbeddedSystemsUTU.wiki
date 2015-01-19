@@ -32,6 +32,7 @@ Kirjasto asennetaan seuraavasti:
 
 
 
+***
 
     #include <Wire.h> // Tämä tuo I2C-kirjaston käyttöön.
 
