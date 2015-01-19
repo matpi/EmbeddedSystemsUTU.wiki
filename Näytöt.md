@@ -112,7 +112,6 @@ Kirjasto asennetaan seuraavasti:
 
     Adafruit_PCD8544 display = Adafruit_PCD8544(7, 6, 5, 4, 3);  // määritellään pinnit joita käytetään.
 
-
     void setup() 
 
     {
