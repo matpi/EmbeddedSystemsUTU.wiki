@@ -75,3 +75,103 @@ Kirjasto asennetaan seuraavasti:
 
 
 Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa "Hello World" esimerkki arduinoon. Kokeile muuttaa teksti mieleiseksi. 
+
+***
+### NOKIA 3310/5110 näyttö, SPI-väylällä
+
+Nokian eräs yleinen näyttömalli on erittäin suosittu harrastajien parissa. Se maksaa halvimmillaan pari euroa ja siihen on olemassa hyvät teksti ja grafiikkakirjastot. Kytke alla olevan kuvan mukaisesti:
+
+![Nokia LCD](http://farm6.staticflickr.com/5505/10389025073_1ebb7661f6_b.jpg)
+
+Kun kytkennät on tehty, on aika kokeilla näytön käyttöä. Tämänkin LCD näytön protokolla olisi työläs koodata itse, mutta arduinolle on olemassa valmiita **kirjastoja** (_library_), jotka tekevät vaikeasta helppoa. Arduino ohjelman mukana tulee monia kirjastoja, mutta Nokian näytön  ohjaaminen vaatii kahden eri ulkopuolisen kirjaston asentamista.
+
+Kirjasto asennetaan seuraavasti: 
+
+1.Pura kansiot jotka sisältävät kirjastot arduinon ohjelmakansiossa olevaan "libraries"- kansioon. 
+
+2. Leikaa ja siirrä "robot control" kirjasto pois "libraries"-kansiosta koska se sisältää uusien kirjastojen kanssa ristiriitaisia tiedostoja.
+
+2.Kun nyt käynnistät arduino-ohjelman uudestaan, kirjastot ovat asennettuna. 
+
+3.Kokeile kirjastoa. Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa esimerkki arduinoon.  Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään. Siinä tulostetaan pelkkää tekstiä:
+
+> **#include <<1>Adafruit_GFX.h<1>>** //näillä komennoilla lisätään kirjastot.
+
+> **#include <<1>Adafruit_PCD8544.h<1>>**
+
+
+> **Adafruit_PCD8544 display = Adafruit_PCD8544(7, 6, 5, 4, 3);**  // määritellään pinnit joita käytetään.
+
+
+
+> **void setup()** 
+
+>   **{**
+
+
+>   **display.begin();** // aloittaa kirjaston käytön.
+
+
+
+>  **display.setContrast(50);** // tällä arvolla voi säätää kontrastia.
+
+>   **display.display();** // päivittää näytön.
+
+>   **delay(2000);**
+
+>   **display.clearDisplay();**   // tyhjentää näytön.
+
+
+>   
+>   **display.setTextSize(1);** // fontin koko.
+
+>   **display.setTextColor(BLACK);** //tekstin väri.
+
+>   **display.setCursor(0,0);**  // mistä kirjoitus alkaa
+
+>   **display.println("Hello, world!");** // tähän tulee jokin muuttuja tai teksti mikä tulostetaan.
+
+
+>   **display.display();**  //päivittää näytön.
+>   
+>   **delay(2000);**
+
+> **display.clearDisplay();**
+
+
+> **}**
+
+
+> **void loop()** 
+
+> **{**
+
+> //Tässä kirjoitetaan vuorotellen kaksi ystävyyden tekstiä...
+
+>   **display.clearDisplay();**
+
+>   **display.setCursor(0,0);**
+
+>   **display.println("Hello, Rauma!");**
+
+>   **display.display();**
+
+>   **delay(1000);**
+
+>   **display.clearDisplay();**
+
+>    **display.setCursor(0,0);**
+
+>   **display.println("Hello, Pori!");**
+
+>   **display.display();**
+
+>   **delay(1000);**
+
+> **}**
+
+
+***
+
+***
+
