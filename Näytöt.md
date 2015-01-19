@@ -95,83 +95,75 @@ Kirjasto asennetaan seuraavasti:
 
 4. Kokeile kirjastoa. Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa esimerkki arduinoon.  Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään. Siinä tulostetaan pelkkää tekstiä:
 
-> **#include <<1>Adafruit_GFX.h<1>>** //näillä komennoilla lisätään kirjastot.
+#include <<1>Adafruit_GFX.h<1>> //näillä komennoilla lisätään kirjastot.
 
-> **#include <<1>Adafruit_PCD8544.h<1>>**
+#include <<1>Adafruit_PCD8544.h<1>>
 
-
-> **Adafruit_PCD8544 display = Adafruit_PCD8544(7, 6, 5, 4, 3);**  // määritellään pinnit joita käytetään.
-
+Adafruit_PCD8544 display = Adafruit_PCD8544(7, 6, 5, 4, 3);  // määritellään pinnit joita käytetään.
 
 
-> **void setup()** 
+void setup() 
 
->   **{**
+{
 
+display.begin();  // aloittaa kirjaston käytön.
 
->   **display.begin();** // aloittaa kirjaston käytön.
+display.setContrast(50); // tällä arvolla voi säätää kontrastia.
 
+display.display(); // päivittää näytön.
 
+delay(2000);
 
->  **display.setContrast(50);** // tällä arvolla voi säätää kontrastia.
+display.clearDisplay();  // tyhjentää näytön.
 
->   **display.display();** // päivittää näytön.
+display.setTextSize(1); // fontin koko.
 
->   **delay(2000);**
+display.setTextColor(BLACK); //tekstin väri.
 
->   **display.clearDisplay();**   // tyhjentää näytön.
+display.setCursor(0,0);  // mistä kirjoitus alkaa
 
+display.println("Hello, world!"); // tähän tulee jokin muuttuja tai teksti mikä tulostetaan.
 
->   
->   **display.setTextSize(1);** // fontin koko.
+display.display();  //päivittää näytön.
+   
+delay(2000);
 
->   **display.setTextColor(BLACK);** //tekstin väri.
-
->   **display.setCursor(0,0);**  // mistä kirjoitus alkaa
-
->   **display.println("Hello, world!");** // tähän tulee jokin muuttuja tai teksti mikä tulostetaan.
-
-
->   **display.display();**  //päivittää näytön.
->   
->   **delay(2000);**
-
-> **display.clearDisplay();**
+display.clearDisplay();
 
 
-> **}**
+}
 
 
-> **void loop()** 
+void loop() 
 
-> **{**
+{
 
-> //Tässä kirjoitetaan vuorotellen kaksi ystävyyden tekstiä...
+//Tässä kirjoitetaan vuorotellen kaksi ystävyyden tekstiä...
 
->   **display.clearDisplay();**
+display.clearDisplay();
 
->   **display.setCursor(0,0);**
+display.setCursor(0,0);
 
->   **display.println("Hello, Rauma!");**
+display.println("Hello, Rauma!");
 
->   **display.display();**
+display.display();
 
->   **delay(1000);**
+delay(1000);
 
->   **display.clearDisplay();**
+display.clearDisplay();
 
->    **display.setCursor(0,0);**
+display.setCursor(0,0);
 
->   **display.println("Hello, Pori!");**
+display.println("Hello, Pori!");
 
->   **display.display();**
+display.display();
 
->   **delay(1000);**
+delay(1000);
 
-> **}**
+}
 
 
-***
 
-***
+
+
 
