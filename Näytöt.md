@@ -95,7 +95,7 @@ Kirjasto asennetaan seuraavasti:
 
 4. Kokeile kirjastoa. Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa esimerkki arduinoon.  Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään. Siinä tulostetaan pelkkää tekstiä:
 
-        #include <Adafruit_GFX.h> //näillä komennoilla lisätään kirjastot.
+    #include <Adafruit_GFX.h> //näillä komennoilla lisätään kirjastot.
 
     #include <Adafruit_PCD8544.h>
 
@@ -161,5 +161,3 @@ Kirjasto asennetaan seuraavasti:
    delay(1000);
 
    }
-
-
