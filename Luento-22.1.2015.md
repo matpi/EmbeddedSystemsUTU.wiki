@@ -12,7 +12,7 @@ Moottoriohjaus shield
 
 RFID tunnistus
 
-![Rfid](http://farm8.staticflickr.com/7566/16319354505_a7837461cb_b.jpg)
+![RFID](´http://farm8.staticflickr.com/7528/16133510707_69625aa6c6_b.jpg)
 
 Värien tunnistus
 
