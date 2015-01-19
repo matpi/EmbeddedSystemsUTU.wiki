@@ -6,9 +6,7 @@ ADXL345 kiihtyvyysanturi
 
 Numeronäppäimistö
 
-![Keypad](http://playground.arduino.cc/uploads/Main/keypad_pin_diagram.png)
-
-Kuva: http://playground.arduino.cc/Main/KeypadTutorial
+![Keyboard](http://farm8.staticflickr.com/7471/16131904380_97db8a274f_b.jpg)
 
 Moottoriohjaus shield
 
