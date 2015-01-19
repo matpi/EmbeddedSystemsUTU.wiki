@@ -6,6 +6,8 @@ ADXL345 kiihtyvyysanturi
 
 Numeronäppäimistö
 
+![Keypad](http://playground.arduino.cc/uploads/Main/keypad_pin_diagram.png)
+
 Moottoriohjaus shield
 
 RFID tunnistus
