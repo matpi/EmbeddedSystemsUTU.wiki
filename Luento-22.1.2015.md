@@ -21,3 +21,5 @@ Oled näyttö
 Ilmanpainemittari
 
 Nuntzug ohjain
+
+Lego-kotelo Arduinoon: http://scuola.arduino.cc/courses/lessons/view/gQ7noDN
