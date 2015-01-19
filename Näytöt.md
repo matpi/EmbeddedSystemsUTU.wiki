@@ -81,7 +81,7 @@ Kirjasto asennetaan seuraavasti:
 
 Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa "Hello World" esimerkki arduinoon. Kokeile muuttaa teksti mieleiseksi. 
 
-***
+
 ### NOKIA 3310/5110 näyttö, SPI-väylällä
 
 Nokian eräs yleinen näyttömalli on erittäin suosittu harrastajien parissa. Se maksaa halvimmillaan pari euroa ja siihen on olemassa hyvät teksti ja grafiikkakirjastot. Kytke alla olevan kuvan mukaisesti:
@@ -99,6 +99,7 @@ Kirjasto asennetaan seuraavasti:
 3. Kun nyt käynnistät arduino-ohjelman uudestaan, kirjastot ovat asennettuna. 
 
 4. Kokeile kirjastoa. Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa esimerkki arduinoon.  Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään. Siinä tulostetaan pelkkää tekstiä:
+
 
 
 
