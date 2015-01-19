@@ -16,6 +16,8 @@ Värien tunnistus
 
 Oled näyttö
 
+![Oled](http://farm8.staticflickr.com/7547/15696982644_c0254bc146_b.jpg)
+
 Ilmanpainemittari
 
 Nuntzug ohjain
