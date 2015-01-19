@@ -139,9 +139,7 @@ Kirjasto asennetaan seuraavasti:
 
     display.clearDisplay();
 
-
     }
-
 
     void loop() 
 
@@ -170,10 +168,6 @@ Kirjasto asennetaan seuraavasti:
    delay(1000);
 
    }
-
-
-
-
 
 
    
