@@ -12,6 +12,8 @@ Moottoriohjaus shield
 
 RFID tunnistus
 
+![Rfid](http://farm8.staticflickr.com/7566/16319354505_a7837461cb_b.jpg)
+
 Värien tunnistus
 
 Oled näyttö
