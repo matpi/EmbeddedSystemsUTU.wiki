@@ -145,7 +145,7 @@ Kirjasto asennetaan seuraavasti:
 
    {
 
-   //Tässä kirjoitetaan vuorotellen kaksi ystävyyden tekstiä...
+   ***//Tässä kirjoitetaan vuorotellen kaksi ystävyyden tekstiä...
 
    display.clearDisplay();
 
