@@ -95,50 +95,48 @@ Kirjasto asennetaan seuraavasti:
 
 4. Kokeile kirjastoa. Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa esimerkki arduinoon.  Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään. Siinä tulostetaan pelkkää tekstiä:
 
-#include <Adafruit_GFX.h> //näillä komennoilla lisätään kirjastot.
-#include <Adafruit_PCD8544.h>
+  #include <Adafruit_GFX.h> //näillä komennoilla lisätään kirjastot.
+
+  #include <Adafruit_PCD8544.h>
+
+  Adafruit_PCD8544 display = Adafruit_PCD8544(7, 6, 5, 4, 3);  // määritellään pinnit joita käytetään.
 
 
+  void setup() 
 
+  {
 
-Adafruit_PCD8544 display = Adafruit_PCD8544(7, 6, 5, 4, 3);  // määritellään pinnit joita käytetään.
+  display.begin();  // aloittaa kirjaston käytön.
 
+  display.setContrast(50); // tällä arvolla voi säätää kontrastia.
 
-void setup() 
+  display.display(); // päivittää näytön.
 
-{
+  delay(2000);
 
-display.begin();  // aloittaa kirjaston käytön.
+  display.clearDisplay();  // tyhjentää näytön.
 
-display.setContrast(50); // tällä arvolla voi säätää kontrastia.
+  display.setTextSize(1); // fontin koko.
 
-display.display(); // päivittää näytön.
+  display.setTextColor(BLACK); //tekstin väri.
 
-delay(2000);
+  display.setCursor(0,0);  // mistä kirjoitus alkaa
 
-display.clearDisplay();  // tyhjentää näytön.
+  display.println("Hello, world!"); // tähän tulee jokin muuttuja tai teksti mikä tulostetaan.
 
-display.setTextSize(1); // fontin koko.
-
-display.setTextColor(BLACK); //tekstin väri.
-
-display.setCursor(0,0);  // mistä kirjoitus alkaa
-
-display.println("Hello, world!"); // tähän tulee jokin muuttuja tai teksti mikä tulostetaan.
-
-display.display();  //päivittää näytön.
+  display.display();  //päivittää näytön.
    
-delay(2000);
+  delay(2000);
 
-display.clearDisplay();
-
-
-}
+  display.clearDisplay();
 
 
-void loop() 
+  }
 
-{
+
+  void loop() 
+
+ {
 
 //Tässä kirjoitetaan vuorotellen kaksi ystävyyden tekstiä...
 
