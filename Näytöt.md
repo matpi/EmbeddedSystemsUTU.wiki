@@ -30,6 +30,9 @@ Kirjasto asennetaan seuraavasti:
 
 3.Kokeile näytön toimintaaseuraavan esimerkkikoodin avulla:
 
+
+
+
     #include <Wire.h> // Tämä tuo I2C-kirjaston käyttöön.
 
     #include <LiquidCrystal_I2C.h> // Ja tämä LCD-kirjaston.
@@ -74,6 +77,8 @@ Kirjasto asennetaan seuraavasti:
     }
 
 
+
+
 Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa "Hello World" esimerkki arduinoon. Kokeile muuttaa teksti mieleiseksi. 
 
 ***
@@ -94,6 +99,9 @@ Kirjasto asennetaan seuraavasti:
 3. Kun nyt käynnistät arduino-ohjelman uudestaan, kirjastot ovat asennettuna. 
 
 4. Kokeile kirjastoa. Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyvät polusta "File->Examples->kirjaston nimi". Lataa esimerkki arduinoon.  Alla oleva kommentoitu koodi selittää miten kirjastoa käytetään. Siinä tulostetaan pelkkää tekstiä:
+
+
+
 
     #include <Adafruit_GFX.h> //näillä komennoilla lisätään kirjastot.
 
@@ -161,6 +169,10 @@ Kirjasto asennetaan seuraavasti:
    delay(1000);
 
    }
+
+
+
+
 
 
    
