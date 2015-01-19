@@ -33,7 +33,7 @@ Kirjasto asennetaan seuraavasti:
 
 
 
-   > #include <Wire.h> // Tämä tuo I2C-kirjaston käyttöön.
+    #include <Wire.h> // Tämä tuo I2C-kirjaston käyttöön.
 
     #include <LiquidCrystal_I2C.h> // Ja tämä LCD-kirjaston.
     
@@ -102,7 +102,7 @@ Kirjasto asennetaan seuraavasti:
 
 
 
-
+***
 
     #include <Adafruit_GFX.h> //näillä komennoilla lisätään kirjastot.
 
