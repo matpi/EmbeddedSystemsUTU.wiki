@@ -8,11 +8,11 @@ Numeronäppäimistö
 
 Moottoriohjaus shield
 
+http://www.ebay.com/itm/Arduino-Motor-Controller-Shield-L298N-Drive-2-Motors-/330521096218
+
 RFID tunnistus
 
 ![Rfid](http://farm8.staticflickr.com/7528/16133510707_69625aa6c6_b.jpg)
-
-Värien tunnistus
 
 Oled näyttö
 
