@@ -6,10 +6,6 @@ Numeronäppäimistö
 
 ![Keyboard](http://farm8.staticflickr.com/7471/16131904380_97db8a274f_b.jpg)
 
-Moottoriohjaus shield
-
-http://www.ebay.com/itm/Arduino-Motor-Controller-Shield-L298N-Drive-2-Motors-/330521096218
-
 RFID tunnistus
 
 ![Rfid](http://farm8.staticflickr.com/7528/16133510707_69625aa6c6_b.jpg)
@@ -25,5 +21,9 @@ Ilmanpainemittari
 Nunchuk ohjain
 
 Käyttösovellus Nunchuck ohjaimella toteutettuna: http://hacknmod.com/hack/real-time-diy-pan-tilt-camera-with-arduino-wii-nunchuck/
+
+Moottoriohjaus shield
+
+http://www.ebay.com/itm/Arduino-Motor-Controller-Shield-L298N-Drive-2-Motors-/330521096218
 
 Lego-kotelo Arduinoon: http://scuola.arduino.cc/courses/lessons/view/gQ7noDN
