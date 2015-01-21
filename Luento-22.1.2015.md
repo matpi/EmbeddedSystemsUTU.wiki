@@ -24,4 +24,6 @@ Ilmanpainemittari
 
 Nunchuk ohjain
 
+Käyttösovellus Nunchuck ohjaimella toteutettuna: http://hacknmod.com/hack/real-time-diy-pan-tilt-camera-with-arduino-wii-nunchuck/
+
 Lego-kotelo Arduinoon: http://scuola.arduino.cc/courses/lessons/view/gQ7noDN
