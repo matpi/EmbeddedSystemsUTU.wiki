@@ -20,7 +20,7 @@ Oled näyttö
 
 Ilmanpainemittari
 
-![Air Pressure Sensor](http://farm8.staticflickr.com/7465/16336539415_478bf5c316_b.jpg)
+![Air Pressure Sensor](http://farm8.staticflickr.com/7547/16149185850_094ce1d281_b.jpg)
 
 Nunchuk ohjain
 
