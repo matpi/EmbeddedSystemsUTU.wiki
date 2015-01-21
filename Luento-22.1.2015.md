@@ -20,6 +20,8 @@ Oled näyttö
 
 Ilmanpainemittari
 
+![Air Pressure Sensor](http://farm8.staticflickr.com/7465/16336539415_478bf5c316_b.jpg)
+
 Nunchuk ohjain
 
 Lego-kotelo Arduinoon: http://scuola.arduino.cc/courses/lessons/view/gQ7noDN
