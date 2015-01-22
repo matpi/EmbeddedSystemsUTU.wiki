@@ -514,6 +514,8 @@ Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 ##2. Soveltakaa
 
 Käyttösovellus Nunchuck ohjaimella toteutettuna: http://hacknmod.com/hack/real-time-diy-pan-tilt-camera-with-arduino-wii-nunchuck/
+
+http://youtu.be/oEae9t9h9-w
 ***
 ***
 ***
