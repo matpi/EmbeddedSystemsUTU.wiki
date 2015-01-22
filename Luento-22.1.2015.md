@@ -241,7 +241,7 @@ http://youtu.be/Efjowd8HiAg
 
 ###3. Tehkää jokin oma sovellus jossa hyödynnätte näyttöä.
 ***
-/*
+    /*
 
     Creat heartbeat animation.
  
