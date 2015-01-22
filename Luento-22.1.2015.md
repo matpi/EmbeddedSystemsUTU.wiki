@@ -534,5 +534,20 @@ https://learn.adafruit.com/adafruit-motor-shield/library-install
 ***
 ***
 ***
+##DHT22
+![DHT22](http://i.ebayimg.com/00/s/NjAwWDYwMA==/z/VawAAOSwm8VUtLvN/$_12.JPG)
+
+-Sensori pystyy mittaamaan ilmankosteutta lähdes 0-100% välillä, lukemaan lämpötilaa sekä plussan että pakkasen puolella, ja on vieläpä vähävirtainen
+
+- toimii 3.3v ja 5.5v
+
+- vain yksi datalinja, johon laitetaan 10k ylösvetovastus
+
+###1. Ladatkaa arduino-ohjelmasta löytyvän DHT-kirjaston esimerkki arduinoon, kytkekää sensori ja kokeilkaa.
+###2. Tehkää soveltava koodi.
+
+***
+***
+***
 Lego-kotelo Arduinoon: http://scuola.arduino.cc/courses/lessons/view/gQ7noDN
 
