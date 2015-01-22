@@ -502,6 +502,16 @@ Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 ***
 
 ##Nunchuk ohjain
+![nunkkeri](http://www.amazon.com/Wii-Nunchuk-Controller-White-nintendo/dp/B000IMYKQ0)
+
+-nintendon ohjain joka käyttää avointa I2C-protokollaa
+-suosittu hakkereiden parissa
+-halvat kopiot melko hyviä
+-Joystick, kaksi nappia ja 3-akselinen kiihtyvyysanturi
+-3.3v laite 
+
+##1. Kokeilkaa arduino-ohjelmasta löytyvää kirjaston esimerkkikoodia
+##2. Soveltakaa
 
 Käyttösovellus Nunchuck ohjaimella toteutettuna: http://hacknmod.com/hack/real-time-diy-pan-tilt-camera-with-arduino-wii-nunchuck/
 ***
