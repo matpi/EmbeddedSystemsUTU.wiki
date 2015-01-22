@@ -53,6 +53,8 @@ Oled näyttö
 
 ![Oled](http://farm8.staticflickr.com/7547/15696982644_c0254bc146_b.jpg)
 
+![Nokia](http://farm9.staticflickr.com/8673/16153082599_2f258a460e_b.jpg)
+
 Ilmanpainemittari
 
 ![Air Pressure Sensor](http://farm8.staticflickr.com/7547/16149185850_094ce1d281_b.jpg)
