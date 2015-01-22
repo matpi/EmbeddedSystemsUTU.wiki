@@ -66,3 +66,6 @@ Moottoriohjaus shield
 http://www.ebay.com/itm/Arduino-Motor-Controller-Shield-L298N-Drive-2-Motors-/330521096218
 
 Lego-kotelo Arduinoon: http://scuola.arduino.cc/courses/lessons/view/gQ7noDN
+
+
+Toimiiko?
