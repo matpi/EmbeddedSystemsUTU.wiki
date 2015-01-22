@@ -68,6 +68,122 @@ Esimerkki 1:
 
     }
 
+***
+
+Esimerkki 2:
+
+    //Arduino 1.0+ Only!
+
+    //Arduino 1.0+ Only!
+
+    #include <Wire.h>
+
+    #include <ADXL345.h>
+
+    ADXL345 adxl; //variable adxl is an instance of the ADXL345 library
+
+    void setup()
+
+    {
+
+    Serial.begin(9600);
+
+    adxl.powerOn();
+
+    //asetetaan  activity/ inactivity rajat (0-255)
+
+    adxl.setActivityThreshold(75); //62.5mg per increment
+
+    adxl.setInactivityThreshold(75); //62.5mg per increment
+
+    adxl.setTimeInactivity(10); // kuinka monta sekunttia toimettomuutta tulkitaan inactiveksi?
+ 
+    //millä akseleilla aktiivisuutta tutkitaan s - 1 == on; 0 == off 
+ 
+    adxl.setActivityX(1);
+  
+    adxl.setActivityY(1);
+  
+    adxl.setActivityZ(1);
+ 
+    //look of inactivity movement on this axes - 1 == on; 0 == off
+    
+    adxl.setInactivityX(1);
+  
+    adxl.setInactivityY(1);
+  
+    adxl.setInactivityZ(1); 
+ 
+    //setting all interupts to take place on int pin 1
+  
+    //I had issues with int pin 2, was unable to reset it
+
+    adxl.setInterruptMapping( ADXL345_INT_ACTIVITY_BIT,     ADXL345_INT1_PIN );
+    
+    adxl.setInterruptMapping( ADXL345_INT_INACTIVITY_BIT,   ADXL345_INT1_PIN );
+ 
+    //register interupt actions - 1 == on; 0 == off  
+  
+    adxl.setInterrupt( ADXL345_INT_ACTIVITY_BIT,   1);
+  
+    adxl.setInterrupt( ADXL345_INT_INACTIVITY_BIT, 1);
+
+    }
+
+    void loop()
+
+    {
+  
+    //Boring accelerometer stuff   
+  
+    int x,y,z;  
+  
+    adxl.readAccel(&x, &y, &z); //read the accelerometer values and store them in variables  x,y,z
+
+    // Output x,y,z values - Commented out
+  
+    //Serial.print(x);
+  
+    //Serial.print(y);
+  
+    //Serial.println(z);
+
+    //Fun Stuff!    
+  
+    //read interrupts source and look for triggerd actions
+  
+    //getInterruptSource clears all triggered actions after returning value
+  
+    //so do not call again until you need to recheck for triggered actions
+   
+    byte interrupts = adxl.getInterruptSource();
+   
+    //inactivity
+  
+    if(adxl.triggered(interrupts, ADXL345_INACTIVITY))
+
+    {
+   
+    Serial.println("inactivity");
+     
+    //add code here to do when inactivity is sensed
+  
+    }
+  
+    //activity
+  
+    if(adxl.triggered(interrupts, ADXL345_ACTIVITY))
+  
+    {
+    
+    Serial.println("activity"); 
+    
+    //add code here to do when activity is sensed
+  
+    }
+ 
+    }
+
 ###3. Tehkää joku oma sovellus jossa hyödynnätte kiihtyvyysdataa tai anturin muita ominaisuuksia
 
 
