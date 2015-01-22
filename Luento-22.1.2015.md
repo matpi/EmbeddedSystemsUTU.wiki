@@ -71,11 +71,11 @@ Oled näyttö
 
 - Näytöllä voi näyttää grafiikaa
 
-1. Ladatkaa Goif2cOLED kirjaston joku esimerkki, kytkekää näyttö ja testatkaa toimiiko.
+###1. Ladatkaa Goif2cOLED kirjaston joku esimerkki, kytkekää näyttö ja testatkaa toimiiko.
 
-2. Kokeilkaa alla olevaa pelkistettyä koodia, muokatkaa sitä.
+###2. Kokeilkaa alla olevaa pelkistettyä koodia, muokatkaa sitä.
 
-3. Tehkää jokin oma sovellus jossa hyödynnätte näyttöä.
+###3. Tehkää jokin oma sovellus jossa hyödynnätte näyttöä.
 
 ***
 ***
@@ -84,6 +84,24 @@ Oled näyttö
 Nokia -näyttö
 
 ![Nokia](http://farm9.staticflickr.com/8673/16153082599_2f258a460e_b.jpg)
+![Nokia](http://farm9.staticflickr.com/8673/16153082599_2f258a460e_b.jpg)
+
+- Perinteinen kännykän lcd-näyttö. Varsin vähävirtainen ja suosittu projekteissa
+
+-Pystyy näyttämään grafiikkaa
+
+-3.3v käyttöjännite ja datalinjat, käyttäkää arduino nanoa 3.3v jännitteellä.
+
+- Erillinen taustavalo joka kytketään maahan
+
+
+###1. Wikin näytöt sivulla on ohjeet näytön kytkemiseen ja mallikoodi. Kokeilkaa myös arduino-ohjelmasta löytyvää mallikoodia jossa näkyy grafiikoita.
+
+###2. Muokatkaa ja soveltakaa mallin koodia.
+
+***
+***
+***
 
 Ilmanpainemittari
 
