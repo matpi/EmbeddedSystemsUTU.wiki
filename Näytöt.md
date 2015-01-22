@@ -86,6 +86,8 @@ Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyv
 
 ### NOKIA 3310/5110 näyttö, SPI-väylällä
 
+![Nokia](http://farm9.staticflickr.com/8673/16153082599_2f258a460e_b.jpg)
+
 Nokian eräs yleinen näyttömalli on erittäin suosittu harrastajien parissa. Se maksaa halvimmillaan pari euroa ja siihen on olemassa hyvät teksti ja grafiikkakirjastot. Kytke alla olevan kuvan mukaisesti:
 
 ![Nokia LCD](http://farm6.staticflickr.com/5505/10389025073_1ebb7661f6_b.jpg)
