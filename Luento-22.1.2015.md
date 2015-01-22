@@ -53,7 +53,7 @@ RFID tunnistus
 
 -Tämä malli toimii 3.3v käyttöjännitteellä ja sen kanssa pitää käyttää arduino nanoa 3.3v jännittellee asetettuna.
 
-###1. Ladatkaa arduino-ohjelmasta löytyvä mallikoodi arduino nanoon ja kyke laite koodin alussa kuvatulla tavalla. Huom. SS pinni onkin tässä moduulissa merkitty SA, eli arduinon pinni 10 siihen kiinni.
+###1. Ladatkaa arduino-ohjelmasta löytyvä mallikoodi arduino nanoon ja kyke laite koodin alussa kuvatulla tavalla. Huom. SS pinni onkin tässä moduulissa merkitty SDA, eli arduinon pinni 10 siihen kiinni.
 
 ###2. Kun saatte malliesimerkin toimimaan, ladatkaa ja kokeilkaa alla oleva koodi. Tehkää siitä oma sovellus jossa ohjaatte jotakin laitetta rfid-lätkällä.
 
