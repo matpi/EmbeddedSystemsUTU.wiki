@@ -103,11 +103,22 @@ Nokia -näyttö
 ***
 ***
 
-Ilmanpainemittari
+##Ilmanpainemittari
 
 ![Air Pressure Sensor](http://farm8.staticflickr.com/7547/16149185850_094ce1d281_b.jpg)
 
-Nunchuk ohjain
+- Aistii kapasitiivisesti vallitsevan ilmanpaineen. Toimii 300 metriä merenpinnan alla ja 3000 metriä yläpuolella välillä.
+
+-Käyttää I2c väylää ja 3.3v jännitettä. 
+
+-voidaan käyttää korkeuden havaitsemiseen noin 0,5 metrin tarkkuudella. 
+
+###1. Ladatkaa arduino-ohjelman BMP85-kirjaston esimerkkikoodi, kytkekää moduuli ja testatkaa sitä. Kalibroikaa korkeuslukema hyödyntäen ilmatieteenlaitoksen säädataa.
+
+###2. Tehkää jokin oma sovellus hyödyntäen esimerkkikoodia ja muita koodeja.
+
+
+##Nunchuk ohjain
 
 Käyttösovellus Nunchuck ohjaimella toteutettuna: http://hacknmod.com/hack/real-time-diy-pan-tilt-camera-with-arduino-wii-nunchuck/
 
