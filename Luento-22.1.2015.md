@@ -13,7 +13,8 @@
 
 ###2. Kokeilkaa alla olevia koodeja ja tutkikaa miten ne toimivat
 
-##3. Tehkää joku oma sovellus jossa hyödynnätte kiihtyvyysdataa tai anturin muita ominaisuuksia
+###3. Tehkää joku oma sovellus jossa hyödynnätte kiihtyvyysdataa tai anturin muita ominaisuuksia
+
 
  ***
 
