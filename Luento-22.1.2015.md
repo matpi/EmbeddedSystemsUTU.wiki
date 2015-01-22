@@ -504,12 +504,27 @@ Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 ##Nunchuk ohjain
 
 Käyttösovellus Nunchuck ohjaimella toteutettuna: http://hacknmod.com/hack/real-time-diy-pan-tilt-camera-with-arduino-wii-nunchuck/
+***
+***
+***
 
-Moottoriohjaus shield
+##Moottoriohjaus shieldit ja moduulit
 
 ![Motorshield](http://farm8.staticflickr.com/7582/16153168049_d41d5a23ea_b.jpg)
 
-http://www.ebay.com/itm/Arduino-Motor-Controller-Shield-L298N-Drive-2-Motors-/330521096218
+-LN298N on vanha mutta kelpo H-silta IC kahden DC-moottorin tai yhden askelmoottorin ajamiseen
+
+- Useimpia h-siltoja ohjataan samalla tavalla: yhtä moottorikanavaa kohti on kaksi suuntapinniä ja yksi enable. Kun suuntapinnit ovat molemmat HIGH tai LOW, moottori on pysäyksissä. Kun toinen pinni on LOW ja toinen HIGH moottori pyörii jompaan kumpaan suuntaan. Vaihtamalla pinnien tila päinvastaiseksi suunta kääntyy. Enable-pinnillä säädellään antaako piiri kanavalle virtaa. Kun sitä pulssitetaan analogWrite-komennolla, voidaan moottorin nopeutta säätää.
+
+##1. Kokeilkaa kytkeä ja kokeilla tämän ohjeen mukaan. Moottoreille kytketään siis virta erillisestä virtalähteestä:
+http://tronixlabs.com/news/tutorial-l298n-dual-motor-controller-module-2a-and-arduino/
+HUOM! tutoriaalin koodissa on siis kaksi erilaista aliohjelmaa, joissa käydään pääsilmukasta vuorotellen.
+
+##2. Yrittäkää soveltaa jotakin sensoria moottorin ohjaukseen
+
+***
+
+
 
 Lego-kotelo Arduinoon: http://scuola.arduino.cc/courses/lessons/view/gQ7noDN
 
