@@ -44,6 +44,7 @@ Tässä annan vinkkejä hyvistä ja/tai halvoista kaupoista joista voi hankkia k
 
 **www.hobbyking.com**, Täältä saa erilaisia servoja ja tehokkaita akkuja halvalla, toimitukset joko aasiasta tai euroopan tavaratalosta. 
 
+www.electrodragon.com
 
 ***
 
@@ -56,18 +57,18 @@ Luotettavia ja edullisia myyjiä aasiasta:
 Kauppoja voi hakea osoitteesta http://stores.ebay.com/
 Huom.  valitse hakukriteeriin "By store name"
 
-Arduino Mega kannattaa ostaa **trade_spotting** nimiseltä myyjältä. Kauppa on **Trade_Spotting_Shop **ja laudan nimi sainsmart mega2560 jne.
+Arduino Mega kannattaa ostaa **trade_spotting** nimiseltä myyjältä. Kauppa on **Trade_Spotting_Shop** ja laudan nimi sainsmart mega2560 jne.
 
-TxHang Electronic myyjän nimi on alice1101983, yksi parhaista kauppiaista
+**TxHang Electronic**, myyjän nimi on **alice1101983**, yksi parhaista kauppiaista
 
-laserlands
+**laserlands**
 
-Kuyaya520
+**Kuyaya520**
 
-Chip_Partner_Store, myyjä chip_parter, 99,9 prosenttia asiakkaista tyytyväisiä :)
+**Chip_Partner_Store**, myyjä **chip_parter**, 99,9 prosenttia asiakkaista tyytyväisiä :)
 
  
-Czb Electronic, myyjän nimi czb6721960, erittäin luotettava ja nopea
+**Czb Electronic**, myyjän nimi **czb6721960**, erittäin luotettava ja nopea
 
 
 
