@@ -18,10 +18,58 @@
 
 ###2. Kokeilkaa alla olevia koodeja ja tutkikaa miten ne toimivat
 
+Esimerkki 1)
+
+    //Arduino 1.0+ Only!
+
+    //Arduino 1.0+ Only!
+
+    #include <Wire.h>
+
+    #include <ADXL345.h>
+
+    ADXL345 adxl; //alustetaan kirjasto objekti
+
+    void setup()
+
+    {
+
+    Serial.begin(9600);
+
+    adxl.powerOn(); // sensori päälle
+
+    }
+
+    void loop()
+
+    {
+  
+    //Boring accelerometer stuff  
+ 
+    int x,y,z;  // luodaan int-muuttujat jokaiselle kiihtyvyyssuunnalle
+
+    adxl.readAccel(&x, &y, &z); //luetaan kiihtyvyydet ja tallenetaan ne muuttujiin  x,y,z
+
+    // Output x,y,z values - Commented out
+
+    Serial.print("X=");
+
+    Serial.print(x);
+
+    Serial.print("Y=");
+
+    Serial.print(y);
+
+    Serial.print("Z=");
+
+    Serial.println(z);
+
+    }
+
 ###3. Tehkää joku oma sovellus jossa hyödynnätte kiihtyvyysdataa tai anturin muita ominaisuuksia
 
 
- ***
+***
 ***
 ***
 
