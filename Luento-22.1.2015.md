@@ -25,9 +25,25 @@
 ***
 ***
 
-Numeronäppäimistö
+##Numeronäppäimistö
 
 ![Keyboard](http://farm8.staticflickr.com/7471/16131904380_97db8a274f_b.jpg)
+
+-Näppäimistö josta en ymmärrä miten se toimii mutta se toimii! 
+
+- Ei maata, ei virtaa, vain suoraan yksi datapinni jokaista riviä ja saraketta kohti
+
+- Laite tunnistaa napin painalluksen, ei sitä onko nappi pohjassa vai ylhäällä- Näpäimistöä on siis luettava
+ tiheästi että saadaan painallukset talteen.
+
+###1. Käyttäkää arduino-ohjelmasta löytyvää esimerkkiä ja kokeilkaa näppäimistöä. Tutkikaa miten koodi toimii.
+###2. Tehkää oma sovellus jossa ohjaatte jotakin toista laitetta tai näyttöä näppäimistöllä
+
+***
+***
+***
+
+
 
 RFID tunnistus
 
