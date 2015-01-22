@@ -516,14 +516,15 @@ Käyttösovellus Nunchuck ohjaimella toteutettuna: http://hacknmod.com/hack/real
 
 - Useimpia h-siltoja ohjataan samalla tavalla: yhtä moottorikanavaa kohti on kaksi suuntapinniä ja yksi enable. Kun suuntapinnit ovat molemmat HIGH tai LOW, moottori on pysäyksissä. Kun toinen pinni on LOW ja toinen HIGH moottori pyörii jompaan kumpaan suuntaan. Vaihtamalla pinnien tila päinvastaiseksi suunta kääntyy. Enable-pinnillä säädellään antaako piiri kanavalle virtaa. Kun sitä pulssitetaan analogWrite-komennolla, voidaan moottorin nopeutta säätää.
 
-##1. Kokeilkaa kytkeä ja kokeilla tämän ohjeen mukaan. Moottoreille kytketään siis virta erillisestä virtalähteestä:
+###1. Kokeilkaa kytkeä ja kokeilla tämän ohjeen mukaan. Moottoreille kytketään siis virta erillisestä virtalähteestä:
 http://tronixlabs.com/news/tutorial-l298n-dual-motor-controller-module-2a-and-arduino/
 HUOM! tutoriaalin koodissa on siis kaksi erilaista aliohjelmaa, joissa käydään pääsilmukasta vuorotellen.
 
-##2. Yrittäkää soveltaa jotakin sensoria moottorin ohjaukseen
+###2. Yrittäkää soveltaa jotakin sensoria moottorin ohjaukseen
 
 ***
-
+***
+***
 
 
 Lego-kotelo Arduinoon: http://scuola.arduino.cc/courses/lessons/view/gQ7noDN
