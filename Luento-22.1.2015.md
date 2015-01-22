@@ -206,8 +206,9 @@ Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 ###1. Ladatkaa arduino-ohjelmasta löytyvä mallikoodi arduino nanoon ja kyke laite koodin alussa kuvatulla tavalla. Huom. SS pinni onkin tässä moduulissa merkitty SDA, eli arduinon pinni 10 siihen kiinni.
 
 ###2. Kun saatte malliesimerkin toimimaan, ladatkaa ja kokeilkaa alla oleva koodi. Tehkää siitä oma sovellus jossa ohjaatte jotakin laitetta rfid-lätkällä.
-
-  #include <SPI.h>
+    
+***
+    #include <SPI.h>
     #include <RFID.h>
     #include <LiquidCrystal.h>
     
