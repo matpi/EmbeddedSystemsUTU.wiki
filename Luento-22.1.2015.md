@@ -18,7 +18,7 @@
 
 ###2. Kokeilkaa alla olevia koodeja ja tutkikaa miten ne toimivat
 
-Esimerkki 1)
+***
 
     //Arduino 1.0+ Only!
 
