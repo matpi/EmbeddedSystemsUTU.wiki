@@ -49,6 +49,19 @@ RFID tunnistus
 
 ![Rfid](http://farm8.staticflickr.com/7528/16133510707_69625aa6c6_b.jpg)
 
+-Rfid-tunnnistin osaa lukea sähkökenttäänsä tulevan lätkän ID-numeron ja mahdollisesti myös kirjoittaa lätkään tietoa ja lukea sitä.
+
+-Tämä malli toimii 3.3v käyttöjännitteellä ja sen kanssa pitää käyttää arduino nanoa 3.3v jännittellee asetettuna.
+
+###1. Ladatkaa arduino-ohjelmasta löytyvä mallikoodi arduino nanoon ja kyke laite koodin alussa kuvatulla tavalla. Huom. SS pinni onkin tässä moduulissa merkitty SA, eli arduinon pinni 10 siihen kiinni.
+
+###2. Kun saatte malliesimerkin toimimaan, ladatkaa ja kokeilkaa alla oleva koodi. Tehkää siitä oma sovellus jossa ohjaatte jotakin laitetta rfid-lätkällä.
+
+***
+***
+***
+
+
 Oled näyttö
 
 ![Oled](http://farm8.staticflickr.com/7547/15696982644_c0254bc146_b.jpg)
