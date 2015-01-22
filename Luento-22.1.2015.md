@@ -226,7 +226,10 @@ Oled näyttö
 
 ###2. Kokeilkaa alla olevaa pelkistettyä koodia, muokatkaa sitä.
 
-    /*
+
+###3. Tehkää jokin oma sovellus jossa hyödynnätte näyttöä.
+***
+/*
 
     Creat heartbeat animation.
  
@@ -380,8 +383,6 @@ Oled näyttö
 
     }
 
-
-###3. Tehkää jokin oma sovellus jossa hyödynnätte näyttöä.
 
 ***
 ***
