@@ -65,6 +65,21 @@ RFID tunnistus
 Oled näyttö
 
 ![Oled](http://farm8.staticflickr.com/7547/15696982644_c0254bc146_b.jpg)
+- Oled tekniikkalla saadaan kirkkaita ja vähävirtaisia näyttöjä joissa on laaja katselukulma.
+
+- Tämä näyttö käyttää I2C-väylää, siinä on valmiina ylösvetovastukset ja se on 5v yhteensopiva.
+
+- Näytöllä voi näyttää grafiikaa
+
+1. Ladatkaa Goif2cOLED kirjaston joku esimerkki, kytkekää näyttö ja testatkaa toimiiko.
+
+2. Kokeilkaa alla olevaa pelkistettyä koodia, muokatkaa sitä.
+
+3. Tehkää jokin oma sovellus jossa hyödynnätte näyttöä.
+
+***
+***
+***
 
 Nokia -näyttö
 
