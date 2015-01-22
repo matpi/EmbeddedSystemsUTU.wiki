@@ -84,7 +84,7 @@ Oled näyttö
 Nokia -näyttö
 
 ![Nokia](http://farm9.staticflickr.com/8673/16153082599_2f258a460e_b.jpg)
-![Nokia](http://farm9.staticflickr.com/8673/16153082599_2f258a460e_b.jpg)
+
 
 - Perinteinen kännykän lcd-näyttö. Varsin vähävirtainen ja suosittu projekteissa
 
