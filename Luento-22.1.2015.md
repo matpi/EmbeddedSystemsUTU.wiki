@@ -508,7 +508,7 @@ Käyttösovellus Nunchuck ohjaimella toteutettuna: http://hacknmod.com/hack/real
 ***
 ***
 
-##Moottoriohjaus shieldit ja moduulit
+##Moottoriohjaus H-silta moduulilla
 
 ![Motorshield](http://farm8.staticflickr.com/7582/16153168049_d41d5a23ea_b.jpg)
 
@@ -525,7 +525,14 @@ HUOM! tutoriaalin koodissa on siis kaksi erilaista aliohjelmaa, joissa käydää
 ***
 ***
 ***
+##Arduino motor shield
+Tähän on helpoin tie hyödyntää valmista kirjastoa ja tutoriaalia:
+https://learn.adafruit.com/adafruit-motor-shield/library-install
+###1. Kun kirjasto on asennettu, valitkaa adafruitin sivulla vasemmalla olevasta valikosta DC-moottoria koskevat osiot.
 
-
+###2. Kokeilkaa ohjata moottoreita ja säätää niiden nopeutta jotakin sensoria käyttäen
+***
+***
+***
 Lego-kotelo Arduinoon: http://scuola.arduino.cc/courses/lessons/view/gQ7noDN
 
