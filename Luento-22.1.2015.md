@@ -1,6 +1,21 @@
-ADXL345 kiihtyvyysanturi
+##ADXL345 kiihtyvyysanturi
 
 ![Acceleration1](http://farm8.staticflickr.com/7582/16131922697_7fc53dc879_b.jpg)
+
+-Digitaalinen kiihtyvyysanturi, aistii kiihtyvyyttä kolmella akselilla (x,yz)
+-Luetaan ja ohjataan I2C-väylällä, joten tarvitsee vain kaksi dataliinjaa
+-I2C-väylän vaatimat ylösvetovastukset ovat valmiina moduulissa
+-käyttöjännite 3.3v
+- Ominaisuuksiin kuuluu että laite tunnistaa koputuksia, vapaapudotuksen yms.
+-Englanninkielinen tutorial: http://bildr.org/2011/03/adxl345-arduino/
+
+###1. Ladatkaa arduino-ohjelmasta löytyvä koodi arduino nanoon ja asettakaa arduino 3.3v käyttöjännitteelle, kytkekää laite i2c-väylään ja 3.3v käyttöjäänitteeseen. Kokeilkaa laitetta.
+
+###2. Kokeilkaa alla olevia koodeja ja tutkikaa miten ne toimivat
+
+##3. Tehkää joku oma sovellus jossa hyödynnätte kiihtyvyysdataa tai anturin muita ominaisuuksia
+
+ ***
 
 Numeronäppäimistö
 
