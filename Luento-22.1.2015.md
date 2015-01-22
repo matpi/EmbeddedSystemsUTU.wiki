@@ -403,7 +403,7 @@ Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 - Erillinen taustavalo joka kytketään maahan
 
 
-###1. Wikin "näytöt"- ivulla on ohjeet näytön kytkemiseen ja mallikoodi. Kokeilkaa myös arduino-ohjelmasta löytyvää mallikoodia jossa näkyy grafiikoita.
+###1. Wikin "näytöt"- sivulla on ohjeet näytön kytkemiseen ja mallikoodi. Kokeilkaa myös arduino-ohjelmasta löytyvää mallikoodia jossa näkyy grafiikoita.
 
 ###2. Muokatkaa ja soveltakaa mallin koodia.
 
@@ -415,7 +415,7 @@ Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 
 ![Air Pressure Sensor](http://farm8.staticflickr.com/7547/16149185850_094ce1d281_b.jpg)
 
-- Aistii kapasitiivisesti vallitsevan ilmanpaineen. Toimii 300 metriä merenpinnan alla ja 3000 metriä yläpuolella välillä.
+- Aistii kapasitiivisesti vallitsevan ilmanpaineen. Toimii välillä 300 metriä merenpinnan alla ja 3000 metriä yläpuolellä.
 
 -Käyttää I2c väylää ja 3.3v jännitettä. 
 
@@ -440,5 +440,3 @@ http://www.ebay.com/itm/Arduino-Motor-Controller-Shield-L298N-Drive-2-Motors-/33
 
 Lego-kotelo Arduinoon: http://scuola.arduino.cc/courses/lessons/view/gQ7noDN
 
-
-Toimiiko?
