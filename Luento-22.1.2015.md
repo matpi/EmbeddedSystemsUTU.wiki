@@ -25,45 +25,28 @@ Esimerkki 1: Luetaan kiihtyvyysdataa ja tulostetaan sarjaporttiin.
     //Arduino 1.0+ Only!
     //Arduino 1.0+ Only!
     #include <Wire.h>
-
     #include <ADXL345.h>
 
     ADXL345 adxl; //alustetaan kirjasto objekti
 
     void setup()
-
     {
-
     Serial.begin(9600);
-
     adxl.powerOn(); // sensori päälle
-
     }
 
     void loop()
-
-    {
-  
+    {  
     //Boring accelerometer stuff  
- 
     int x,y,z;  // luodaan int-muuttujat jokaiselle kiihtyvyyssuunnalle
-
     adxl.readAccel(&x, &y, &z); //luetaan kiihtyvyydet ja tallenetaan ne muuttujiin  x,y,z
-
     // Output x,y,z values - Commented out
-
     Serial.print("X=");
-
     Serial.print(x);
-
     Serial.print("Y=");
-
     Serial.print(y);
-
     Serial.print("Z=");
-
     Serial.println(z);
-
     }
 
 ***
@@ -71,102 +54,56 @@ Esimerkki 1: Luetaan kiihtyvyysdataa ja tulostetaan sarjaporttiin.
 Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 
     //Arduino 1.0+ Only!
-
     //Arduino 1.0+ Only!
-
     #include <Wire.h>
-
     #include <ADXL345.h>
 
     ADXL345 adxl; //variable adxl is an instance of the ADXL345 library
 
     void setup()
-
     {
-
     Serial.begin(9600);
-
     adxl.powerOn();
-
     //asetetaan  activity/ inactivity rajat (0-255)
-
     adxl.setActivityThreshold(75); //62.5mg per increment
-
     adxl.setInactivityThreshold(75); //62.5mg per increment
-
-    adxl.setTimeInactivity(10); // kuinka monta sekunttia toimettomuutta tulkitaan inactiveksi?
- 
-    //millä akseleilla aktiivisuutta tutkitaan s - 1 == on; 0 == off 
- 
-    adxl.setActivityX(1);
-  
-    adxl.setActivityY(1);
-  
-    adxl.setActivityZ(1);
- 
-    //look of inactivity movement on this axes - 1 == on; 0 == off
-    
-    adxl.setInactivityX(1);
-  
-    adxl.setInactivityY(1);
-  
-    adxl.setInactivityZ(1); 
- 
-    //setting all interupts to take place on int pin 1
-  
+    adxl.setTimeInactivity(10); // kuinka monta sekunttia toimettomuutta tulkitaan inactiveksi? 
+    //millä akseleilla aktiivisuutta tutkitaan s - 1 == on; 0 == off  
+    adxl.setActivityX(1);  
+    adxl.setActivityY(1);  
+    adxl.setActivityZ(1); 
+    //look of inactivity movement on this axes - 1 == on; 0 == off    
+    adxl.setInactivityX(1);  
+    adxl.setInactivityY(1);  
+    adxl.setInactivityZ(1);  
+    //setting all interupts to take place on int pin 1  
     //I had issues with int pin 2, was unable to reset it
-
-    adxl.setInterruptMapping( ADXL345_INT_ACTIVITY_BIT,     ADXL345_INT1_PIN );
-    
-    adxl.setInterruptMapping( ADXL345_INT_INACTIVITY_BIT,   ADXL345_INT1_PIN );
- 
-    //register interupt actions - 1 == on; 0 == off  
-  
-    adxl.setInterrupt( ADXL345_INT_ACTIVITY_BIT,   1);
-  
+    adxl.setInterruptMapping( ADXL345_INT_ACTIVITY_BIT,     ADXL345_INT1_PIN );    
+    adxl.setInterruptMapping( ADXL345_INT_INACTIVITY_BIT,   ADXL345_INT1_PIN ); 
+    //register interupt actions - 1 == on; 0 == off    
+    adxl.setInterrupt( ADXL345_INT_ACTIVITY_BIT,   1);  
     adxl.setInterrupt( ADXL345_INT_INACTIVITY_BIT, 1);
-
     }
 
     void loop()
-
-    {
-  
-   
-    //Fun Stuff!    
-  
-    //read interrupts source and look for triggerd actions
-  
-    //getInterruptSource clears all triggered actions after returning value
-  
-    //so do not call again until you need to recheck for triggered actions
-   
-    byte interrupts = adxl.getInterruptSource();
-   
-    //inactivity
-  
+    {   
+    //Fun Stuff!   
+    //read interrupts source and look for triggerd actions  
+    //getInterruptSource clears all triggered actions after returning value  
+    //so do not call again until you need to recheck for triggered actions   
+    byte interrupts = adxl.getInterruptSource();   
+    //inactivity  
     if(adxl.triggered(interrupts, ADXL345_INACTIVITY))
-
-    {
-   
-    Serial.println("inactivity");
-     
-    //add code here to do when inactivity is sensed
-  
-    }
-  
-    //activity
-  
-    if(adxl.triggered(interrupts, ADXL345_ACTIVITY))
-  
-    {
-    
-    Serial.println("activity"); 
-    
-    //add code here to do when activity is sensed
-  
-    }
- 
+    {   
+    Serial.println("inactivity");     
+    //add code here to do when inactivity is sensed  
+    }  
+    //activity  
+    if(adxl.triggered(interrupts, ADXL345_ACTIVITY))  
+    {    
+    Serial.println("activity");     
+    //add code here to do when activity is sensed  
+    } 
     }
 
 ***
