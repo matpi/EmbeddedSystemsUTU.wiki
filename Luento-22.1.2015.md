@@ -388,7 +388,7 @@ Oled näyttö
 ***
 ***
 
-Nokia -näyttö
+##Nokia -näyttö
 
 ![Nokia](http://farm9.staticflickr.com/8673/16153082599_2f258a460e_b.jpg)
 
@@ -423,7 +423,9 @@ Nokia -näyttö
 ###1. Ladatkaa arduino-ohjelman BMP85-kirjaston esimerkkikoodi, kytkekää moduuli ja testatkaa sitä. Kalibroikaa korkeuslukema hyödyntäen ilmatieteenlaitoksen säädataa.
 
 ###2. Tehkää jokin oma sovellus hyödyntäen esimerkkikoodia ja muita koodeja.
-
+***
+***
+***
 
 ##Nunchuk ohjain
 
