@@ -18,9 +18,9 @@
 
 ###2. Kokeilkaa alla olevia koodeja ja tutkikaa miten ne toimivat
 
+###3. Tehkää joku oma sovellus jossa hyödynnätte kiihtyvyysdataa tai anturin muita ominaisuuksia
 ***
-
-Esimerkki 1:
+Esimerkki 1: Luetaan kiihtyvyysdataa ja tulostetaan sarjaporttiin.
 
     //Arduino 1.0+ Only!
 
@@ -70,7 +70,7 @@ Esimerkki 1:
 
 ***
 
-Esimerkki 2:
+Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 
     //Arduino 1.0+ Only!
 
@@ -134,20 +134,7 @@ Esimerkki 2:
 
     {
   
-    //Boring accelerometer stuff   
-  
-    int x,y,z;  
-  
-    adxl.readAccel(&x, &y, &z); //read the accelerometer values and store them in variables  x,y,z
-
-    // Output x,y,z values - Commented out
-  
-    //Serial.print(x);
-  
-    //Serial.print(y);
-  
-    //Serial.println(z);
-
+   
     //Fun Stuff!    
   
     //read interrupts source and look for triggerd actions
@@ -183,9 +170,6 @@ Esimerkki 2:
     }
  
     }
-
-###3. Tehkää joku oma sovellus jossa hyödynnätte kiihtyvyysdataa tai anturin muita ominaisuuksia
-
 
 ***
 ***
