@@ -23,9 +23,7 @@
 Esimerkki 1: Luetaan kiihtyvyysdataa ja tulostetaan sarjaporttiin.
 
     //Arduino 1.0+ Only!
-
     //Arduino 1.0+ Only!
-
     #include <Wire.h>
 
     #include <ADXL345.h>
