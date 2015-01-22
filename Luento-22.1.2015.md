@@ -295,6 +295,8 @@ http://youtu.be/Efjowd8HiAg
 
 - Näytöllä voi näyttää grafiikaa
 
+-http://youtu.be/x_Nwhb1QHkM
+
 ###1. Ladatkaa Goif2cOLED kirjaston joku esimerkki, kytkekää näyttö ja testatkaa toimiiko.
 
 ###2. Kokeilkaa alla olevaa pelkistettyä koodia, muokatkaa sitä.
