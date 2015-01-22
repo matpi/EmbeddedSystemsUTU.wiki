@@ -95,7 +95,7 @@ Nokia -näyttö
 - Erillinen taustavalo joka kytketään maahan
 
 
-###1. Wikin näytöt sivulla on ohjeet näytön kytkemiseen ja mallikoodi. Kokeilkaa myös arduino-ohjelmasta löytyvää mallikoodia jossa näkyy grafiikoita.
+###1. Wikin "näytöt"- ivulla on ohjeet näytön kytkemiseen ja mallikoodi. Kokeilkaa myös arduino-ohjelmasta löytyvää mallikoodia jossa näkyy grafiikoita.
 
 ###2. Muokatkaa ja soveltakaa mallin koodia.
 
