@@ -232,6 +232,8 @@ http://youtu.be/Efjowd8HiAg
 
 - Näytöllä voi näyttää grafiikaa
 
+-Näytön osoite saattaa vaihdella näytöstä riippuen jos oletus 0x3D ei toimi kokeilkaa 0x3C osoitteella. Demoilla käytössä oleva laite käyttää osoitetta 0x3C. 
+
 -http://youtu.be/x_Nwhb1QHkM
 
 ###1. Ladatkaa Goif2cOLED kirjaston joku esimerkki, kytkekää näyttö ja testatkaa toimiiko.
