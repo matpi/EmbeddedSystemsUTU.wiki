@@ -80,8 +80,8 @@
      
      }
 
-rfid.halt();
-}
+    rfid.halt();
+    }
 
 
 
