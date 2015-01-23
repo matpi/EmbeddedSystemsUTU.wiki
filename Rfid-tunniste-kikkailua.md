@@ -1,11 +1,11 @@
-#include <SPI.h>
-#include <RFID.h>
-#include <LiquidCrystal.h>
-#include <Servo.h>
+    #include <SPI.h>
+    #include <RFID.h>
+    #include <LiquidCrystal.h>
+    #include <Servo.h>
 
-#define SS_PIN 10
-#define RST_PIN 9
-Servo ekaServo; // luodaan servo-objekti nimeltä ekaServo
+    #define SS_PIN 10
+    #define RST_PIN 9
+    Servo ekaServo; // luodaan servo-objekti nimeltä ekaServo
 
 int serNum0;
 int serNum1;
