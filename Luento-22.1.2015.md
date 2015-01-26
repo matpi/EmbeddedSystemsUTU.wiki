@@ -391,6 +391,9 @@ http://youtu.be/Efjowd8HiAg
 -3.3v laite 
 
 ##1. Kokeilkaa arduino-ohjelmasta löytyvää kirjaston esimerkkikoodia
+
+Jos Sarjamonitori näyttää tosi epämääräistä dataa, vaihtakaa baudrate oikeaksi sarjamonitorista. Vaihtoehtoisesti on säädettävä koodista baudratea eli lähetysnopeutta. Nyt koodissa on asetettu nopeudeksi 19200 bps.
+
 ##2. Soveltakaa
 
 Käyttösovellus Nunchuck ohjaimella toteutettuna: http://hacknmod.com/hack/real-time-diy-pan-tilt-camera-with-arduino-wii-nunchuck/
