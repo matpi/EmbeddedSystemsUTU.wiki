@@ -136,7 +136,7 @@ Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 
 -Rfid-tunnnistin osaa lukea sähkökenttäänsä tulevan lätkän ID-numeron ja mahdollisesti myös kirjoittaa lätkään tietoa ja lukea sitä.
 
--Tämä malli toimii 3.3v käyttöjännitteellä ja sen kanssa pitää käyttää arduino nanoa 3.3v jännittellee asetettuna.
+-Tämä malli toimii 3.3v käyttöjännitteellä ja sen kanssa pitää käyttää Arduino nanoa 3.3v jännitteelle asetettuna. Jos käytätte Arduino Unoa, niin käyttäkää jännitteen tason muunninta (voltage level converter). 
 
 ###1. Ladatkaa arduino-ohjelmasta löytyvä mallikoodi arduino nanoon ja kykekää laite koodin alussa kuvatulla tavalla. Huom. SS pinni onkin tässä moduulissa merkitty kirjaimilla SDA, eli arduinon pinni 10 siihen kiinni.
 
