@@ -142,7 +142,14 @@ Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 
 ###1. Ladatkaa arduino-ohjelmasta löytyvä mallikoodi arduino nanoon ja kykekää laite koodin alussa kuvatulla tavalla. Huom. SS pinni onkin tässä moduulissa merkitty kirjaimilla SDA, eli arduinon pinni 10 siihen kiinni.
 
-###2. Kun saatte malliesimerkin toimimaan, ladatkaa ja kokeilkaa alla oleva koodi. Tehkää siitä oma sovellus jossa ohjaatte jotakin laitetta rfid-lätkällä.
+###2. Kun saatte malliesimerkin toimimaan, ladatkaa ja kokeilkaa alla oleva koodi. Tehkää siitä oma sovellus jossa ohjaatte jotakin laitetta rfid-lätkällä. Tässä koodissa ei ole erikseen ohjeistusta RFID-moduulin kaikista pinnikytkennöistä. Ne löytyvät Arduino-ohjelman mallikoodista, mutta laitetaanpa ne vielä tähän:
+
+* Pin layout should be as follows (on Arduino Uno):
+* MOSI: Pin 11 / ICSP-4
+* MISO: Pin 12 / ICSP-1
+* SCK: Pin 13 / ISCP-3
+* SDA: Pin 10
+* RST: Pin 9
     
 ***
     #include <SPI.h>
