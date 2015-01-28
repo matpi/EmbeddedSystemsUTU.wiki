@@ -138,6 +138,8 @@ Esimerkki 2: luetaan tietoa liikutellaanko sensoria vai ei
 
 -Tämä malli toimii 3.3v käyttöjännitteellä ja sen kanssa pitää käyttää Arduino nanoa 3.3v jännitteelle asetettuna. Jos käytätte Arduino Unoa, niin käyttäkää jännitteen tason muunninta (voltage level converter). 
 
+![Voltage converter](https://farm8.staticflickr.com/7381/16387001882_12ae76ba35_m.jpg)
+
 ###1. Ladatkaa arduino-ohjelmasta löytyvä mallikoodi arduino nanoon ja kykekää laite koodin alussa kuvatulla tavalla. Huom. SS pinni onkin tässä moduulissa merkitty kirjaimilla SDA, eli arduinon pinni 10 siihen kiinni.
 
 ###2. Kun saatte malliesimerkin toimimaan, ladatkaa ja kokeilkaa alla oleva koodi. Tehkää siitä oma sovellus jossa ohjaatte jotakin laitetta rfid-lätkällä.
