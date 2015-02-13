@@ -146,3 +146,64 @@ Jos tuntuu vaikealta lähteä tekemään suoraan koodia, ohjelman kulku kannatta
     	digitalWrite(ledPin, ledState);
   	
     }
+
+###Tehtävä 3. Kauanko pää-ohjelman yksi kierros kestää, kun muuttuja ”int val” saa arvokseen
+
+###a) 100
+
+###b) 500
+
+###c) 1000
+
+    Huomioon ei tarvitse ottaa komentoihin kuluvaa aikaa, vain delayt.
+
+    int val = 0;
+
+    int led = 13;
+
+    int laskuri = 0;
+
+    void setup() 
+
+    { 
+   
+    pinMode(led,OUTPUT);  
+
+    }
+
+    void loop() 
+
+    {
+  
+    if (val < 500)
+
+    {
+
+    delay(500);
+
+    }
+       
+    if(val == 500)
+
+    {
+
+    digitalWrite(led, HIGH); 
+  
+    delay(val);  
+             
+    digitalWrite(led, LOW); 
+   
+    delay(val*2); 
+ 
+    }  
+        
+    if (val > 500)
+
+    {
+
+      delay(1000);
+
+    }
+    
+    }
+
