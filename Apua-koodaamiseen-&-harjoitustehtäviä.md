@@ -1,0 +1,75 @@
+Arduinojen koodaaminen saattaa välillä tuntua työläältä ja monimutkaiselta. Koodaamisen ongelmiin löytyy apua mm. Johtokasasta kurssityöksi materiaalista (Karp & Pellinen 2015) http://arduino.karp.pw/
+
+Seuraavasta kaaviosta saattaisi myös olla apua:
+
+![Code model](http://farm8.staticflickr.com/7288/16515275651_c514b288d5_b.jpg)
+
+Jos tuntuu vaikealta lähteä tekemään suoraan koodia, ohjelman kulku kannattaa muotoilla ensin vuokaavioksi, jossa kuvataan ohjelman eri vaiheet:
+
+![Code model](http://farm8.staticflickr.com/7331/15894431504_efbc7c4db2_b.jpg)
+
+###Tehtävä 1. a) ympyröi setup-osio b)neliöi pääohjelma c) piirrä sydän funktioiden ympärille d) yliviivaa kommentit e) selitä muutamalla sanalla mitä kukin ohjelman osa tarkoittaa f) alleviivaa muuttujat
+
+    #include <LiquidCrystal.h>  // include the library code:
+
+    LiquidCrystal lcd(12, 11, 5, 4, 3, 2);  // initialize the library with the numbers of the interface pins
+
+    int potpin = 0;  // analog pin used to connect the potentiometer
+
+    int val = 0;    // variable to read the value from the analog pin 
+
+    int led = 13;  //variable to store number of pin for led
+
+
+    void setup() 
+
+    { 
+
+    lcd.begin(16, 2);   // set up the LCD's number of columns and rows: 
+
+    lcd.print("hello, world!");  // Print a message to the LCD.
+
+    pinMode(led, OUTPUT);  // initialize the digital pin as an output.
+
+    }
+
+    void loop()
+
+    {  
+
+    val = analogRead(potpin);  // reads the value of the potentiometer (value between 0 and 1023) 
+
+    doop(); // "visit" the function doop
+
+      if(val < 500) // If value stored in val is smaller than 500 then go to function that flashes led.
+      
+      { 
+
+      valot(); // "visit" the function valot 
+
+      }
+
+    }
+
+    void valot()
+
+    {
+
+    digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+    delay(1000);               // wait for a second
+    digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+    delay(1000);               // wait for a second
+
+    }
+
+    void doop()
+
+    {
+    lcd.setCursor(0, 1);      // set the cursor to column 0, line 1 (note: line 1 is the second row, since 
+
+    counting begins with 0):
+
+    lcd.print(val);  // print the value stored to val:
+
+    }
+
