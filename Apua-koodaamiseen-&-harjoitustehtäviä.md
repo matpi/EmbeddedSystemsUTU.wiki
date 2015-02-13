@@ -257,3 +257,72 @@ Jos tuntuu vaikealta lähteä tekemään suoraan koodia, ohjelman kulku kannatta
 
     }
 
+###Tehtävä 5. Yhdistä alla olevaan koodiin tehtävän yksi koodi siten, että saat aikaan ohjelman, joka tulostaa lcd-näytölle potentiometrilta luettavia arvoja ja muuttaa servon asentoa arvojen mukaan. Poista myös yhdistetystä koodista edellä kuvatun tehtävän kannalta turhat osat.
+
+    #include <Servo.h> 
+ 
+    Servo myservo;  // create servo object to control a servo 
+ 
+    int potpin = 0;  // analog pin used to connect the potentiometer
+
+    int val;    // variable to read the value from the analog pin 
+ 
+    void setup() 
+
+    { 
+
+    myservo.attach(9);  // attaches the servo on pin 9 to the servo object 
+
+    } 
+ 
+    void loop() 
+
+    { 
+
+    val = analogRead(potpin);      // reads the value of the potentiometer (value between 0 and 1023) 
+
+    val = map(val, 0, 1023, 0, 179);     // scale it to use it with the servo (value between 0 and 180) 
+
+    myservo.write(val);       // sets the servo position according to the scaled value 
+
+    delay(15);      // waits for the servo to get there 
+
+    } 
+
+####Viimeinen tehtävä: Aivopähkinä. Arduinon pinneihin 2-5 on kytketty ledit. Mitä alla oleva koodi tekee?
+Käytä Arduino referenceä hyväksi jos % operaattori on tuntematon sinulle.
+
+    int i = 0;
+
+    void setup()
+
+    {
+
+    pinMode(2, OUTPUT);
+
+    pinMode(3, OUTPUT);
+
+    pinMode(4, OUTPUT);
+
+    pinMode(5, OUTPUT);
+
+    }
+
+    void loop()
+
+    {
+
+    digitalWrite(i+2), HIGH);
+
+    delay(100);
+
+    digitalWrite(i+2), LOW);
+
+    i =   (i + 1) % 4;
+
+    }
+
+
+
+
+
