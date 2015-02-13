@@ -229,15 +229,15 @@ Jos tuntuu vaikealta lähteä tekemään suoraan koodia, ohjelman kulku kannatta
 
 	 if (val < 500)
 
-	{
+	 {
 
-	delay(1000) ;
+	 delay(1000) ;
 
-	}
+	 }
 
 	 else
 
-  	{
+  	 {
 
    	 delay(2000);
 
