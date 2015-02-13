@@ -207,7 +207,7 @@ Jos tuntuu vaikealta lähteä tekemään suoraan koodia, ohjelman kulku kannatta
     
     }
 
-###Tehtävä 5. Kauanko pää-ohjelman yksi kierros kestää, kun muuttuja ”int val” saa arvokseen
+###Tehtävä 4. Kauanko pää-ohjelman yksi kierros kestää, kun muuttuja ”int val” saa arvokseen
 
 ###a) 50
 
