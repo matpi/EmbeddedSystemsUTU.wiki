@@ -175,35 +175,85 @@ Jos tuntuu vaikealta lähteä tekemään suoraan koodia, ohjelman kulku kannatta
 
     {
   
-    if (val < 500)
+        if (val < 500)
+
+        {
+
+        delay(500);
+
+        }
+       
+        if(val == 500)
+
+        {
+
+        digitalWrite(led, HIGH); 
+  
+        delay(val);  
+             
+        digitalWrite(led, LOW); 
+   
+        delay(val*2); 
+  
+        }  
+        
+        if (val > 500)
+
+        {
+
+        delay(1000);
+
+        }
+    
+    }
+
+###Tehtävä 5. Kauanko pää-ohjelman yksi kierros kestää, kun muuttuja ”int val” saa arvokseen
+
+###a) 50
+
+###b) 700
+
+    int val = 0;
+
+    int laskuri = 0;
+
+    void setup() 
+
+    { 
+   
+    }
+
+    void loop() 
+
+    {
+
+	 if (val < 500)
+
+	{
+
+	delay(1000) ;
+
+	}
+
+	 else
+
+  	{
+
+   	 delay(2000);
+
+   	 }
+
+    while (laskuri <6)
 
     {
 
     delay(500);
 
-    }
-       
-    if(val == 500)
-
-    {
-
-    digitalWrite(led, HIGH); 
-  
-    delay(val);  
-             
-    digitalWrite(led, LOW); 
-   
-    delay(val*2); 
- 
-    }  
-        
-    if (val > 500)
-
-    {
-
-      delay(1000);
+    laskuri++;	//sama kuin ”laskuri = laskuri+1;
 
     }
-    
+
+    laskuri = 0;
+
     }
 
