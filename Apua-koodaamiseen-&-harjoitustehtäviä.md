@@ -227,21 +227,21 @@ Jos tuntuu vaikealta lähteä tekemään suoraan koodia, ohjelman kulku kannatta
 
     {
 
-	 if (val < 500)
+	   if (val < 500)
 
-	 {
+	   {
 
-	 delay(1000) ;
+	   delay(1000) ;
 
-	 }
+	   }
 
-	 else
+	   else
 
-  	 {
+  	   {
 
-   	 delay(2000);
+   	   delay(2000);
 
-   	 }
+   	   }
 
     while (laskuri <6)
 
