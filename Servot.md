@@ -109,3 +109,85 @@ Kokeile oheista koodia: tämän koodin avulla servon pitäisi pysyä kahdeksan s
 ### Tehtävä 2:
 
 Yritä luoda kytkentä, jossa ultraäänianturi toimii etäisyysmittarina, ja saa ympäri pyörivän servon pyörimissuunnan muuttumaan tietyllä etäisyydellä. Kokeile tätä ensin yhdellä servolla ja sitten kahdella servolla. Kun saat tehtävän ratkaistua, mieti kuinka tehtävää voisi soveltaa itse liikkuvaan robottiautoon, joka osaa väistää esteitä.
+
+
+    #include <Servo.h>
+   
+    int echoPin = 11; // Määritellään, mihin Arduino pinniin echoPin yhdistetään
+
+    int trigPin = 12; // Määritellään, mihin Arduino pinniin trigPin yhdistetään
+
+    long kesto = 0; // Määritellään long-tyyppinen muuttuja nimeltä kesto
+
+    long matka = 0; // Määritellään long-tyyppinen muuttuja nimeltä matka
+
+    Servo ekaServo; // luodaan servo-objekti nimeltä ekaservo
+   
+    Servo tokaServo;
+
+    void setup()
+
+    {
+
+    ekaServo.attach(9); //käynnistää ekaservo nimisen servo-objektin pinnissä 9
+
+    tokaServo.attach(8); //käynnistää ekaservo nimisen servo-objektin pinnissä 9
+
+
+    Serial.begin (9600); // Avataan sarjaliikenne tietokoneelle nopeudella 9600 bps
+
+    pinMode(trigPin, OUTPUT); // Määritellään trigPin outputiksi
+
+    pinMode(echoPin, INPUT); // Määritellään echoPin inputiksi
+
+    }
+
+     void loop()
+
+     {
+     ultra(); // Määritellään ultra -niminen fuktio
+
+     Serial.println(matka); //"Serial.println" komento vaihtaa riviä tulostuksen jälkeen
+
+     if (matka > 50)
+     {
+     delay(10);
+     
+     ekaServo.write(100); // käskee servon liikkua eteen päin
+     tokaServo.write(80); // käskee servon liikkua eteen päin
+         delay(100);
+    
+     }
+     else if(matka < 50)
+     {
+     peruuta();
+    
+     }
+
+     }
+
+     void ultra()  // Kutsutaan ultra 
+
+     {
+
+     digitalWrite(trigPin, HIGH);
+
+     delayMicroseconds(10);
+
+     digitalWrite(trigPin, LOW);
+
+     kesto = pulseIn(echoPin, HIGH);
+
+     matka = kesto/58.2; // Muuttujan matka arvo muutetaan senttimetreiksi ko. kaavalla
+
+     return;
+
+     }
+
+     void peruuta()
+     {
+     ekaServo.write(80); // käskee servon liikkua eteen päin
+     tokaServo.write(80); // käskee servon liikkua eteen päin
+     delay(3000);
+     return;
+     }
