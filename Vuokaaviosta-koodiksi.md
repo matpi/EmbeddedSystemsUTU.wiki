@@ -8,3 +8,11 @@
 
 
 ![vuokaavio_2](https://cloud.githubusercontent.com/assets/4332087/7020185/92770dd8-dd1f-11e4-96c6-3544b6d4d0b2.jpg)
+
+
+
+### Virransäästö:
+
+Koodeissa käytetään helppokäyttöistä arduinon "low power" -kirjastoa. Suosittelen sitä patterikäyttöisten laitteiden tekijöille.
+
+https://github.com/rocketscream/Low-Power
