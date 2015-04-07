@@ -11,11 +11,17 @@
 
 
 
+***
+
 ### Virransäästö:
 
 Koodeissa käytetään helppokäyttöistä arduinon "low power" -kirjastoa. Suosittelen sitä patterikäyttöisten laitteiden tekijöille.
 
 https://github.com/rocketscream/Low-Power
+
+
+***
+
 
 
 
