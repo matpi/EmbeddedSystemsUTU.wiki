@@ -4,4 +4,7 @@
 
 
 
-2. Liiketunnistin joka nukkuu kunnes on tarpeeksi pimeää. Alkaa sen jälkeen tarkkailemaan näkyykö liikettä ja ohjaamaan valoa sen mukaan. Jos valoa on tarpeeksi palaa odottamaan pimeää.
+2. Liiketunnistin joka nukkuu kunnes on tarpeeksi pimeää. Alkaa sen jälkeen tarkkailemaan näkyykö liikettä ja ohjaamaan valoa sen mukaan. Jos valoa on tarpeeksi palaa odottamaan pimeää. Huomatkaa että koska arduino voi nukkua pisimmillään vain 8s niin while silmukkaa on käytetty tekemään pidempi unijakso.
+
+
+![vuokaavio_2](https://cloud.githubusercontent.com/assets/4332087/7020185/92770dd8-dd1f-11e4-96c6-3544b6d4d0b2.jpg)
