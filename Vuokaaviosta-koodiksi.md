@@ -21,3 +21,4 @@ https://github.com/rocketscream/Low-Power
 
 3. Kastelu ja lannoitusjärjestelmä joka ruiskuttaa vettä lämpötilan ja maankosteuden mukaan. Näistä riippumatta ruiskuttaa lannoitetta  kellomoduulin avulla asetettujen hälytysten ajastamana. Ohjelma siis menee eri osioihin sen mukaan onko eri ehtojen "liput" merkitty tosiksi vai ei. Nämä muuttujat pitää muistaa nollata jossakin kohdissa koodia etteivät ne jää vahingossa päälle.
 
+![vuokaavio_3](https://cloud.githubusercontent.com/assets/4332087/7020678/b817c8d0-dd23-11e4-9f07-3d3ca74b96a6.jpg)
