@@ -1,7 +1,7 @@
 ### Esimerkkejä vuokaavion laatimisesta ja sen muuttamisesta koodiksi:
 
 1. Liiketunnistin joka nukkuu virransäästötilassa ja sytyttää valon jos näkee liikettä, sammuttaa sen jos liikettä ei näy.
-
+![vuokaavio_1](https://cloud.githubusercontent.com/assets/4332087/7020157/68b89624-dd1f-11e4-95d3-7522668f722b.jpg)
 
 
 2. Liiketunnistin joka nukkuu kunnes on tarpeeksi pimeää. Alkaa sen jälkeen tarkkailemaan näkyykö liikettä ja ohjaamaan valoa sen mukaan. Jos valoa on tarpeeksi palaa odottamaan pimeää. Huomatkaa että koska arduino voi nukkua pisimmillään vain 8s niin while silmukkaa on käytetty tekemään pidempi unijakso.
