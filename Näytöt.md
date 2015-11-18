@@ -86,98 +86,101 @@ Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyv
 
 
 
-   #include <Wire.h> // Tämä tuo I2C-kirjaston käyttöön.
+    #include <Wire.h> // Tämä tuo I2C-kirjaston käyttöön.
 
-   #include <LiquidCrystal_I2C.h> // Ja tämä LCD-kirjaston.
+    #include <LiquidCrystal_I2C.h> // Ja tämä LCD-kirjaston.
 
-   #define BACKLIGHT_PIN 13 // tässä määritellään taustavalopinni
+    #define BACKLIGHT_PIN 13 // tässä määritellään taustavalopinni
 
-   LiquidCrystal_I2C lcd(0x27, 2, 1, 0, 4, 5, 6, 7, 3, POSITIVE);  // Asettaa LCD näytön osoitteen 
+    LiquidCrystal_I2C lcd(0x27, 2, 1, 0, 4, 5, 6, 7, 3, POSITIVE);  // Asettaa LCD näytön osoitteen 
 
-   int echoPin = 11; // Määritellään, mihin Arduino pinniin echoPin yhdistetään
+    int echoPin = 11; // Määritellään, mihin Arduino pinniin echoPin yhdistetään
 
-   int trigPin = 12; // Määritellään, mihin Arduino pinniin trigPin yhdistetään
+    int trigPin = 12; // Määritellään, mihin Arduino pinniin trigPin yhdistetään
 
-   long kesto = 0; // Määritellään long-tyyppinen muuttuja nimeltä kesto
+    long kesto = 0; // Määritellään long-tyyppinen muuttuja nimeltä kesto
 
-   long matka = 0; // Määritellään long-tyyppinen muuttuja nimeltä matka
+    long matka = 0; // Määritellään long-tyyppinen muuttuja nimeltä matka
 
-   void setup()
+    void setup()
 
-   {  
+    {  
 
-   pinMode ( BACKLIGHT_PIN, OUTPUT ); // asettaa taustavalopinnin OUTPUTiksi
+    pinMode ( BACKLIGHT_PIN, OUTPUT ); // asettaa taustavalopinnin OUTPUTiksi
 
-   digitalWrite ( BACKLIGHT_PIN, HIGH ); // sytyttää taustavalon
+    digitalWrite ( BACKLIGHT_PIN, HIGH ); // sytyttää taustavalon
 
-   lcd.begin(16,2);               // alustaa lcd-näytön
+    lcd.begin(16,2);               // alustaa lcd-näytön
 
-   Serial.begin (9600); // Avataan sarjaliikenne tietokoneelle nopeudella 9600 bps
+    Serial.begin (9600); // Avataan sarjaliikenne tietokoneelle nopeudella 9600 bps
 
-   pinMode(trigPin, OUTPUT); // Määritellään trigPin outputiksi
+    pinMode(trigPin, OUTPUT); // Määritellään trigPin outputiksi
 
-   pinMode(echoPin, INPUT); // Määritellään echoPin inputiksi
+    pinMode(echoPin, INPUT); // Määritellään echoPin inputiksi
 
-   }
+    }
+ 
+    void loop()
 
-   void loop()
+    {
 
-   {
+    ultra(); // Määritellään ultra -niminen fuktio
 
-   ultra(); // Määritellään ultra -niminen fuktio
+    if (matka <30)
 
-   if (matka <30)
+    {
 
-   {
-   stop(); // Määritellään stop muuttuja
-   }
+    stop(); // Määritellään stop muuttuja
 
-   else 
+    }
 
-   lcd.print("matka=");
+    else 
 
-   lcd.setCursor(0,1);         // vaihtaa riviä
+    lcd.print("matka=");
 
-   lcd.print(matka);
+    lcd.setCursor(0,1);         // vaihtaa riviä
 
-   delay(2000);
+    lcd.print(matka);
 
-   lcd.clear();    // tyhjentää näytön
+    delay(2000);
 
-   }
+    lcd.clear();    // tyhjentää näytön
 
-   void ultra()  // Kutsutaan ultra 
+    }
 
-   {
+    void ultra()  // Kutsutaan ultra 
 
-   digitalWrite(trigPin, HIGH);
+    {
 
-   delayMicroseconds(10);
+    digitalWrite(trigPin, HIGH);
 
-   digitalWrite(trigPin, LOW);
+    delayMicroseconds(10);
 
-   kesto = pulseIn(echoPin, HIGH);
+    digitalWrite(trigPin, LOW);
 
-   matka = kesto/58.2; // Muuttujan matka arvo muutetaan senttimetreiksi ko. kaavalla
+    kesto = pulseIn(echoPin, HIGH);
 
-   return;
+    matka = kesto/58.2; // Muuttujan matka arvo muutetaan senttimetreiksi ko. kaavalla
 
-   }
+    return;
 
-   void stop()
+    }
 
-   {
+    void stop()
 
-   lcd.clear();    // tyhjentää näytön
+    {
 
-   lcd.print("seis");
+    lcd.clear();    // tyhjentää näytön
 
-   delay(1000);
+    lcd.print("seis");
 
-   lcd.clear();    // tyhjentää näytön
+    delay(1000);
 
-   return;
-   }
+    lcd.clear();    // tyhjentää näytön
+
+    return;
+
+    }
 
 
 
