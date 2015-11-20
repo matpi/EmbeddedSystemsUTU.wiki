@@ -183,6 +183,110 @@ Jokaiseen kirjastoon on liitetty vähintään yksi esimerkki ohjelma. Ne löytyv
     }
 
 
+### KEHITTYNYT KOODIVERSIO
+
+    #include <Wire.h> // Tämä tuo I2C-kirjaston käyttöön.
+
+    #include <LiquidCrystal_I2C.h> // Ja tämä LCD-kirjaston.
+
+    #define BACKLIGHT_PIN 13 // Määritellään taustavalopinni
+
+    #define SUMMERI_PIN 8  // Määritellään summerille pinni
+
+    LiquidCrystal_I2C lcd(0x27, 2, 1, 0, 4, 5, 6, 7, 3, POSITIVE);  // Asettaa LCD näytön osoitteen
+
+    int echoPin = 11; // Määritellään, mihin Arduino pinniin echoPin yhdistetään
+
+    int trigPin = 12; // Määritellään, mihin Arduino pinniin trigPin yhdistetään
+
+    long kesto = 0; // Määritellään long-tyyppinen muuttuja nimeltä kesto
+
+    long matka = 0; // Määritellään long-tyyppinen muuttuja nimeltä matka
+
+    void setup()
+
+    {  
+
+    pinMode ( BACKLIGHT_PIN, OUTPUT ); // Asettaa taustavalopinnin OUTPUTiksi
+
+    digitalWrite ( BACKLIGHT_PIN, HIGH ); // Sytyttää taustavalon
+
+    lcd.begin(16,2); // Alustaa lcd-näytön
+
+    Serial.begin (9600); // Avataan sarjaliikenne tietokoneelle nopeudella 9600 bps
+
+    pinMode(trigPin, OUTPUT); // Määritellään trigPin outputiksi
+
+    pinMode(echoPin, INPUT); // Määritellään echoPin inputiksi
+
+    pinMode(13, OUTPUT); // Määrittää LEDin outputiksi
+
+    pinMode(SUMMERI_PIN, OUTPUT); 
+
+    }
+
+    void loop()
+
+    {
+
+    if (matka < 30) // Jos matka alle 30 cm...
+
+    {
+
+    digitalWrite(SUMMERI_PIN, HIGH);   // LED syttyy
+   
+    lcd.print("STOP"); // LCD Näytöllä lukee STOP
+
+    delay(1000); // Sekuntin viive
+
+    lcd.clear(); // Näyttö nollautuu
+
+    }
+
+    else // Muuten...
+
+    {
+
+    digitalWrite(SUMMERI_PIN, LOW);    // LED ei ole päällä
+   
+    lcd.print("MATKA (CM)"); // Näytöllä lukee MATKA (CM)
+
+    lcd.setCursor(0,1);     // Vaihtaa riviä
+
+    lcd.print(matka); // Toisella rivillä lukee etäisyys
+
+    delay(1000); // Sekuntin viive
+
+    lcd.clear(); // Näyttö nollautuu
+
+    }
+
+    ultra(); //Määritellään ultra -niminen fuktio
+  
+    delay(50);
+
+    }
+
+    void ultra()  // Kutsutaan ultra funktio
+
+    {
+
+    digitalWrite(trigPin, HIGH);
+
+    delayMicroseconds(10);
+
+    digitalWrite(trigPin, LOW);
+
+    kesto = pulseIn(echoPin, HIGH);
+
+    matka = kesto/58.2; // Muuttujan matka arvo muutetaan senttimetreiksi ko. kaavalla
+
+    return;
+
+    }
+
+
+
 
 ### NOKIA 3310/5110 näyttö, SPI-väylällä
 
