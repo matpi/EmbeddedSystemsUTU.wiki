@@ -8,6 +8,8 @@ Ohjeita ja testikykentöjä Arduinolle löytyy runsaasti, mm. osoitteista:
 
 http://web.djodjo.org/article/articles/electrical/arduino/general/ds18b20
 
+tai
+
 http://www.hacktronics.com/Tutorials/arduino-1-wire-tutorial.html
 
 Vaihtoehtoinen kytkentäesimerkki (parasite connection) löytyy täältä: 
