@@ -4,9 +4,11 @@ Dallas lämpötila-anturi on edullinen sensori, jossa on VCC, GND sekä signaali
 
 Kuva: http://www.instructables.com/id/Temperature-with-DS18B20/
 
-Ohjeita ja testikykentöjä Arduinolle löytyy runsaasti. Yksi perinteinen kytkentävaihtoehto löytyy osoitteesta:
+Ohjeita ja testikykentöjä Arduinolle löytyy runsaasti, mm. osoitteista:
 
 http://web.djodjo.org/article/articles/electrical/arduino/general/ds18b20
+
+http://www.hacktronics.com/Tutorials/arduino-1-wire-tutorial.html
 
 Vaihtoehtoinen kytkentäesimerkki (parasite connection) löytyy täältä: 
 
