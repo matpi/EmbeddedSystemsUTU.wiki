@@ -55,7 +55,7 @@ Kokeile tätä koodia:
     void loop(void)
     {
 
-    float tempC = sensors.getTempCByIndex(0);
+    int tempC = sensors.getTempCByIndex(0);
     delay(2000);
     Serial.print("Getting temperatures...");
     sensors.requestTemperatures();
