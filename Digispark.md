@@ -4,7 +4,7 @@ Digispark on pieni mikrokontrollerialusta, joka on ohjelmoitavissa Arduino ohjel
 
 https://commons.wikimedia.org/wiki/File:Digispark.agr.jpg
 
-![Micro USB Digispark](http://i.ebayimg.com/images/g/UbEAAOSwd4tUBocK/s-l1600.jpg)
+![Micro USB Digispark](http://i.ebayimg.com/images/g/UbEAAOSwd4tUBocK/s-l300.jpg)
 
 http://www.play-zone.ch/en/gy-tiny-85-digispark-clone.html
 
