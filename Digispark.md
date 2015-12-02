@@ -13,3 +13,5 @@ Digispark www-sivusto: http://digistump.com/
 Ohjeet Digisparkin asennukseen ja ohjelmointiin
 
 https://digistump.com/wiki/digispark/tutorials/connecting
+
+![Kytkenta](https://www.flickr.com/photos/127546189@N07/23362354252)
