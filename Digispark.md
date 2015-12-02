@@ -15,3 +15,52 @@ Ohjeet Digisparkin asennukseen ja ohjelmointiin
 https://digistump.com/wiki/digispark/tutorials/connecting
 
 ![k](https://c1.staticflickr.com/1/711/23362354252_6ede6b02b1_o.jpg)
+
+    int analoginput1 = 2; // LDR1 kytketään pinniin 2
+    int analoginput2 = 4; // LDR2 kytketään pinniin 4
+
+
+    int arvo1 = 2; // jännitteen arvo tallentaan arvo1 -nimiseen muuttujaan
+    int arvo2 = 4; // jännitteen arvo tallentaan arvo2 -nimiseen muuttujaan
+    // the setup routine runs once when you press reset:
+    void setup() {                
+    // initialize the digital pin as an output.
+
+    Serial.begin(9600);
+
+    pinMode(0, OUTPUT); //MOOTT1 
+    pinMode(1, OUTPUT); //MOOTT2
+    pinMode(2, INPUT); //LDR1
+    pinMode(4, INPUT); //LDR2    
+    }
+
+    // the loop routine runs over and over again forever:
+    void loop() {
+
+
+    arvo1 = analogRead(analoginput1);
+
+    arvo2 = analogRead(analoginput2);
+
+
+
+
+    // Tulostetaan saalis sarjaporttiin:
+
+    Serial.print("Jännite1 = " );
+
+    Serial.println(arvo1); // "Serial.println" komento vaihtaa riviä tulostuksen jälkeen
+
+    // pieni tauko:
+
+    delay(100);
+
+    Serial.print("Jännite2 = " );
+
+    Serial.println(arvo2); // "Serial.println" komento vaihtaa riviä tulostuksen jälkeen
+
+    // pieni tauko:
+
+    delay(100);
+
+   }
