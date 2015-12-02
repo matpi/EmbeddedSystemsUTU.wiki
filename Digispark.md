@@ -18,7 +18,7 @@ https://digistump.com/wiki/digispark/tutorials/connecting
 
 ### Ötökän kytkentäkaavio
 
-![otokka](http://farm1.staticflickr.com/500/23108113119_9f9d29fab5_b.jpg)
+![Otokka](https://farm6.staticflickr.com/5662/23180426390_eb6ba0859e_m.jpg)
 
     int analoginput1 = 2; // LDR1 kytketään pinniin 2
     int analoginput2 = 4; // LDR2 kytketään pinniin 4
