@@ -12,12 +12,14 @@ http://fritzing.org/parts/
 
 ![Fritzing_Komponent_image](http://fritzing.org/media/uploads/headers/partscollage_fx.png)
 
-### Fritzing share your customized components 
-
-Fritzing komponentteja on mahdollista tehdä myös itse. Valmiita, itse tehtyjä komponentteja on saatavilla täältä: 
-
-https://code.google.com/p/fritzing/issues/list?can=2&q=digispark&colspec=ID+Type+Status+Priority+Milestone+Component+Owner+Summary+Modified&cells=tiles
-
 Fritzing tarjoaa erinomaiset tutoriaalit ohjelmiston käytön ja opiskelun tueksi:
 
 http://fritzing.org/learning/get-started/
+
+### Fritzing: share your customized components 
+
+Fritzing komponentteja on mahdollista tehdä myös itse. Valmiita, Fritzing käyttäjien tekemiä erikoiskomponentteja on saatavilla täältä: 
+
+https://code.google.com/p/fritzing/issues/list?can=2&q=digispark&colspec=ID+Type+Status+Priority+Milestone+Component+Owner+Summary+Modified&cells=tiles
+
+
