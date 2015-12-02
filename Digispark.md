@@ -9,3 +9,7 @@ https://commons.wikimedia.org/wiki/File:Digispark.agr.jpg
 http://www.play-zone.ch/en/gy-tiny-85-digispark-clone.html
 
 Digispark www-sivusto: http://digistump.com/
+
+Ohjeet Digisparkin asennukseen ja ohjelmointiin
+
+https://digistump.com/wiki/digispark/tutorials/connecting
