@@ -14,4 +14,4 @@ Ohjeet Digisparkin asennukseen ja ohjelmointiin
 
 https://digistump.com/wiki/digispark/tutorials/connecting
 
-![Kytk](https://www.flickr.com/photos/127546189@N07/23362354252/in/dateposted-public/)
+![K](https://www.flickr.com/photos/127546189@N07/23362354252/in/dateposted-public/)
