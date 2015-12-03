@@ -75,8 +75,8 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
 
     // AnalogRead käskyä käytettäessä pinnille ei tarvitse antaa erillistä pinMode käskyä
     // Kuitenkin, jos pinni on alun perin asetettu outputiksi ja sitä halutaan myöhemmin lukea
-    // analogisen inputin tavoin, silloin se täytyy asettaa inputiksi käskyllä pinMode(0,INPUT);
-    // missä 0 on fyysisen pinnin numero (ei analogisen pinnin numero)
+    // analogisen inputin tavoin, silloin se täytyy asettaa inputiksi esimerkiksi käskyllä
+    // **pinMode(0,INPUT);** missä 0 on fyysisen pinnin numero (ei analogisen pinnin numero)
 
     }
 
