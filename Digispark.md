@@ -41,3 +41,5 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     delay(1000);
 
     }
+
+                                               https://digistump.com/wiki/digispark/tutorials/basics
