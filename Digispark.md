@@ -86,6 +86,7 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     // pinninumerolla (ks. alla):
 
     sensorValue = analogRead(1); // Luetaan (fyysistä pinniä nimeltä P2)
+
     // Pinni asetetaan inputiksi käskyllä: pinMode(2, INPUT);
     // tässä 2 tarkoittaa fyysistä pinniä nimeltä P2, joka on siis analoginen input 1, 
     // niinpä käskyn analogRead yhteydessä siihen viitataan käskyllä analogRead(1); 
