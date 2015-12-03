@@ -14,11 +14,11 @@ Ohjeet Digisparkin asennukseen ja ohjelmointiin
 
 https://digistump.com/wiki/digispark/tutorials/connecting
 
-![k](https://c1.staticflickr.com/1/711/23362354252_6ede6b02b1_o.jpg)
-
 ### Ötökän kytkentäkaavio
 
 ![Otokka](http://farm6.staticflickr.com/5662/23180426390_eb6ba0859e_b.jpg)
+
+![Otokka](http://farm1.staticflickr.com/751/22865108183_69150b3285_b.jpg)
 
     int analoginput1 = 2; // LDR1 kytketään pinniin 2
     int analoginput2 = 4; // LDR2 kytketään pinniin 4
