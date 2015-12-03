@@ -18,6 +18,8 @@ https://digistump.com/wiki/digispark/tutorials/connecting
 
 ![Otokka](http://farm1.staticflickr.com/751/22865108183_69150b3285_b.jpg)
 
+Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_virranjakos%C3%A4%C3%A4nt%C3%B6
+
     int analoginput1 = 2; // LDR1 kytketään pinniin 2
     int analoginput2 = 4; // LDR2 kytketään pinniin 4
 
