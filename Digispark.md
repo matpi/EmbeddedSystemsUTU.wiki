@@ -28,8 +28,8 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
 
      // Digisparkissa kaikki pinnit voivat toimia Digitaalisina output-pinneinä. Pinni P5 
      // on High tilassa kuitenkin 3V (ei 5V kuten muissa pinneissä)
-     // Digitalisissa output-pinneissä fyysisten pinnien numerot ja digitaalisten output pinnien
-     // numerot vastaavat toisiaan - toisin kuin analogisissa input pinneissä.
+     // Digitalisissa output-pinneissä fyysisten pinnien numerot ja digitaalisten 
+     // output-pinnien numerot vastaavat toisiaan - toisin kuin analogisissa input pinneissä.
 
     }
 
