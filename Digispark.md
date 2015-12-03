@@ -43,3 +43,23 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     }
 
             Lähde:   https://digistump.com/wiki/digispark/tutorials/basics
+
+### DigitalRead käsky Digisparkissa
+
+    int sensorValue = 0;
+
+    void setup() {
+
+    // Kaikki pinnit voivat toimia digitaalisina input-pinneinä.
+
+    pinMode(0, INPUT); //0 vastaa pinniä P0, 1 vastaa pinniä P1, 2 vastaa pinniä P2, jne. 
+
+    // - toisin kuin analogisissa input-pinneissä, for digitaalisten input pinnien ja
+    // fyysisten pinnien numerot vastaavat toisiaan.
+
+    }
+
+    void loop() {
+    sensorValue = digitalRead(1); // SensorValue arvo on joko HIGH tai LOW (tosi tai epätosi / 1 tai 0).
+
+    }
