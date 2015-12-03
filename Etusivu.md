@@ -1,4 +1,4 @@
-### Tervetuloa EmbeddedSystems2014 wikiin ja opiskelemaan kurssia KÄSK8036 KSA4 Sulautetut järjestelmät 5 op.
+### Tervetuloa EmbeddedSystemsUTU wikiin ja opiskelemaan kurssia KÄSK8036 KSA4 Sulautetut järjestelmät 5 op.
 
 Kurssin aikana opitaan ohjelmointia Arduino kehitysympäristöissä. Opiskelijat suunnittelevat ja toeteuttavat kurssin kuluessa oman Arduino projektin. Tutustuminen Arduinon ohjelmoinnin perusteisiin ja erilaisten sensorien ja aktuaattoreiden käyttöön tapahtuu oppilaitoksen materiaalien parissa. Omiin projekteihin opiskelijat hankkivat materiaalit itse.
 
