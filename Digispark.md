@@ -34,6 +34,7 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     }
 
     void loop() {
+
     digitalWrite(0,HIGH); // asettaa pinnin 0 HIGH tilaan (5 V)
     delay(1000);
     digitalWrite(0,LOW); // asettaa pinnin 0 LOW tilaan (0 V, GND)
