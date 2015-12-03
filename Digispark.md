@@ -24,11 +24,11 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
 
     void setup() {
 
-    // Digisparkissa kaikki pinnit voivat toimia Digitaalisina output-pinneinä. Pinni P5 
-    // on High tilassa kuitenkin 3V (ei 5V kuten muissa pinneissä)
-    // pinMode(0, OUTPUT); // 0 vastaa pinniä P0, 1 vastaa pinniä P1, 2 vastaa pinniä P2, jne.
-    // Digitalisissa output-pinneissä fyysisten pinnien numerot ja digitaalisten output pinnien
-    // numerot vastaavat toisiaan - toisin kuin analogisissa input pinneissä.
+        // Digisparkissa kaikki pinnit voivat toimia Digitaalisina output-pinneinä. Pinni P5 
+        // on High tilassa kuitenkin 3V (ei 5V kuten muissa pinneissä)
+    pinMode(0, OUTPUT); // 0 vastaa pinniä P0, 1 vastaa pinniä P1, 2 vastaa pinniä P2, jne.
+        // Digitalisissa output-pinneissä fyysisten pinnien numerot ja digitaalisten output pinnien
+        // numerot vastaavat toisiaan - toisin kuin analogisissa input pinneissä.
 
     }
 
