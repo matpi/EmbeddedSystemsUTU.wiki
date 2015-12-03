@@ -14,9 +14,7 @@ Ohjeet Digisparkin asennukseen ja ohjelmointiin
 
 https://digistump.com/wiki/digispark/tutorials/connecting
 
-### Ötökän kytkentäkaavio
-
-![Otokka](http://farm6.staticflickr.com/5662/23180426390_eb6ba0859e_b.jpg)
+### Ötökän kytkentä
 
 ![Otokka](http://farm1.staticflickr.com/751/22865108183_69150b3285_b.jpg)
 
