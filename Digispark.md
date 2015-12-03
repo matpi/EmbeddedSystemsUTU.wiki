@@ -66,3 +66,43 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     }
 
                   Lähde:   https://digistump.com/wiki/digispark/tutorials/basics
+
+### AnalogRead käsky Digisparkissa
+
+    int sensorValue = 0;
+
+    void setup() {
+
+    // AnalogRead käskyä käytettäessä pinnille ei tarvitse antaa erillistä pinMode käskyä
+    // Kuitenkin, jos pinni on alun perin asetettu outputiksi ja sitä halutaan myöhemmin lukea
+    // analogisen inputin tavoin, silloin se täytyy asettaa inputiksi käskyllä pinMode(0,INPUT);
+    // missä 0 on fyysisen pinnin numero (ei analogisen pinnin numero)
+
+    }
+
+    void loop() {
+
+    // Analogisiin pinneihin viitataan niiden analogisen pinninumeron mukaisesti, ei fyysisellä pinninumerolla
+    // Ks. alla:
+
+    sensorValue = analogRead(1); // Luetaan (fyysistä pinniä nimeltä P2)
+    // Pinni asetetaan inputiksi käskyllä: pinMode(2, INPUT);
+    // tässä 2 tarkoittaa fyysistä pinniä nimeltä P2, joka on siis analoginen input 1, 
+    // niinpä käskyn analogRead yhteydessä siihen viitataan käskyllä analogRead(1); 
+
+    // sensorValue = analogRead(2); // Luetaan fyysistä pinniä P4
+    // asetettaessa fyysinen pinni P4 inputiksi, käytetään käskyä pinMode(4, INPUT);
+    // tässä 4 tarkoittaa fyysistä pinniä nimeltä P4, joka on siis analoginen input 2
+    // niinpä käskyn analogRead yhteydessä siihen viitataan käskyllä analogRead(2);
+   
+    // sensorValue = analogRead(3); // Luetaan fyysistä pinniä P3
+    // asetettaessa fyysinen pinni P3 inputiksi, käytetään käskyä pinMode(3, INPUT);
+    // tässä 3 tarkoittaa fyysistä pinniä nimeltä P3, joka on siis analoginen input 3
+    // käskyn analogRead yhteydessä siihen viitataan käskyllä analogRead(3) HUOM! vastaavuus;
+    
+    // sensorValue = analogRead(0); // Luetaan fyysitä pinniä P5
+    // asetettaessa fyysinen pinni P5 inputiksi, käytetään käskyä pinMode(5, INPUT);
+    // tässä 5 tarkoittaa fyysistä pinniä nimeltä P5, joka on siis analoginen input 0
+    // käskyn analogRead yhteydessä siihen viitataan käskyllä analogRead(0)
+
+    }
