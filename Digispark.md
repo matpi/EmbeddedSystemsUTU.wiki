@@ -14,7 +14,7 @@ Ohjeet Digisparkin asennukseen ja ohjelmointiin
 
 https://digistump.com/wiki/digispark/tutorials/connecting
 
-### Ötökän kytkentä
+### Valo-ohjautuvan ötökän kytkentä
 
 ![Otokka](http://farm1.staticflickr.com/751/22865108183_69150b3285_b.jpg)
 
