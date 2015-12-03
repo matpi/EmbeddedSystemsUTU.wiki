@@ -65,7 +65,7 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
 
     }
 
-                  Lähde:   https://digistump.com/wiki/digispark/tutorials/basics
+                Lähde:   https://digistump.com/wiki/digispark/tutorials/basics
 
 ### AnalogRead käsky Digisparkissa
 
@@ -107,3 +107,5 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     // käskyn analogRead yhteydessä siihen viitataan käskyllä analogRead(0)
 
     }
+
+             Lähde:   https://digistump.com/wiki/digispark/tutorials/basics
