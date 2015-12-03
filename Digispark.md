@@ -125,4 +125,7 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     delay(1000);
     analogWrite(0,0);   //Turn the pin off (0%)
     delay(1000);
+
     }
+
+           Lähde:   https://digistump.com/wiki/digispark/tutorials/basics
