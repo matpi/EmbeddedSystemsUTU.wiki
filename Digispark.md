@@ -76,14 +76,14 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     // AnalogRead käskyä käytettäessä pinnille ei tarvitse antaa erillistä pinMode käskyä
     // Kuitenkin, jos pinni on alun perin asetettu outputiksi ja sitä halutaan myöhemmin lukea
     // analogisen inputin tavoin, silloin se täytyy asettaa inputiksi esimerkiksi käskyllä
-    // **pinMode(0,INPUT);** missä 0 on fyysisen pinnin numero (ei analogisen pinnin numero)
+    // pinMode(0,INPUT); missä 0 on fyysisen pinnin numero (ei analogisen pinnin numero)
 
     }
 
     void loop() {
 
-    // Analogisiin pinneihin viitataan niiden analogisen pinninumeron mukaisesti, ei fyysisellä pinninumerolla
-    // Ks. alla:
+    // Analogisiin pinneihin viitataan niiden analogisen pinninumeron mukaisesti, ei fyysisellä
+    // pinninumerolla (ks. alla):
 
     sensorValue = analogRead(1); // Luetaan (fyysistä pinniä nimeltä P2)
     // Pinni asetetaan inputiksi käskyllä: pinMode(2, INPUT);
