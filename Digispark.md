@@ -190,4 +190,4 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     DigiKeyboard.delay(1000);
 
     }
-    }
+    
