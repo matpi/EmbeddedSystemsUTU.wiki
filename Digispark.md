@@ -127,11 +127,13 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     analogWrite(0,0);   //Turn the pin off (0%)
     delay(1000);
 
-    analogWrite(1,0); //Turn the pin on full (100%)
+    analogWrite(1,0); //Turn the pin on full (0%)
     delay(1000);
     analogWrite(1,128); //Turn the pin on half (50%)
     delay(1000);
-    analogWrite(1,255);   //Turn the pin off (0%)
+    analogWrite(1,255);   //Turn the pin off (100%)
+    delay(1000);
+    analogWrite(1,0); //Turn the pin on full (0%)
     delay(1000);
 
     }
