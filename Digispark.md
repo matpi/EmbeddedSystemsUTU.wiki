@@ -163,11 +163,6 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
    
     // tulostetaan value tietokoneelle, digispark esittää näppäimistöä ja "näppäilee" arvon tietokoneelle
     DigiKeyboard.println(value);
-   
-    // It's better to use DigiKeyboard.delay() over the regular Arduino delay()
-    // if doing keyboard stuff because it keeps talking to the computer to make
-    // sure the computer knows the keyboard is alive and connected
-    DigiKeyboard.delay(1000);
 
     if (value < 400)
     digitalWrite(0, HIGH);
@@ -175,5 +170,14 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     delay(1000):
     digitalWrite(0, LOW);
     digitalWrite(1, LOW);
+
+    else
+    {
+    // It's better to use DigiKeyboard.delay() over the regular Arduino delay()
+    // if doing keyboard stuff because it keeps talking to the computer to make
+    // sure the computer knows the keyboard is alive and connected
+    DigiKeyboard.delay(1000);
+
+    }
 
     }
