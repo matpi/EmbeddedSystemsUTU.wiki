@@ -156,7 +156,8 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
 
     void loop() {
   
-    int value = analogRead(1); // luetaan pinni P2 muuttujaan value   
+    int value = analogRead(1); // luetaan pinni P2 muuttujaan value  
+    int value2 = analogRead 
       
     DigiKeyboard.sendKeyStroke(0); // saattaa toimia ilmankin mutta joskus vanhoissa koneissa
     // voi jäädä muuten eka merkki saamatta   
