@@ -146,7 +146,9 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
 
     void setup() {
     // don't need to set anything up to use DigiKeyboard
-  
+
+    pinMode(0, OUTPUT);
+    pinMode(1, OUTPUT);  
     pinMode(2, INPUT); //  ei välttämätön mutta jos samaa pinniä olisi käytetty ensin outputtina se pitäisi vaihtaa 
                         //  inputiksi
    
@@ -166,5 +168,12 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     // if doing keyboard stuff because it keeps talking to the computer to make
     // sure the computer knows the keyboard is alive and connected
     DigiKeyboard.delay(1000);
+
+    if (value < 400)
+    digitalWrite(0, HIGH);
+    digitalWrite(1, HIGH);
+    delay(1000):
+    digitalWrite(0, LOW);
+    digitalWrite(1, LOW);
 
     }
