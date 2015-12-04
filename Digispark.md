@@ -129,3 +129,32 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     }
 
            Lähde:   https://digistump.com/wiki/digispark/tutorials/basics
+
+### Keyboard koodi
+
+    #include "DigiKeyboard.h"
+
+     void setup() {
+     // don't need to set anything up to use DigiKeyboard
+  
+     pinMode(2, INPUT); //  ei välttämätön mutta jos samaa pinniä olisi käytetty ensin outputtina se pitäisi vaihtaa 
+                        //  inputiksi
+   
+    }
+
+    void loop() {
+  
+    int value = analogRead(1); // luetaan pinni P2 muuttujaan value   
+      
+    DigiKeyboard.sendKeyStroke(0); // saattaa toimia ilmankin mutta joskus vanhoissa koneissa
+    // voi jäädä muuten eka merkki saamatta   
+   
+   // tulostetaan value tietokoneelle, digispark esittää näppäimistöä ja "näppäilee" arvon tietokoneelle
+   DigiKeyboard.println(value);
+   
+   // It's better to use DigiKeyboard.delay() over the regular Arduino delay()
+   // if doing keyboard stuff because it keeps talking to the computer to make
+   // sure the computer knows the keyboard is alive and connected
+   DigiKeyboard.delay(1000);
+
+   }
