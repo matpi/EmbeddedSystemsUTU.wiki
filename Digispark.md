@@ -157,7 +157,7 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     void loop() {
   
     int value = analogRead(1); // luetaan pinni P2 muuttujaan value  
-    int value2 = analogRead 
+    int value2 = analogRead(4); // luetaan pinni P0 muuttujaan value2
       
     DigiKeyboard.sendKeyStroke(0); // saattaa toimia ilmankin mutta joskus vanhoissa koneissa
     // voi jäädä muuten eka merkki saamatta   
@@ -165,15 +165,14 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     // tulostetaan value tietokoneelle, digispark esittää näppäimistöä ja "näppäilee" arvon tietokoneelle
     DigiKeyboard.println(value);
 
-    if (value < 400)
+    if (value > 600 & value2 > 600)
     {
     digitalWrite(0, HIGH);
     digitalWrite(1, HIGH);
-    delay(1000);
-    digitalWrite(0, LOW);
-    digitalWrite(1, LOW);
+    delay(10);
+    
     }
-    else if (value > 400)
+    else if (value < 600 & value2 > 600)
     {
     // It's better to use DigiKeyboard.delay() over the regular Arduino delay()
     // if doing keyboard stuff because it keeps talking to the computer to make
