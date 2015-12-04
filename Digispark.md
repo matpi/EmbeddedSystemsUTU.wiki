@@ -165,13 +165,14 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     DigiKeyboard.println(value);
 
     if (value < 400)
+    {
     digitalWrite(0, HIGH);
     digitalWrite(1, HIGH);
-    delay(1000):
+    delay(1000);
     digitalWrite(0, LOW);
     digitalWrite(1, LOW);
-
-    else
+    }
+    else if (value > 400)
     {
     // It's better to use DigiKeyboard.delay() over the regular Arduino delay()
     // if doing keyboard stuff because it keeps talking to the computer to make
@@ -179,5 +180,4 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
     DigiKeyboard.delay(1000);
 
     }
-
     }
