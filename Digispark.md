@@ -191,3 +191,43 @@ Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_vir
 
     }
     
+### Ötökkäkoodi, joka reagoi valoon
+
+    // the setup routine runs once when you press reset:
+    void setup() {                
+    // initialize the digital pin as an output.
+    pinMode(0, OUTPUT); //LED on Model B
+    pinMode(1, OUTPUT); //LED on Model A 
+    pinMode(2, INPUT); //LDR1
+    pinMode(4, INPUT); //LDR2
+    
+    }
+
+    // the loop routine runs over and over again forever:
+    void loop()
+    {
+  
+    int value = analogRead(1); // Luetaan pinni P2 muuttujaan value
+    int value2 = analogRead(2); // Luetaan pinni P4 muuttujaan value2
+
+    if (value > 250 && value < 400 && value2 > 250 && value2 < 400)
+    {
+    digitalWrite(0, HIGH);
+    digitalWrite(1, HIGH);
+    delay(1000);
+    }
+    else if (value > 401 && value2 < 400)
+    {
+    digitalWrite(0, LOW);
+    digitalWrite(1, HIGH);
+    delay(600);
+    }
+    else if (value2 > 401 && value < 400)
+    {
+    digitalWrite(0, HIGH);
+    digitalWrite(1, LOW);
+    delay(600);
+    }
+    delay(10);
+    return;
+    }
