@@ -18,6 +18,20 @@ https://digistump.com/wiki/digispark/tutorials/connecting
 
 ![Otokka](http://farm1.staticflickr.com/751/22865108183_69150b3285_b.jpg)
 
+Osaluettelo:
+
+Värinämoottori 2 kpl
+
+Transistori BC547 2 kpl
+
+Transistorin kantavastus 4,7 kΩ 2 kpl
+
+LDR vastus 2 kpl
+
+LDR vastuksen alasvetovastus 10 kΩ 2 kpl
+
+Jännitelähde
+
 Toinen LDR vastus kannattaa kytkeä pinniin P5 (ei siis pinniin P4). Näin LDR reagoi luotettavammin valoisuuden muutoksiin.
 
 Jännitteenjako Wikipedia: https://fi.wikipedia.org/wiki/J%C3%A4nnitteen-_ja_virranjakos%C3%A4%C3%A4nt%C3%B6
