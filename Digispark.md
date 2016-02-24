@@ -18,7 +18,7 @@ https://digistump.com/wiki/digispark/tutorials/connecting
 
 ![Otokka](http://farm1.staticflickr.com/751/22865108183_69150b3285_b.jpg)
 
-Osaluettelo:
+### Osaluettelo:
 
 Värinämoottori 2 kpl
 
