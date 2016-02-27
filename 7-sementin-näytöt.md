@@ -1,1 +1,0 @@
-![7-segment display](https://upload.wikimedia.org/wikipedia/commons/a/ad/Seven_segment_02_Pengo.jpg)
