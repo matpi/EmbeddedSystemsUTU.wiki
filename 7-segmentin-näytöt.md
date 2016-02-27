@@ -5,3 +5,5 @@ Max7221 piirin datasheet: http://pdf1.alldatasheet.com/datasheet-pdf/view/73758/
 Arduino sivuston ohjeet Max221 piirin liittämiseksi näyttösegmentteihin ja Arduinolle:
 http://playground.arduino.cc/Main/LEDMatrix
 
+Hyvä sivusto: http://duino4projects.com/a-arduino-library-for-the-max7221-and-max7219/
+
