@@ -1,1 +1,1 @@
-![7-segment display](commons.wikimedia.org/wiki/File:Seven_segment_02_Pengo.jpg)
+![7-segment display](https://upload.wikimedia.org/wikipedia/commons/a/ad/Seven_segment_02_Pengo.jpg)
