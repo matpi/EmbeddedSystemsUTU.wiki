@@ -12,6 +12,8 @@ Hyvä sivusto: http://duino4projects.com/a-arduino-library-for-the-max7221-and-m
 
 ![Seven segment screen](https://farm2.staticflickr.com/1607/24774754964_0048e420ed_m.jpg)
 
+![Seven segment screen](http://farm2.staticflickr.com/1607/24774754964_0048e420ed_b.jpg)
+
 Testikoodi:
 
     //We always have to include the library
