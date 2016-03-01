@@ -5,6 +5,7 @@ Max7221 piirin datasheet: http://pdf1.alldatasheet.com/datasheet-pdf/view/73758/
 Arduino sivuston ohjeet Max221 piirin liittämiseksi näyttösegmentteihin ja Arduinolle:
 http://playground.arduino.cc/Main/LEDMatrix
 
+Kytkentäkaaviot löytyvät täältä:
 http://playground.arduino.cc/Main/MAX72XXHardware
 
 Hyvä sivusto: http://duino4projects.com/a-arduino-library-for-the-max7221-and-max7219/
@@ -24,8 +25,8 @@ Testikoodi:
     */
     LedControl lc=LedControl(12,11,10,1);
 
-    /* we always wait a bit between updates of the display */
-    unsigned long delaytime=250;
+    /* we always wait a bit (now 1000 milliseconds between updates of the display */
+    unsigned long delaytime=1000;
 
     void setup() {
     /*
