@@ -5,7 +5,9 @@ Seitsemän segmentin näytöt (seven-segment display, SSD), ovat elektronisia n�
 Yksittäisessä ledeihin perustuvassa 7 segmentin näytössä ledien katodit (yhteiskatodikytkentä) tai anodit (yhteisanodikykentä) ovat kytkettynä yhteen. Yksittäisen näytön ohjaamiseen tarvitaan siis 7 mikrokontrollerin output pinniä. Lisäksi mahdollinen desimaalipiste vaatii oman ohjauspinnin. Ohjauspiiriä (esim. MAX 7221) käytettäessä tarvittavien ohjauspinnien määrä voidaan rajoittaa kolmeen. Tällaisten ohjainpiirien avulla voidaan ohjata useita näyttöjä samanaikaisesti kolmella output pinnillä. Näytön segmentit on nimetty seuraavalla tavalla:
 ![7-segmentin näytön segmentit](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/7_segment_display_labeled.svg/330px-7_segment_display_labeled.svg.png)
 
-    Numero
+### Numeroarvojen ja kirjainten muodostuminen 7-segmentin näytössä
+
+### Numero
                   a    b    c    d    e    f    g
     0            on   on   on   on   on   on   off 
     1            off  on   on   off  off  off  off 
