@@ -1,10 +1,8 @@
-Seitsemän segmentin näytöt (seven-segment display, SSD), ovat elektronisia näyttökomponentteja,jotka soveltuvat erityisesti numeronäytöiksi. Niitä käytetään diditaalisissa kelloissa, mittareissa, laskimissa ja muissa numeroarvojen ilmaisemista vaativissa käyttökohteissa.
+Seitsemän segmentin näytöt (seven-segment display, SSD), ovat elektronisia näyttökomponentteja,jotka soveltuvat erityisesti numeronäytöiksi. Niitä käytetään digitaalisissa kelloissa, mittareissa, laskimissa ja muissa numeroarvojen ilmaisemista vaativissa käyttökohteissa. Seitsemän segmentin näytöt voivat perustua ledeihin, tai ne voivat olla nestekidenäyttöjä (liquid crystal display, LCD). Myös muunlaisia valoa tuottavia teknologioita käytetään ilmaisemaan segmenttejä.
+
+Yksittäisessä ledeihin perustuvassa 7 segmentin näytössä ledien katodit (yhteiskatodikytkentä) tai anodit (yhteisanodikykentä) ovat kytkettynä yhteen. Yksittäisen näytön ohjaamiseen tarvitaan siis 7 mikrokontrollerin output pinniä. Lisäksi mahdollinen desimaalipiste vaatii oman ohjauspinnin. Ohjauspiiriä (esim. MAX 7221) käytettäessä tarvittavien ohjauspinnien määrä voidaan rajoittaa kolmeen. Tällaisten ohjainpiirien avulla voidaan ohjata useita näyttöjä samanaikaisesti kolmella output pinnillä.
 
 ![7-segmentin näytön segmentit](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/7_segment_display_labeled.svg/330px-7_segment_display_labeled.svg.png)
-
-
-Seven-segment displays are widely used in digital clocks, electronic meters, basic calculators, and other electronic devices that display numerical information.[1]
-
 
 ![7-segment display](https://upload.wikimedia.org/wikipedia/commons/a/ad/Seven_segment_02_Pengo.jpg)
 
