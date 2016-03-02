@@ -5,6 +5,45 @@ Seitsemän segmentin näytöt (seven-segment display, SSD), ovat elektronisia n�
 Yksittäisessä ledeihin perustuvassa 7 segmentin näytössä ledien katodit (yhteiskatodikytkentä) tai anodit (yhteisanodikykentä) ovat kytkettynä yhteen. Yksittäisen näytön ohjaamiseen tarvitaan siis 7 mikrokontrollerin output pinniä. Lisäksi mahdollinen desimaalipiste vaatii oman ohjauspinnin. Ohjauspiiriä (esim. MAX 7221) käytettäessä tarvittavien ohjauspinnien määrä voidaan rajoittaa kolmeen. Tällaisten ohjainpiirien avulla voidaan ohjata useita näyttöjä samanaikaisesti kolmella output pinnillä. Näytön segmentit on nimetty seuraavalla tavalla:
 ![7-segmentin näytön segmentit](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/7_segment_display_labeled.svg/330px-7_segment_display_labeled.svg.png)
 
+
+Digit
+
+gfedcba
+
+abcdefg
+
+a
+
+b
+
+c
+
+d
+
+e
+
+f
+
+g
+
+0 0×3F 0×7E  on  on  on  on  on  on  off 
+1 0×06 0×30 off on on off off off off 
+2 0×5B 0×6D on on off on on off on 
+3 0×4F 0×79 on on on on off off on 
+4 0×66 0×33 off on on off off on on 
+5 0×6D 0×5B on off on on off on on 
+6 0×7D 0×5F on off on on on on on 
+7 0×07 0×70 on on on off off off off 
+8 0×7F 0×7F on on on on on on on 
+9 0×6F 0×7B on on on on off on on 
+A 0×77 0×77 on on on off on on on 
+b 0×7C 0×1F off off on on on on on 
+C 0×39 0×4E on off off on on on off 
+d 0×5E 0×3D off on on on on off on 
+E 0×79 0×4F on off off on on on on 
+F 0×71 0×47 on off off off on on on 
+
+
 Max7221 piirin datasheet: http://pdf1.alldatasheet.com/datasheet-pdf/view/73758/MAXIM/MAX7221.html
 
 Arduino sivuston ohjeet Max221 piirin liittämiseksi näyttösegmentteihin ja Arduinolle:
