@@ -117,3 +117,4 @@ Testikoodi:
     scrollDigits();
     }
 
+Koodin lähde: https://github.com/wayoda/LedControl/blob/master/examples/LCDemo7Segment/LCDemo7Segment.ino
