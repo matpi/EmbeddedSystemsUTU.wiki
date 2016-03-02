@@ -6,7 +6,6 @@ Yksittäisessä ledeihin perustuvassa 7 segmentin näytössä ledien katodit (yh
 ![7-segmentin näytön segmentit](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/7_segment_display_labeled.svg/330px-7_segment_display_labeled.svg.png)
 
 ### Numeroarvojen ja kirjainten muodostuminen 7-segmentin näytössä
-
     Numero
                   a    b    c    d    e    f    g
     0            on   on   on   on   on   on   off 
