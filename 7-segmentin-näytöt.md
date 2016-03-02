@@ -27,13 +27,13 @@ Yksittäisessä ledeihin perustuvassa 7 segmentin näytössä ledien katodit (yh
 
 Max7221 piirin datasheet: http://pdf1.alldatasheet.com/datasheet-pdf/view/73758/MAXIM/MAX7221.html
 
-![Max7221 kytkentä](http://farm2.staticflickr.com/1495/25421532826_806fe913e0_b.jpg)
-
 Arduino sivuston ohjeet Max221 piirin liittämiseksi näyttösegmentteihin ja Arduinolle:
 http://playground.arduino.cc/Main/LEDMatrix
 
 Kytkentäkaaviot löytyvät täältä:
 http://playground.arduino.cc/Main/MAX72XXHardware
+
+![Max7221 kytkentä](http://farm2.staticflickr.com/1495/25421532826_806fe913e0_b.jpg)
 
 
 Hyvä sivusto: http://duino4projects.com/a-arduino-library-for-the-max7221-and-max7219/
