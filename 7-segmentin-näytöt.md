@@ -35,6 +35,7 @@ http://playground.arduino.cc/Main/MAX72XXHardware
 
 ![Max7221 kytkentä](http://farm2.staticflickr.com/1495/25421532826_806fe913e0_b.jpg)
 
+![7-segmentin näytöt yhdistettynä](http://farm2.staticflickr.com/1514/25330099812_b325a3133c_b.jpg)
 
 Hyvä sivusto: http://duino4projects.com/a-arduino-library-for-the-max7221-and-max7219/
 
