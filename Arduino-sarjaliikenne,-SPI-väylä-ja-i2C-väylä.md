@@ -20,8 +20,7 @@ Kussakin i2C väylässä tarvitaan SCL eli kellopulssisignaali ja SDA eli datasi
 
 ![12C rakenne ja ylösvetovastukset](https://cdn.sparkfun.com/assets/5/f/5/a/1/51adff65ce395ff71a000000.png)
 
-i2c moduulilla varsutetut LCD-näytöt kytketään Arduinoon seuraavalla tavalla (huom! ylösvetovastukset koulun näytöissä valmiina moduuleissa)
+i2c moduulilla varsutetut LCD-näytöt kytketään Arduinoon seuraavalla tavalla (huom! ylösvetovastukset on asennettu valmiiksi koulun LCD-näyttö moduuleissa)
 
 ![LCDi2c](http://farm3.staticflickr.com/2874/10265116535_b59d85a5bd_o.png)
 
-![LCDi2c](http://farm3.staticflickr.com/2874/10265116535_b59d85a5bd_o.png)
