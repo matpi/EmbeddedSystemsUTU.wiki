@@ -4,3 +4,6 @@ I2C on dataprotokolla, jota voidaan hyödyntää erilaisten sulautettujen järje
 
 ![i2C](https://cdn.sparkfun.com/assets/3/d/1/b/6/51adfda8ce395f151b000000.png)
 
+Kussakin i2C väylässä tarvitaan SCL eli kellopulssisignaali ja SDA eli datasidnaali. Signaalijohtimissa tarvitaan ns. ylösvetovastus. Joissakin Arduino yhteensopisvissa i2c laitteissa nämä ylösvetovastukset on sisäänrakennettu boardiin tai mooduuliin (esim. lCD näytöt).
+
+![12C rakenne ja ylösvetovastukset](https://cdn.sparkfun.com/assets/5/f/5/a/1/51adff65ce395ff71a000000.png)
