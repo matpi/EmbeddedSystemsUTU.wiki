@@ -4,6 +4,11 @@ Käyettäessä sarjaliikenneyhteyttä esimerkiksi tietokoneen ja Arduinon välil
 
 ![Sarjaliikenne](https://cdn.sparkfun.com/assets/5/c/a/3/0/51adfda8ce395f935d000000.png)
 
+### SPI-väylä
+
+SPI-väylän avulla voidaan liittää yhteen "master" laitteeseen useita "slave" laitteita. Yhden master laitteen ja slave laitteen liittäminen toisiinsa vaatii neljä linjaa laitteiden väliseen kommunikointiin. Jokainen järjestelmään liitetty uusi slave laite vaatii oman i/o pinnin master laitteesta. Mikäli arduinoon haluttaisiin liittää useita lisälaitteita tai sensoreita, jotka käyttävät SPI-linjaa, tulee johdinjärjestelyistä helposti hyvin monimutkaisia.
+
+![SPI väylän rakenne](https://cdn.sparkfun.com/assets/e/b/d/5/8/51adfda8ce395f9d5d000000.png)
 
 ### i2C = Inter-Integrated Circuit (pronounced I squared C)  
 
