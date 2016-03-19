@@ -8,3 +8,7 @@ Kuva: Arduino Examples Blink koodi S4A versiona:
 
 ![Blink S4A](http://farm2.staticflickr.com/1538/25877962366_f42cb44326_b.jpg)
 
+Kuva: Vastaava Arduino Examples Blink koodi C-kieliohjelmointiversiona:
+
+![Blink](http://farm2.staticflickr.com/1693/25903964525_3e57ecaf12_b.jpg)
+
