@@ -5,9 +5,9 @@ jmlkjlkj
 Koodi
 
     int nappi = A5;
-    int pun = 9;
-    int sini = 10;
-    int vihr = 11;
+    int pun = 3;
+    int sini = 4;
+    int vihr = 5;
 
     int painallukset = 0;
     int napintila = 0;
@@ -28,7 +28,7 @@ Koodi
     // put your main code here, to run repeatedly:
     napintila = digitalRead(nappi); // napintila nimiseen muuuttujaan tallennetaan painallukset
     if (napintila != edellinentila){
-    if(napintila == LOW){ //muista PULLUP, siksi LOW
+    if(napintila == HIGH){ //
       painallukset++;
       Serial.println("Paalla");
       Serial.print("Napin painallluksia:   ");
