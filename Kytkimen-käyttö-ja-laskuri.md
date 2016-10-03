@@ -17,10 +17,10 @@ Koodi
     void setup() {
     // put your setup code here, to run once:
     pinMode(nappi,INPUT);
-    pinMode(pun,OUTPUT);
-    pinMode(sini,OUTPUT);
-    pinMode(vihr,OUTPUT);
-    Serial.begin(9600);  // 9600 baudia
+    pinMode(led1,OUTPUT);
+    pinMode(led2,OUTPUT);
+    pinMode(led3,OUTPUT);
+    Serial.begin(9600);  // asetetaan sarjaliikenteen nopeus 9600 baudia
 
     }
 
