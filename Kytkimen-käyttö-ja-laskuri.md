@@ -4,7 +4,7 @@ jmlkjlkj
 
 Koodi
 
-    int nappi = A5;
+    int nappi = A0;
     int pun = 3;
     int sini = 4;
     int vihr = 5;
