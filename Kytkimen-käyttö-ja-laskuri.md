@@ -11,7 +11,7 @@ Koodi
 
     int painallukset = 0;
     int napintila = 0;
-    int edellinentila=0;
+    int edellinentila= 0;
 
 
     void setup() {
