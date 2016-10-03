@@ -5,9 +5,9 @@ jmlkjlkj
 Koodi
 
     int nappi = A0;
-    int pun = 3;
-    int sini = 4;
-    int vihr = 5;
+    int led1 = 3;
+    int led2 = 4;
+    int led3 = 5;
 
     int painallukset = 0;
     int napintila = 0;
@@ -42,29 +42,29 @@ Koodi
      edellinentila = napintila;
 
     if (painallukset == 1) {
-    digitalWrite(pun, HIGH);
-     digitalWrite(sini, LOW);
-      digitalWrite(vihr, LOW);
+    digitalWrite(led1, HIGH);
+     digitalWrite(led2, LOW);
+      digitalWrite(led3, LOW);
     }
      else if (painallukset == 2) {
-    digitalWrite(pun, LOW);
-     digitalWrite(sini, HIGH);
-      digitalWrite(vihr, LOW);
+    digitalWrite(led1, LOW);
+     digitalWrite(led2, HIGH);
+      digitalWrite(led3, LOW);
      }
     else if (painallukset == 3) {
-    digitalWrite(pun, LOW);
-     digitalWrite(sini, LOW);
-      digitalWrite(vihr, HIGH);
+    digitalWrite(led1, LOW);
+     digitalWrite(led2, LOW);
+      digitalWrite(led3, HIGH);
     }
     else if (painallukset == 4) {
-    digitalWrite(pun, HIGH);
-     digitalWrite(sini, HIGH);
-      digitalWrite(vihr, HIGH);
+    digitalWrite(led1, HIGH);
+     digitalWrite(led2, HIGH);
+      digitalWrite(led3, HIGH);
     }
     else if (painallukset > 4) {
-    digitalWrite(pun, LOW);
-     digitalWrite(sini, LOW);
-      digitalWrite(vihr, LOW);
+    digitalWrite(led1, LOW);
+     digitalWrite(led2, LOW);
+      digitalWrite(led3, LOW);
       painallukset =0;
     }    
     }
