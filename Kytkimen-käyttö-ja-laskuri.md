@@ -16,7 +16,7 @@ Koodi
 
     void setup() {
     // put your setup code here, to run once:
-    pinMode(nappi,INPUT_PULLUP);
+    pinMode(nappi,INPUT);
     pinMode(pun,OUTPUT);
     pinMode(sini,OUTPUT);
     pinMode(vihr,OUTPUT);
